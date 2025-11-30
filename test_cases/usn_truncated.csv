@@ -1,0 +1,1000 @@
+﻿Name,Extension,EntryNumber,SequenceNumber,ParentEntryNumber,ParentSequenceNumber,ParentPath,UpdateSequenceNumber,UpdateTimestamp,UpdateReasons,FileAttributes,OffsetToData,SourceFile
+008700000000A01973EB2E6F,,40985,135,29,1,,34334572544,2025-11-18 14:15:28.3388566,FileDelete|RenameNewName|Close,Archive,4269801472,C:\$Extend\$UsnJrnl:$J
+000E0000000C33F33D438778,,799731,14,29,1,,34334572656,2025-11-18 14:15:28.3388566,FileDelete|RenameNewName|Close,Archive,4269801584,C:\$Extend\$UsnJrnl:$J
+4ed881d5-b0f2-4dc1-98d8-c42422770313.tmp,.tmp,40985,136,37167,79,,34334572768,2025-11-18 14:15:30.3838226,FileCreate,Archive,4269801696,C:\$Extend\$UsnJrnl:$J
+4ed881d5-b0f2-4dc1-98d8-c42422770313.tmp,.tmp,40985,136,37167,79,,34334572912,2025-11-18 14:15:30.3838226,DataExtend|FileCreate,Archive,4269801840,C:\$Extend\$UsnJrnl:$J
+4ed881d5-b0f2-4dc1-98d8-c42422770313.tmp,.tmp,40985,136,37167,79,,34334573056,2025-11-18 14:15:30.3868475,DataExtend|FileCreate|Close,Archive,4269801984,C:\$Extend\$UsnJrnl:$J
+4ed881d5-b0f2-4dc1-98d8-c42422770313.tmp,.tmp,40985,136,37167,79,,34334573200,2025-11-18 14:15:30.3868475,BasicInfoChange,Archive,4269802128,C:\$Extend\$UsnJrnl:$J
+4ed881d5-b0f2-4dc1-98d8-c42422770313.tmp,.tmp,40985,136,37167,79,,34334573344,2025-11-18 14:15:30.3868475,SecurityChange|BasicInfoChange,Archive,4269802272,C:\$Extend\$UsnJrnl:$J
+Nigori.bin~RF2678b29.TMP,.TMP,538828,77,37167,79,,34334573488,2025-11-18 14:15:30.3868475,FileCreate,Hidden|Archive|Temporary,4269802416,C:\$Extend\$UsnJrnl:$J
+Nigori.bin~RF2678b29.TMP,.TMP,538828,77,37167,79,,34334573600,2025-11-18 14:15:30.3868475,FileCreate|Close,Hidden|Archive|Temporary,4269802528,C:\$Extend\$UsnJrnl:$J
+Nigori.bin~RF2678b29.TMP,.TMP,538828,77,37167,79,,34334573712,2025-11-18 14:15:30.3894926,FileDelete|Close,Hidden|Archive|Temporary,4269802640,C:\$Extend\$UsnJrnl:$J
+Nigori.bin,.bin,314967,38,37167,79,,34334573824,2025-11-18 14:15:30.3894926,RenameOldName,Archive,4269802752,C:\$Extend\$UsnJrnl:$J
+Nigori.bin~RF2678b29.TMP,.TMP,314967,38,37167,79,,34334573904,2025-11-18 14:15:30.3894926,RenameNewName,Archive,4269802832,C:\$Extend\$UsnJrnl:$J
+4ed881d5-b0f2-4dc1-98d8-c42422770313.tmp,.tmp,40985,136,37167,79,,34334574016,2025-11-18 14:15:30.3914867,SecurityChange|RenameOldName|BasicInfoChange,Archive,4269802944,C:\$Extend\$UsnJrnl:$J
+Nigori.bin,.bin,40985,136,37167,79,,34334574160,2025-11-18 14:15:30.3914867,SecurityChange|RenameNewName|BasicInfoChange,Archive,4269803088,C:\$Extend\$UsnJrnl:$J
+Nigori.bin~RF2678b29.TMP,.TMP,314967,38,37167,79,,34334574240,2025-11-18 14:15:30.3914867,RenameNewName|Close,Archive,4269803168,C:\$Extend\$UsnJrnl:$J
+Nigori.bin,.bin,40985,136,37167,79,,34334574352,2025-11-18 14:15:30.3914867,SecurityChange|RenameNewName|BasicInfoChange|Close,Archive,4269803280,C:\$Extend\$UsnJrnl:$J
+Nigori.bin~RF2678b29.TMP,.TMP,314967,38,37167,79,,34334574432,2025-11-18 14:15:30.3924946,FileDelete|Close,Archive,4269803360,C:\$Extend\$UsnJrnl:$J
+8d601e201ba77ae21a7d8872a59a34d2_1.tmp,.tmp,314967,39,1081180,14,,34334574544,2025-11-18 14:15:30.7540537,FileCreate,Archive,4269803472,C:\$Extend\$UsnJrnl:$J
+8d601e201ba77ae21a7d8872a59a34d2_1.tmp,.tmp,314967,39,1081180,14,,34334574680,2025-11-18 14:15:30.7540537,DataExtend|FileCreate,Archive,4269803608,C:\$Extend\$UsnJrnl:$J
+8d601e201ba77ae21a7d8872a59a34d2_1.tmp,.tmp,314967,39,1081180,14,,34334574816,2025-11-18 14:15:30.7984769,DataExtend|FileCreate|Close,Archive,4269803744,C:\$Extend\$UsnJrnl:$J
+8d601e201ba77ae21a7d8872a59a34d2_1.object,.object,314969,56,1081180,14,,34334574952,2025-11-18 14:15:30.7994857,FileDelete|Close,Archive,4269803880,C:\$Extend\$UsnJrnl:$J
+8d601e201ba77ae21a7d8872a59a34d2_1.tmp,.tmp,314967,39,1081180,14,,34334575096,2025-11-18 14:15:30.7994857,RenameOldName,Archive,4269804024,C:\$Extend\$UsnJrnl:$J
+8d601e201ba77ae21a7d8872a59a34d2_1.object,.object,314967,39,1081180,14,,34334575232,2025-11-18 14:15:30.7994857,RenameNewName,Archive,4269804160,C:\$Extend\$UsnJrnl:$J
+8d601e201ba77ae21a7d8872a59a34d2_1.object,.object,314967,39,1081180,14,,34334575376,2025-11-18 14:15:30.7994857,RenameNewName|Close,Archive,4269804304,C:\$Extend\$UsnJrnl:$J
+f3c8a224-6ed0-4050-857e-9a2c31f29d31.tmp,.tmp,314969,57,84580,44,,34334575520,2025-11-18 14:15:31.4756512,FileCreate,Archive,4269804448,C:\$Extend\$UsnJrnl:$J
+f3c8a224-6ed0-4050-857e-9a2c31f29d31.tmp,.tmp,314969,57,84580,44,,34334575664,2025-11-18 14:15:31.4756512,DataExtend|FileCreate,Archive,4269804592,C:\$Extend\$UsnJrnl:$J
+f3c8a224-6ed0-4050-857e-9a2c31f29d31.tmp,.tmp,314969,57,84580,44,,34334575808,2025-11-18 14:15:31.4772498,DataExtend|FileCreate|Close,Archive,4269804736,C:\$Extend\$UsnJrnl:$J
+f3c8a224-6ed0-4050-857e-9a2c31f29d31.tmp,.tmp,314969,57,84580,44,,34334575952,2025-11-18 14:15:31.4772498,BasicInfoChange,Archive,4269804880,C:\$Extend\$UsnJrnl:$J
+f3c8a224-6ed0-4050-857e-9a2c31f29d31.tmp,.tmp,314969,57,84580,44,,34334576096,2025-11-18 14:15:31.4772498,SecurityChange|BasicInfoChange,Archive,4269805024,C:\$Extend\$UsnJrnl:$J
+Local State~RF2678f6f.TMP,.TMP,538828,78,84580,44,,34334576240,2025-11-18 14:15:31.4772498,FileCreate,Hidden|Archive|Temporary,4269805168,C:\$Extend\$UsnJrnl:$J
+Local State~RF2678f6f.TMP,.TMP,538828,78,84580,44,,34334576352,2025-11-18 14:15:31.4772498,FileCreate|Close,Hidden|Archive|Temporary,4269805280,C:\$Extend\$UsnJrnl:$J
+Local State~RF2678f6f.TMP,.TMP,538828,78,84580,44,,34334576464,2025-11-18 14:15:31.4789832,FileDelete|Close,Hidden|Archive|Temporary,4269805392,C:\$Extend\$UsnJrnl:$J
+Local State,,160082,60,84580,44,,34334576640,2025-11-18 14:15:31.4789832,RenameOldName,Archive,4269805568,C:\$Extend\$UsnJrnl:$J
+Local State~RF2678f6f.TMP,.TMP,160082,60,84580,44,,34334576728,2025-11-18 14:15:31.4789832,RenameNewName,Archive,4269805656,C:\$Extend\$UsnJrnl:$J
+f3c8a224-6ed0-4050-857e-9a2c31f29d31.tmp,.tmp,314969,57,84580,44,,34334576840,2025-11-18 14:15:31.4801355,SecurityChange|RenameOldName|BasicInfoChange,Archive,4269805768,C:\$Extend\$UsnJrnl:$J
+Local State,,314969,57,84580,44,,34334576984,2025-11-18 14:15:31.4801355,SecurityChange|RenameNewName|BasicInfoChange,Archive,4269805912,C:\$Extend\$UsnJrnl:$J
+Local State~RF2678f6f.TMP,.TMP,160082,60,84580,44,,34334577072,2025-11-18 14:15:31.4801355,RenameNewName|Close,Archive,4269806000,C:\$Extend\$UsnJrnl:$J
+Local State,,314969,57,84580,44,,34334577184,2025-11-18 14:15:31.4801355,SecurityChange|RenameNewName|BasicInfoChange|Close,Archive,4269806112,C:\$Extend\$UsnJrnl:$J
+Local State~RF2678f6f.TMP,.TMP,160082,60,84580,44,,34334577272,2025-11-18 14:15:31.4811285,FileDelete|Close,Archive,4269806200,C:\$Extend\$UsnJrnl:$J
+store_105589749_default.dat,.dat,1081166,14,1080609,16,,34334577384,2025-11-18 14:15:32.0298662,DataOverwrite|Close,Archive,4269806312,C:\$Extend\$UsnJrnl:$J
+4e12bd34-be5f-41b5-a70b-adcab5e4797a.tmp,.tmp,160082,61,1458312,5,,34334577504,2025-11-18 14:15:32.4626732,FileCreate,Archive,4269806432,C:\$Extend\$UsnJrnl:$J
+4e12bd34-be5f-41b5-a70b-adcab5e4797a.tmp,.tmp,160082,61,1458312,5,,34334577648,2025-11-18 14:15:32.4626732,DataExtend|FileCreate,Archive,4269806576,C:\$Extend\$UsnJrnl:$J
+4e12bd34-be5f-41b5-a70b-adcab5e4797a.tmp,.tmp,160082,61,1458312,5,,34334577792,2025-11-18 14:15:32.4637139,DataExtend|FileCreate|Close,Archive,4269806720,C:\$Extend\$UsnJrnl:$J
+4e12bd34-be5f-41b5-a70b-adcab5e4797a.tmp,.tmp,160082,61,1458312,5,,34334577936,2025-11-18 14:15:32.4637139,BasicInfoChange,Archive,4269806864,C:\$Extend\$UsnJrnl:$J
+4e12bd34-be5f-41b5-a70b-adcab5e4797a.tmp,.tmp,160082,61,1458312,5,,34334578080,2025-11-18 14:15:32.4637139,SecurityChange|BasicInfoChange,Archive,4269807008,C:\$Extend\$UsnJrnl:$J
+Network Persistent State~RF2679347.TMP,.TMP,538828,79,1458312,5,,34334578224,2025-11-18 14:15:32.4637139,FileCreate,Hidden|Archive|Temporary,4269807152,C:\$Extend\$UsnJrnl:$J
+Network Persistent State~RF2679347.TMP,.TMP,538828,79,1458312,5,,34334578360,2025-11-18 14:15:32.4637139,FileCreate|Close,Hidden|Archive|Temporary,4269807288,C:\$Extend\$UsnJrnl:$J
+Network Persistent State~RF2679347.TMP,.TMP,538828,79,1458312,5,,34334578496,2025-11-18 14:15:32.4646738,FileDelete|Close,Hidden|Archive|Temporary,4269807424,C:\$Extend\$UsnJrnl:$J
+Network Persistent State,,314971,11,1458312,5,,34334578632,2025-11-18 14:15:32.4646738,RenameOldName,Archive,4269807560,C:\$Extend\$UsnJrnl:$J
+Network Persistent State~RF2679347.TMP,.TMP,314971,11,1458312,5,,34334578744,2025-11-18 14:15:32.4646738,RenameNewName,Archive,4269807672,C:\$Extend\$UsnJrnl:$J
+4e12bd34-be5f-41b5-a70b-adcab5e4797a.tmp,.tmp,160082,61,1458312,5,,34334578880,2025-11-18 14:15:32.4656738,SecurityChange|RenameOldName|BasicInfoChange,Archive,4269807808,C:\$Extend\$UsnJrnl:$J
+Network Persistent State,,160082,61,1458312,5,,34334579024,2025-11-18 14:15:32.4656738,SecurityChange|RenameNewName|BasicInfoChange,Archive,4269807952,C:\$Extend\$UsnJrnl:$J
+Network Persistent State~RF2679347.TMP,.TMP,314971,11,1458312,5,,34334579136,2025-11-18 14:15:32.4656738,RenameNewName|Close,Archive,4269808064,C:\$Extend\$UsnJrnl:$J
+Network Persistent State,,160082,61,1458312,5,,34334579272,2025-11-18 14:15:32.4666739,SecurityChange|RenameNewName|BasicInfoChange|Close,Archive,4269808200,C:\$Extend\$UsnJrnl:$J
+Network Persistent State~RF2679347.TMP,.TMP,314971,11,1458312,5,,34334579384,2025-11-18 14:15:32.4666739,FileDelete|Close,Archive,4269808312,C:\$Extend\$UsnJrnl:$J
+FTUIRestore.dat,.dat,1080049,20,1081147,14,,34334579520,2025-11-18 14:15:34.9958301,DataTruncation,Archive,4269808448,C:\$Extend\$UsnJrnl:$J
+FTUIRestore.dat,.dat,1080049,20,1081147,14,,34334579616,2025-11-18 14:15:34.9958301,DataExtend|DataTruncation,Archive,4269808544,C:\$Extend\$UsnJrnl:$J
+FTUIRestore.dat,.dat,1080049,20,1081147,14,,34334579712,2025-11-18 14:15:34.9958301,DataExtend|DataTruncation|Close,Archive,4269808640,C:\$Extend\$UsnJrnl:$J
+CloudConfig.db-journal,.db-journal,314971,12,1081147,14,,34334579808,2025-11-18 14:15:34.9988295,FileCreate,Archive,4269808736,C:\$Extend\$UsnJrnl:$J
+CloudConfig.db-journal,.db-journal,314971,12,1081147,14,,34334579912,2025-11-18 14:15:34.9988295,DataExtend|FileCreate,Archive,4269808840,C:\$Extend\$UsnJrnl:$J
+CloudConfig.db-journal,.db-journal,314971,12,1081147,14,,34334580016,2025-11-18 14:15:35.0008289,DataOverwrite|DataExtend|FileCreate,Archive,4269808944,C:\$Extend\$UsnJrnl:$J
+CloudConfig.db,.db,1081641,15,1081147,14,,34334580120,2025-11-18 14:15:35.0018289,DataOverwrite,Archive,4269809048,C:\$Extend\$UsnJrnl:$J
+CloudConfig.db-journal,.db-journal,314971,12,1081147,14,,34334580208,2025-11-18 14:15:35.0028293,DataOverwrite|DataExtend|FileCreate|Close,Archive,4269809136,C:\$Extend\$UsnJrnl:$J
+CloudConfig.db-journal,.db-journal,314971,12,1081147,14,,34334580312,2025-11-18 14:15:35.0028293,FileDelete|Close,Archive,4269809240,C:\$Extend\$UsnJrnl:$J
+CloudConfig.db-journal,.db-journal,314971,13,1081147,14,,34334580416,2025-11-18 14:15:35.0038291,FileCreate,Archive,4269809344,C:\$Extend\$UsnJrnl:$J
+CloudConfig.db-journal,.db-journal,314971,13,1081147,14,,34334580520,2025-11-18 14:15:35.0038291,DataExtend|FileCreate,Archive,4269809448,C:\$Extend\$UsnJrnl:$J
+CloudConfig.db-journal,.db-journal,314971,13,1081147,14,,34334580624,2025-11-18 14:15:35.0048307,DataOverwrite|DataExtend|FileCreate,Archive,4269809552,C:\$Extend\$UsnJrnl:$J
+CloudConfig.db-journal,.db-journal,314971,13,1081147,14,,34334580736,2025-11-18 14:15:35.0066271,DataOverwrite|DataExtend|FileCreate|Close,Archive,4269809664,C:\$Extend\$UsnJrnl:$J
+CloudConfig.db-journal,.db-journal,314971,13,1081147,14,,34334580840,2025-11-18 14:15:35.0066271,RenameOldName,Archive,4269809768,C:\$Extend\$UsnJrnl:$J
+000D00000004CE5B05875CD7,,314971,13,29,1,,34334580944,2025-11-18 14:15:35.0066271,RenameNewName,Archive,4269809872,C:\$Extend\$UsnJrnl:$J
+CloudConfig.db-journal,.db-journal,538828,80,1081147,14,,34334581056,2025-11-18 14:15:35.0078321,FileCreate,Archive,4269809984,C:\$Extend\$UsnJrnl:$J
+CloudConfig.db-journal,.db-journal,538828,80,1081147,14,,34334581160,2025-11-18 14:15:35.0078321,DataExtend|FileCreate,Archive,4269810088,C:\$Extend\$UsnJrnl:$J
+CloudConfig.db-journal,.db-journal,538828,80,1081147,14,,34334581264,2025-11-18 14:15:35.0088353,DataOverwrite|DataExtend|FileCreate,Archive,4269810192,C:\$Extend\$UsnJrnl:$J
+CloudConfig.db-journal,.db-journal,538828,80,1081147,14,,34334581368,2025-11-18 14:15:35.0098344,DataOverwrite|DataExtend|FileCreate|Close,Archive,4269810296,C:\$Extend\$UsnJrnl:$J
+CloudConfig.db-journal,.db-journal,538828,80,1081147,14,,34334581472,2025-11-18 14:15:35.0108347,RenameOldName,Archive,4269810400,C:\$Extend\$UsnJrnl:$J
+00500000000838CC0B228C90,,538828,80,29,1,,34334581576,2025-11-18 14:15:35.0108347,RenameNewName,Archive,4269810504,C:\$Extend\$UsnJrnl:$J
+CloudConfig.db-journal,.db-journal,799731,15,1081147,14,,34334581688,2025-11-18 14:15:35.0108347,FileCreate,Archive,4269810616,C:\$Extend\$UsnJrnl:$J
+CloudConfig.db-journal,.db-journal,799731,15,1081147,14,,34334581792,2025-11-18 14:15:35.0108347,DataExtend|FileCreate,Archive,4269810720,C:\$Extend\$UsnJrnl:$J
+CloudConfig.db-journal,.db-journal,799731,15,1081147,14,,34334581896,2025-11-18 14:15:35.0118353,DataOverwrite|DataExtend|FileCreate,Archive,4269810824,C:\$Extend\$UsnJrnl:$J
+CloudConfig.db-journal,.db-journal,799731,15,1081147,14,,34334582000,2025-11-18 14:15:35.0128345,DataOverwrite|DataExtend|FileCreate|Close,Archive,4269810928,C:\$Extend\$UsnJrnl:$J
+CloudConfig.db-journal,.db-journal,799731,15,1081147,14,,34334582104,2025-11-18 14:15:35.0143359,RenameOldName,Archive,4269811032,C:\$Extend\$UsnJrnl:$J
+000F0000000C33F31C26E2D9,,799731,15,29,1,,34334582208,2025-11-18 14:15:35.0143359,RenameNewName,Archive,4269811136,C:\$Extend\$UsnJrnl:$J
+CloudConfig.db-journal,.db-journal,800494,91,1081147,14,,34334582320,2025-11-18 14:15:35.0143359,FileCreate,Archive,4269811248,C:\$Extend\$UsnJrnl:$J
+CloudConfig.db-journal,.db-journal,800494,91,1081147,14,,34334582424,2025-11-18 14:15:35.0143359,DataExtend|FileCreate,Archive,4269811352,C:\$Extend\$UsnJrnl:$J
+CloudConfig.db-journal,.db-journal,800494,91,1081147,14,,34334582528,2025-11-18 14:15:35.0153385,DataOverwrite|DataExtend|FileCreate,Archive,4269811456,C:\$Extend\$UsnJrnl:$J
+CloudConfig.db-journal,.db-journal,800494,91,1081147,14,,34334582632,2025-11-18 14:15:35.0163379,DataOverwrite|DataExtend|FileCreate|Close,Archive,4269811560,C:\$Extend\$UsnJrnl:$J
+CloudConfig.db-journal,.db-journal,800494,91,1081147,14,,34334582736,2025-11-18 14:15:35.0173388,RenameOldName,Archive,4269811664,C:\$Extend\$UsnJrnl:$J
+005B0000000C36EE28BC937B,,800494,91,29,1,,34334582840,2025-11-18 14:15:35.0173388,RenameNewName,Archive,4269811768,C:\$Extend\$UsnJrnl:$J
+CloudConfig.db-journal,.db-journal,801297,37,1081147,14,,34334582952,2025-11-18 14:15:35.0173388,FileCreate,Archive,4269811880,C:\$Extend\$UsnJrnl:$J
+CloudConfig.db-journal,.db-journal,801297,37,1081147,14,,34334583056,2025-11-18 14:15:35.0173388,DataExtend|FileCreate,Archive,4269811984,C:\$Extend\$UsnJrnl:$J
+CloudConfig.db-journal,.db-journal,801297,37,1081147,14,,34334583160,2025-11-18 14:15:35.0193380,DataOverwrite|DataExtend|FileCreate,Archive,4269812088,C:\$Extend\$UsnJrnl:$J
+CloudConfig.db-journal,.db-journal,801297,37,1081147,14,,34334583264,2025-11-18 14:15:35.0203384,DataOverwrite|DataExtend|FileCreate|Close,Archive,4269812192,C:\$Extend\$UsnJrnl:$J
+CloudConfig.db-journal,.db-journal,801297,37,1081147,14,,34334583368,2025-11-18 14:15:35.0213381,RenameOldName,Archive,4269812296,C:\$Extend\$UsnJrnl:$J
+00250000000C3A1134322118,,801297,37,29,1,,34334583472,2025-11-18 14:15:35.0213381,RenameNewName,Archive,4269812400,C:\$Extend\$UsnJrnl:$J
+CloudConfig.db-journal,.db-journal,801347,37,1081147,14,,34334583584,2025-11-18 14:15:35.0213381,FileCreate,Archive,4269812512,C:\$Extend\$UsnJrnl:$J
+CloudConfig.db-journal,.db-journal,801347,37,1081147,14,,34334583688,2025-11-18 14:15:35.0213381,DataExtend|FileCreate,Archive,4269812616,C:\$Extend\$UsnJrnl:$J
+CloudConfig.db-journal,.db-journal,801347,37,1081147,14,,34334583792,2025-11-18 14:15:35.0233382,DataOverwrite|DataExtend|FileCreate,Archive,4269812720,C:\$Extend\$UsnJrnl:$J
+CloudConfig.db-journal,.db-journal,801347,37,1081147,14,,34334583896,2025-11-18 14:15:35.0243379,DataOverwrite|DataExtend|FileCreate|Close,Archive,4269812824,C:\$Extend\$UsnJrnl:$J
+CloudConfig.db-journal,.db-journal,801347,37,1081147,14,,34334584000,2025-11-18 14:15:35.0243379,RenameOldName,Archive,4269812928,C:\$Extend\$UsnJrnl:$J
+00250000000C3A43423362D2,,801347,37,29,1,,34334584104,2025-11-18 14:15:35.0243379,RenameNewName,Archive,4269813032,C:\$Extend\$UsnJrnl:$J
+CloudConfig.db-journal,.db-journal,801348,29,1081147,14,,34334584216,2025-11-18 14:15:35.0253378,FileCreate,Archive,4269813144,C:\$Extend\$UsnJrnl:$J
+CloudConfig.db-journal,.db-journal,801348,29,1081147,14,,34334584320,2025-11-18 14:15:35.0253378,DataExtend|FileCreate,Archive,4269813248,C:\$Extend\$UsnJrnl:$J
+CloudConfig.db-journal,.db-journal,801348,29,1081147,14,,34334584424,2025-11-18 14:15:35.0263379,DataOverwrite|DataExtend|FileCreate,Archive,4269813352,C:\$Extend\$UsnJrnl:$J
+CloudConfig.db-journal,.db-journal,801348,29,1081147,14,,34334584528,2025-11-18 14:15:35.0283389,DataOverwrite|DataExtend|FileCreate|Close,Archive,4269813456,C:\$Extend\$UsnJrnl:$J
+CloudConfig.db-journal,.db-journal,801348,29,1081147,14,,34334584632,2025-11-18 14:15:35.0283389,RenameOldName,Archive,4269813560,C:\$Extend\$UsnJrnl:$J
+001D0000000C3A4469813407,,801348,29,29,1,,34334584832,2025-11-18 14:15:35.0283389,RenameNewName,Archive,4269813760,C:\$Extend\$UsnJrnl:$J
+CloudConfig.db-journal,.db-journal,801358,37,1081147,14,,34334584944,2025-11-18 14:15:35.0293381,FileCreate,Archive,4269813872,C:\$Extend\$UsnJrnl:$J
+CloudConfig.db-journal,.db-journal,801358,37,1081147,14,,34334585048,2025-11-18 14:15:35.0293381,DataExtend|FileCreate,Archive,4269813976,C:\$Extend\$UsnJrnl:$J
+CloudConfig.db-journal,.db-journal,801358,37,1081147,14,,34334585152,2025-11-18 14:15:35.0313379,DataOverwrite|DataExtend|FileCreate,Archive,4269814080,C:\$Extend\$UsnJrnl:$J
+CloudConfig.db-journal,.db-journal,801358,37,1081147,14,,34334585256,2025-11-18 14:15:35.0323376,DataOverwrite|DataExtend|FileCreate|Close,Archive,4269814184,C:\$Extend\$UsnJrnl:$J
+CloudConfig.db-journal,.db-journal,801358,37,1081147,14,,34334585360,2025-11-18 14:15:35.0333382,RenameOldName,Archive,4269814288,C:\$Extend\$UsnJrnl:$J
+00250000000C3A4E18E13991,,801358,37,29,1,,34334585464,2025-11-18 14:15:35.0333382,RenameNewName,Archive,4269814392,C:\$Extend\$UsnJrnl:$J
+CloudConfig.db-journal,.db-journal,801363,30,1081147,14,,34334585576,2025-11-18 14:15:35.0333382,FileCreate,Archive,4269814504,C:\$Extend\$UsnJrnl:$J
+CloudConfig.db-journal,.db-journal,801363,30,1081147,14,,34334585680,2025-11-18 14:15:35.0333382,DataExtend|FileCreate,Archive,4269814608,C:\$Extend\$UsnJrnl:$J
+CloudConfig.db-journal,.db-journal,801363,30,1081147,14,,34334585784,2025-11-18 14:15:35.0343376,DataOverwrite|DataExtend|FileCreate,Archive,4269814712,C:\$Extend\$UsnJrnl:$J
+CloudConfig.db-journal,.db-journal,801363,30,1081147,14,,34334585888,2025-11-18 14:15:35.0363393,DataOverwrite|DataExtend|FileCreate|Close,Archive,4269814816,C:\$Extend\$UsnJrnl:$J
+CloudConfig.db-journal,.db-journal,801363,30,1081147,14,,34334585992,2025-11-18 14:15:35.0373380,RenameOldName,Archive,4269814920,C:\$Extend\$UsnJrnl:$J
+001E0000000C3A53114014A5,,801363,30,29,1,,34334586096,2025-11-18 14:15:35.0373380,RenameNewName,Archive,4269815024,C:\$Extend\$UsnJrnl:$J
+CloudConfig.db-journal,.db-journal,801446,33,1081147,14,,34334586208,2025-11-18 14:15:35.0373380,FileCreate,Archive,4269815136,C:\$Extend\$UsnJrnl:$J
+CloudConfig.db-journal,.db-journal,801446,33,1081147,14,,34334586312,2025-11-18 14:15:35.0373380,DataExtend|FileCreate,Archive,4269815240,C:\$Extend\$UsnJrnl:$J
+CloudConfig.db-journal,.db-journal,801446,33,1081147,14,,34334586416,2025-11-18 14:15:35.0383378,DataOverwrite|DataExtend|FileCreate,Archive,4269815344,C:\$Extend\$UsnJrnl:$J
+CloudConfig.db-journal,.db-journal,801446,33,1081147,14,,34334586520,2025-11-18 14:15:35.0393381,DataOverwrite|DataExtend|FileCreate|Close,Archive,4269815448,C:\$Extend\$UsnJrnl:$J
+CloudConfig.db-journal,.db-journal,801446,33,1081147,14,,34334586624,2025-11-18 14:15:35.0403378,RenameOldName,Archive,4269815552,C:\$Extend\$UsnJrnl:$J
+00210000000C3AA63C8E4A64,,801446,33,29,1,,34334586728,2025-11-18 14:15:35.0403378,RenameNewName,Archive,4269815656,C:\$Extend\$UsnJrnl:$J
+CloudConfig.db-journal,.db-journal,801520,68,1081147,14,,34334586840,2025-11-18 14:15:35.0403378,FileCreate,Archive,4269815768,C:\$Extend\$UsnJrnl:$J
+CloudConfig.db-journal,.db-journal,801520,68,1081147,14,,34334586944,2025-11-18 14:15:35.0403378,DataExtend|FileCreate,Archive,4269815872,C:\$Extend\$UsnJrnl:$J
+CloudConfig.db-journal,.db-journal,801520,68,1081147,14,,34334587048,2025-11-18 14:15:35.0413378,DataOverwrite|DataExtend|FileCreate,Archive,4269815976,C:\$Extend\$UsnJrnl:$J
+CloudConfig.db-journal,.db-journal,801520,68,1081147,14,,34334587152,2025-11-18 14:15:35.0433381,DataOverwrite|DataExtend|FileCreate|Close,Archive,4269816080,C:\$Extend\$UsnJrnl:$J
+CloudConfig.db-journal,.db-journal,801520,68,1081147,14,,34334587256,2025-11-18 14:15:35.0433381,RenameOldName,Archive,4269816184,C:\$Extend\$UsnJrnl:$J
+00440000000C3AF01A7F8E8D,,801520,68,29,1,,34334587360,2025-11-18 14:15:35.0433381,RenameNewName,Archive,4269816288,C:\$Extend\$UsnJrnl:$J
+CloudConfig.db-journal,.db-journal,801570,43,1081147,14,,34334587472,2025-11-18 14:15:35.0443377,FileCreate,Archive,4269816400,C:\$Extend\$UsnJrnl:$J
+CloudConfig.db-journal,.db-journal,801570,43,1081147,14,,34334587576,2025-11-18 14:15:35.0443377,DataExtend|FileCreate,Archive,4269816504,C:\$Extend\$UsnJrnl:$J
+CloudConfig.db-journal,.db-journal,801570,43,1081147,14,,34334587680,2025-11-18 14:15:35.0453391,DataOverwrite|DataExtend|FileCreate,Archive,4269816608,C:\$Extend\$UsnJrnl:$J
+CloudConfig.db-journal,.db-journal,801570,43,1081147,14,,34334587784,2025-11-18 14:15:35.0463378,DataOverwrite|DataExtend|FileCreate|Close,Archive,4269816712,C:\$Extend\$UsnJrnl:$J
+CloudConfig.db-journal,.db-journal,801570,43,1081147,14,,34334587888,2025-11-18 14:15:35.0473399,RenameOldName,Archive,4269816816,C:\$Extend\$UsnJrnl:$J
+002B0000000C3B2261EF495D,,801570,43,29,1,,34334587992,2025-11-18 14:15:35.0473399,RenameNewName,Archive,4269816920,C:\$Extend\$UsnJrnl:$J
+CloudConfig.db-journal,.db-journal,805883,36,1081147,14,,34334588104,2025-11-18 14:15:35.0473399,FileCreate,Archive,4269817032,C:\$Extend\$UsnJrnl:$J
+CloudConfig.db-journal,.db-journal,805883,36,1081147,14,,34334588208,2025-11-18 14:15:35.0473399,DataExtend|FileCreate,Archive,4269817136,C:\$Extend\$UsnJrnl:$J
+CloudConfig.db-journal,.db-journal,805883,36,1081147,14,,34334588312,2025-11-18 14:15:35.0483387,DataOverwrite|DataExtend|FileCreate,Archive,4269817240,C:\$Extend\$UsnJrnl:$J
+CloudConfig.db-journal,.db-journal,805883,36,1081147,14,,34334588416,2025-11-18 14:15:35.0493384,DataOverwrite|DataExtend|FileCreate|Close,Archive,4269817344,C:\$Extend\$UsnJrnl:$J
+CloudConfig.db-journal,.db-journal,805883,36,1081147,14,,34334588520,2025-11-18 14:15:35.0503378,RenameOldName,Archive,4269817448,C:\$Extend\$UsnJrnl:$J
+00240000000C4BFB0C7475E6,,805883,36,29,1,,34334588624,2025-11-18 14:15:35.0503378,RenameNewName,Archive,4269817552,C:\$Extend\$UsnJrnl:$J
+CloudConfig.db-journal,.db-journal,806559,36,1081147,14,,34334588736,2025-11-18 14:15:35.0503378,FileCreate,Archive,4269817664,C:\$Extend\$UsnJrnl:$J
+CloudConfig.db-journal,.db-journal,806559,36,1081147,14,,34334588928,2025-11-18 14:15:35.0503378,DataExtend|FileCreate,Archive,4269817856,C:\$Extend\$UsnJrnl:$J
+CloudConfig.db-journal,.db-journal,806559,36,1081147,14,,34334589032,2025-11-18 14:15:35.0513380,DataOverwrite|DataExtend|FileCreate,Archive,4269817960,C:\$Extend\$UsnJrnl:$J
+CloudConfig.db-journal,.db-journal,806559,36,1081147,14,,34334589136,2025-11-18 14:15:35.0533385,DataOverwrite|DataExtend|FileCreate|Close,Archive,4269818064,C:\$Extend\$UsnJrnl:$J
+CloudConfig.db-journal,.db-journal,806559,36,1081147,14,,34334589240,2025-11-18 14:15:35.0533385,RenameOldName,Archive,4269818168,C:\$Extend\$UsnJrnl:$J
+00240000000C4E9F3F6FF01E,,806559,36,29,1,,34334589344,2025-11-18 14:15:35.0533385,RenameNewName,Archive,4269818272,C:\$Extend\$UsnJrnl:$J
+CloudConfig.db-journal,.db-journal,806676,26,1081147,14,,34334589456,2025-11-18 14:15:35.0543388,FileCreate,Archive,4269818384,C:\$Extend\$UsnJrnl:$J
+CloudConfig.db-journal,.db-journal,806676,26,1081147,14,,34334589560,2025-11-18 14:15:35.0543388,DataExtend|FileCreate,Archive,4269818488,C:\$Extend\$UsnJrnl:$J
+CloudConfig.db-journal,.db-journal,806676,26,1081147,14,,34334589664,2025-11-18 14:15:35.0553383,DataOverwrite|DataExtend|FileCreate,Archive,4269818592,C:\$Extend\$UsnJrnl:$J
+CloudConfig.db-journal,.db-journal,806676,26,1081147,14,,34334589768,2025-11-18 14:15:35.0563378,DataOverwrite|DataExtend|FileCreate|Close,Archive,4269818696,C:\$Extend\$UsnJrnl:$J
+CloudConfig.db-journal,.db-journal,806676,26,1081147,14,,34334589872,2025-11-18 14:15:35.0573380,RenameOldName,Archive,4269818800,C:\$Extend\$UsnJrnl:$J
+001A0000000C4F140D41238F,,806676,26,29,1,,34334589976,2025-11-18 14:15:35.0573380,RenameNewName,Archive,4269818904,C:\$Extend\$UsnJrnl:$J
+CloudConfig.db-journal,.db-journal,807239,34,1081147,14,,34334590088,2025-11-18 14:15:35.0573380,FileCreate,Archive,4269819016,C:\$Extend\$UsnJrnl:$J
+CloudConfig.db-journal,.db-journal,807239,34,1081147,14,,34334590192,2025-11-18 14:15:35.0573380,DataExtend|FileCreate,Archive,4269819120,C:\$Extend\$UsnJrnl:$J
+CloudConfig.db-journal,.db-journal,807239,34,1081147,14,,34334590296,2025-11-18 14:15:35.0593382,DataOverwrite|DataExtend|FileCreate,Archive,4269819224,C:\$Extend\$UsnJrnl:$J
+CloudConfig.db-journal,.db-journal,807239,34,1081147,14,,34334590400,2025-11-18 14:15:35.0603379,DataOverwrite|DataExtend|FileCreate|Close,Archive,4269819328,C:\$Extend\$UsnJrnl:$J
+CloudConfig.db-journal,.db-journal,807239,34,1081147,14,,34334590504,2025-11-18 14:15:35.0603379,RenameOldName,Archive,4269819432,C:\$Extend\$UsnJrnl:$J
+00220000000C5147597DEB63,,807239,34,29,1,,34334590608,2025-11-18 14:15:35.0603379,RenameNewName,Archive,4269819536,C:\$Extend\$UsnJrnl:$J
+CloudConfig.db-journal,.db-journal,809486,36,1081147,14,,34334590720,2025-11-18 14:15:35.0613379,FileCreate,Archive,4269819648,C:\$Extend\$UsnJrnl:$J
+CloudConfig.db-journal,.db-journal,809486,36,1081147,14,,34334590824,2025-11-18 14:15:35.0613379,DataExtend|FileCreate,Archive,4269819752,C:\$Extend\$UsnJrnl:$J
+CloudConfig.db-journal,.db-journal,809486,36,1081147,14,,34334590928,2025-11-18 14:15:35.0623384,DataOverwrite|DataExtend|FileCreate,Archive,4269819856,C:\$Extend\$UsnJrnl:$J
+CloudConfig.db-journal,.db-journal,809486,36,1081147,14,,34334591032,2025-11-18 14:15:35.0633378,DataOverwrite|DataExtend|FileCreate|Close,Archive,4269819960,C:\$Extend\$UsnJrnl:$J
+CloudConfig.db-journal,.db-journal,809486,36,1081147,14,,34334591136,2025-11-18 14:15:35.0643384,RenameOldName,Archive,4269820064,C:\$Extend\$UsnJrnl:$J
+00240000000C5A0E40C87753,,809486,36,29,1,,34334591240,2025-11-18 14:15:35.0643384,RenameNewName,Archive,4269820168,C:\$Extend\$UsnJrnl:$J
+CloudConfig.db,.db,1081641,15,1081147,14,,34334591352,2025-11-18 14:15:35.0643384,DataOverwrite|Close,Archive,4269820280,C:\$Extend\$UsnJrnl:$J
+000D00000004CE5B05875CD7,,314971,13,29,1,,34334591440,2025-11-18 14:15:35.1603655,FileDelete|RenameNewName|Close,Archive,4269820368,C:\$Extend\$UsnJrnl:$J
+00440000000C3AF01A7F8E8D,,801520,68,29,1,,34334591552,2025-11-18 14:15:35.1603655,FileDelete|RenameNewName|Close,Archive,4269820480,C:\$Extend\$UsnJrnl:$J
+00500000000838CC0B228C90,,538828,80,29,1,,34334591664,2025-11-18 14:15:35.1603655,FileDelete|RenameNewName|Close,Archive,4269820592,C:\$Extend\$UsnJrnl:$J
+000F0000000C33F31C26E2D9,,799731,15,29,1,,34334591776,2025-11-18 14:15:35.1603655,FileDelete|RenameNewName|Close,Archive,4269820704,C:\$Extend\$UsnJrnl:$J
+005B0000000C36EE28BC937B,,800494,91,29,1,,34334591888,2025-11-18 14:15:35.1603655,FileDelete|RenameNewName|Close,Archive,4269820816,C:\$Extend\$UsnJrnl:$J
+00250000000C3A1134322118,,801297,37,29,1,,34334592000,2025-11-18 14:15:35.1613721,FileDelete|RenameNewName|Close,Archive,4269820928,C:\$Extend\$UsnJrnl:$J
+00240000000C5A0E40C87753,,809486,36,29,1,,34334592112,2025-11-18 14:15:35.1613721,FileDelete|RenameNewName|Close,Archive,4269821040,C:\$Extend\$UsnJrnl:$J
+00250000000C3A43423362D2,,801347,37,29,1,,34334592224,2025-11-18 14:15:35.1613721,FileDelete|RenameNewName|Close,Archive,4269821152,C:\$Extend\$UsnJrnl:$J
+001D0000000C3A4469813407,,801348,29,29,1,,34334592336,2025-11-18 14:15:35.1613721,FileDelete|RenameNewName|Close,Archive,4269821264,C:\$Extend\$UsnJrnl:$J
+00250000000C3A4E18E13991,,801358,37,29,1,,34334592448,2025-11-18 14:15:35.1613721,FileDelete|RenameNewName|Close,Archive,4269821376,C:\$Extend\$UsnJrnl:$J
+001E0000000C3A53114014A5,,801363,30,29,1,,34334592560,2025-11-18 14:15:35.1613721,FileDelete|RenameNewName|Close,Archive,4269821488,C:\$Extend\$UsnJrnl:$J
+00210000000C3AA63C8E4A64,,801446,33,29,1,,34334592672,2025-11-18 14:15:35.1613721,FileDelete|RenameNewName|Close,Archive,4269821600,C:\$Extend\$UsnJrnl:$J
+002B0000000C3B2261EF495D,,801570,43,29,1,,34334592784,2025-11-18 14:15:35.1613721,FileDelete|RenameNewName|Close,Archive,4269821712,C:\$Extend\$UsnJrnl:$J
+00220000000C5147597DEB63,,807239,34,29,1,,34334592896,2025-11-18 14:15:35.1613721,FileDelete|RenameNewName|Close,Archive,4269821824,C:\$Extend\$UsnJrnl:$J
+001A0000000C4F140D41238F,,806676,26,29,1,,34334593024,2025-11-18 14:15:35.1613721,FileDelete|RenameNewName|Close,Archive,4269821952,C:\$Extend\$UsnJrnl:$J
+00240000000C4E9F3F6FF01E,,806559,36,29,1,,34334593136,2025-11-18 14:15:35.1613721,FileDelete|RenameNewName|Close,Archive,4269822064,C:\$Extend\$UsnJrnl:$J
+00240000000C4BFB0C7475E6,,805883,36,29,1,,34334593248,2025-11-18 14:15:35.1613721,FileDelete|RenameNewName|Close,Archive,4269822176,C:\$Extend\$UsnJrnl:$J
+dac8ecf6-c4c7-4946-8618-3b5823f7754c.tmp,.tmp,314971,14,218494,17,,34334593360,2025-11-18 14:15:36.2279714,FileCreate,Archive,4269822288,C:\$Extend\$UsnJrnl:$J
+dac8ecf6-c4c7-4946-8618-3b5823f7754c.tmp,.tmp,314971,14,218494,17,,34334593504,2025-11-18 14:15:36.2279714,DataExtend|FileCreate,Archive,4269822432,C:\$Extend\$UsnJrnl:$J
+dac8ecf6-c4c7-4946-8618-3b5823f7754c.tmp,.tmp,314971,14,218494,17,,34334593648,2025-11-18 14:15:36.2289882,DataExtend|FileCreate|Close,Archive,4269822576,C:\$Extend\$UsnJrnl:$J
+dac8ecf6-c4c7-4946-8618-3b5823f7754c.tmp,.tmp,314971,14,218494,17,,34334593792,2025-11-18 14:15:36.2299719,BasicInfoChange,Archive,4269822720,C:\$Extend\$UsnJrnl:$J
+dac8ecf6-c4c7-4946-8618-3b5823f7754c.tmp,.tmp,314971,14,218494,17,,34334593936,2025-11-18 14:15:36.2299719,SecurityChange|BasicInfoChange,Archive,4269822864,C:\$Extend\$UsnJrnl:$J
+TransportSecurity~RF267a1fd.TMP,.TMP,538828,81,218494,17,,34334594080,2025-11-18 14:15:36.2299719,FileCreate,Hidden|Archive|Temporary,4269823008,C:\$Extend\$UsnJrnl:$J
+TransportSecurity~RF267a1fd.TMP,.TMP,538828,81,218494,17,,34334594208,2025-11-18 14:15:36.2299719,FileCreate|Close,Hidden|Archive|Temporary,4269823136,C:\$Extend\$UsnJrnl:$J
+TransportSecurity~RF267a1fd.TMP,.TMP,538828,81,218494,17,,34334594336,2025-11-18 14:15:36.2314060,FileDelete|Close,Hidden|Archive|Temporary,4269823264,C:\$Extend\$UsnJrnl:$J
+TransportSecurity,,498479,91,218494,17,,34334594464,2025-11-18 14:15:36.2314060,RenameOldName,Archive,4269823392,C:\$Extend\$UsnJrnl:$J
+TransportSecurity~RF267a1fd.TMP,.TMP,498479,91,218494,17,,34334594560,2025-11-18 14:15:36.2314060,RenameNewName,Archive,4269823488,C:\$Extend\$UsnJrnl:$J
+dac8ecf6-c4c7-4946-8618-3b5823f7754c.tmp,.tmp,314971,14,218494,17,,34334594688,2025-11-18 14:15:36.2327929,SecurityChange|RenameOldName|BasicInfoChange,Archive,4269823616,C:\$Extend\$UsnJrnl:$J
+TransportSecurity,,314971,14,218494,17,,34334594832,2025-11-18 14:15:36.2327929,SecurityChange|RenameNewName|BasicInfoChange,Archive,4269823760,C:\$Extend\$UsnJrnl:$J
+TransportSecurity~RF267a1fd.TMP,.TMP,498479,91,218494,17,,34334594928,2025-11-18 14:15:36.2327929,RenameNewName|Close,Archive,4269823856,C:\$Extend\$UsnJrnl:$J
+TransportSecurity,,314971,14,218494,17,,34334595056,2025-11-18 14:15:36.2327929,SecurityChange|RenameNewName|BasicInfoChange|Close,Archive,4269823984,C:\$Extend\$UsnJrnl:$J
+TransportSecurity~RF267a1fd.TMP,.TMP,498479,91,218494,17,,34334595152,2025-11-18 14:15:36.2340827,FileDelete|Close,Archive,4269824080,C:\$Extend\$UsnJrnl:$J
+UrlSoceng.store.4_13407948938078372,.4_13407948938078372,498479,92,48880,82,,34334595280,2025-11-18 14:15:38.0774455,FileCreate,Archive,4269824208,C:\$Extend\$UsnJrnl:$J
+UrlSoceng.store.4_13407948938078372,.4_13407948938078372,498479,92,48880,82,,34334595416,2025-11-18 14:15:38.0825802,DataExtend|FileCreate,Archive,4269824344,C:\$Extend\$UsnJrnl:$J
+UrlSoceng.store.4_13407948938078372,.4_13407948938078372,498479,92,48880,82,,34334595552,2025-11-18 14:15:38.2349657,DataExtend|FileCreate|Close,Archive,4269824480,C:\$Extend\$UsnJrnl:$J
+UrlSoceng.store_new,.store_new,538828,82,48880,82,,34334595688,2025-11-18 14:15:38.2359663,FileCreate,Archive,4269824616,C:\$Extend\$UsnJrnl:$J
+UrlSoceng.store_new,.store_new,538828,82,48880,82,,34334595792,2025-11-18 14:15:38.2359663,DataExtend|FileCreate,Archive,4269824720,C:\$Extend\$UsnJrnl:$J
+UrlSoceng.store_new,.store_new,538828,82,48880,82,,34334595896,2025-11-18 14:15:38.2359663,DataExtend|FileCreate|Close,Archive,4269824824,C:\$Extend\$UsnJrnl:$J
+UrlSoceng.store,.store,367041,25,48880,82,,34334596000,2025-11-18 14:15:38.2761016,FileDelete|Close,Archive,4269824928,C:\$Extend\$UsnJrnl:$J
+UrlSoceng.store_new,.store_new,538828,82,48880,82,,34334596096,2025-11-18 14:15:38.2761016,RenameOldName,Archive,4269825024,C:\$Extend\$UsnJrnl:$J
+UrlSoceng.store,.store,538828,82,48880,82,,34334596200,2025-11-18 14:15:38.2761016,RenameNewName,Archive,4269825128,C:\$Extend\$UsnJrnl:$J
+UrlSoceng.store,.store,538828,82,48880,82,,34334596296,2025-11-18 14:15:38.2761016,RenameNewName|Close,Archive,4269825224,C:\$Extend\$UsnJrnl:$J
+UrlSoceng.store.4_13407945338104575,.4_13407945338104575,130848,153,48880,82,,34334596392,2025-11-18 14:15:38.2775374,FileDelete|Close,Archive,4269825320,C:\$Extend\$UsnJrnl:$J
+UrlMalware.store.4_13407948938279373,.4_13407948938279373,130848,154,48880,82,,34334596528,2025-11-18 14:15:38.2793356,FileCreate,Archive,4269825456,C:\$Extend\$UsnJrnl:$J
+UrlMalware.store.4_13407948938279373,.4_13407948938279373,130848,154,48880,82,,34334596664,2025-11-18 14:15:38.2793356,DataExtend|FileCreate,Archive,4269825592,C:\$Extend\$UsnJrnl:$J
+UrlMalware.store.4_13407948938279373,.4_13407948938279373,130848,154,48880,82,,34334596800,2025-11-18 14:15:38.2793356,DataExtend|FileCreate|Close,Archive,4269825728,C:\$Extend\$UsnJrnl:$J
+UrlMalware.store_new,.store_new,367041,26,48880,82,,34334596936,2025-11-18 14:15:38.2793356,FileCreate,Archive,4269825864,C:\$Extend\$UsnJrnl:$J
+UrlMalware.store_new,.store_new,367041,26,48880,82,,34334597120,2025-11-18 14:15:38.2802989,DataExtend|FileCreate,Archive,4269826048,C:\$Extend\$UsnJrnl:$J
+UrlMalware.store_new,.store_new,367041,26,48880,82,,34334597224,2025-11-18 14:15:38.2802989,DataExtend|FileCreate|Close,Archive,4269826152,C:\$Extend\$UsnJrnl:$J
+UrlMalware.store,.store,199345,68,48880,82,,34334597328,2025-11-18 14:15:38.2814223,FileDelete|Close,Archive,4269826256,C:\$Extend\$UsnJrnl:$J
+UrlMalware.store_new,.store_new,367041,26,48880,82,,34334597424,2025-11-18 14:15:38.2814223,RenameOldName,Archive,4269826352,C:\$Extend\$UsnJrnl:$J
+UrlMalware.store,.store,367041,26,48880,82,,34334597528,2025-11-18 14:15:38.2814223,RenameNewName,Archive,4269826456,C:\$Extend\$UsnJrnl:$J
+UrlMalware.store,.store,367041,26,48880,82,,34334597624,2025-11-18 14:15:38.2814223,RenameNewName|Close,Archive,4269826552,C:\$Extend\$UsnJrnl:$J
+UrlMalware.store.4_13407945338271533,.4_13407945338271533,53844,91,48880,82,,34334597720,2025-11-18 14:15:38.2824224,FileDelete|Close,Archive,4269826648,C:\$Extend\$UsnJrnl:$J
+UrlUws.store.4_13407948938282729,.4_13407948938282729,53844,92,48880,82,,34334597856,2025-11-18 14:15:38.2824224,FileCreate,Archive,4269826784,C:\$Extend\$UsnJrnl:$J
+UrlUws.store.4_13407948938282729,.4_13407948938282729,53844,92,48880,82,,34334597984,2025-11-18 14:15:38.2834243,DataExtend|FileCreate,Archive,4269826912,C:\$Extend\$UsnJrnl:$J
+UrlUws.store.4_13407948938282729,.4_13407948938282729,53844,92,48880,82,,34334598112,2025-11-18 14:15:38.2834243,DataExtend|FileCreate|Close,Archive,4269827040,C:\$Extend\$UsnJrnl:$J
+UrlUws.store_new,.store_new,199345,69,48880,82,,34334598240,2025-11-18 14:15:38.2834243,FileCreate,Archive,4269827168,C:\$Extend\$UsnJrnl:$J
+UrlUws.store_new,.store_new,199345,69,48880,82,,34334598336,2025-11-18 14:15:38.2834243,DataExtend|FileCreate,Archive,4269827264,C:\$Extend\$UsnJrnl:$J
+UrlUws.store_new,.store_new,199345,69,48880,82,,34334598432,2025-11-18 14:15:38.2834243,DataExtend|FileCreate|Close,Archive,4269827360,C:\$Extend\$UsnJrnl:$J
+UrlUws.store,.store,159967,59,48880,82,,34334598528,2025-11-18 14:15:38.2854300,FileDelete|Close,Archive,4269827456,C:\$Extend\$UsnJrnl:$J
+UrlUws.store_new,.store_new,199345,69,48880,82,,34334598616,2025-11-18 14:15:38.2854300,RenameOldName,Archive,4269827544,C:\$Extend\$UsnJrnl:$J
+UrlUws.store,.store,199345,69,48880,82,,34334598712,2025-11-18 14:15:38.2854300,RenameNewName,Archive,4269827640,C:\$Extend\$UsnJrnl:$J
+UrlUws.store,.store,199345,69,48880,82,,34334598800,2025-11-18 14:15:38.2854300,RenameNewName|Close,Archive,4269827728,C:\$Extend\$UsnJrnl:$J
+UrlUws.store.4_13407945338274946,.4_13407945338274946,42593,80,48880,82,,34334598888,2025-11-18 14:15:38.2864262,FileDelete|Close,Archive,4269827816,C:\$Extend\$UsnJrnl:$J
+UrlMalBin.store.4_13407948938286786,.4_13407948938286786,42593,81,48880,82,,34334599016,2025-11-18 14:15:38.2864262,FileCreate,Archive,4269827944,C:\$Extend\$UsnJrnl:$J
+UrlMalBin.store.4_13407948938286786,.4_13407948938286786,42593,81,48880,82,,34334599152,2025-11-18 14:15:38.2874245,DataExtend|FileCreate,Archive,4269828080,C:\$Extend\$UsnJrnl:$J
+UrlMalBin.store.4_13407948938286786,.4_13407948938286786,42593,81,48880,82,,34334599288,2025-11-18 14:15:38.2874245,DataExtend|FileCreate|Close,Archive,4269828216,C:\$Extend\$UsnJrnl:$J
+UrlMalBin.store_new,.store_new,159967,60,48880,82,,34334599424,2025-11-18 14:15:38.2874245,FileCreate,Archive,4269828352,C:\$Extend\$UsnJrnl:$J
+UrlMalBin.store_new,.store_new,159967,60,48880,82,,34334599528,2025-11-18 14:15:38.2874245,DataExtend|FileCreate,Archive,4269828456,C:\$Extend\$UsnJrnl:$J
+UrlMalBin.store_new,.store_new,159967,60,48880,82,,34334599632,2025-11-18 14:15:38.2874245,DataExtend|FileCreate|Close,Archive,4269828560,C:\$Extend\$UsnJrnl:$J
+UrlMalBin.store,.store,71651,195,48880,82,,34334599736,2025-11-18 14:15:38.2893857,FileDelete|Close,Archive,4269828664,C:\$Extend\$UsnJrnl:$J
+UrlMalBin.store_new,.store_new,159967,60,48880,82,,34334599832,2025-11-18 14:15:38.2893857,RenameOldName,Archive,4269828760,C:\$Extend\$UsnJrnl:$J
+UrlMalBin.store,.store,159967,60,48880,82,,34334599936,2025-11-18 14:15:38.2893857,RenameNewName,Archive,4269828864,C:\$Extend\$UsnJrnl:$J
+UrlMalBin.store,.store,159967,60,48880,82,,34334600032,2025-11-18 14:15:38.2893857,RenameNewName|Close,Archive,4269828960,C:\$Extend\$UsnJrnl:$J
+UrlMalBin.store.4_13407945338278704,.4_13407945338278704,51845,63,48880,82,,34334600128,2025-11-18 14:15:38.2904445,FileDelete|Close,Archive,4269829056,C:\$Extend\$UsnJrnl:$J
+UrlBilling.store.4_13407948938290768,.4_13407948938290768,51845,64,48880,82,,34334600264,2025-11-18 14:15:38.2904445,FileCreate,Archive,4269829192,C:\$Extend\$UsnJrnl:$J
+UrlBilling.store.4_13407948938290768,.4_13407948938290768,51845,64,48880,82,,34334600400,2025-11-18 14:15:38.2904445,DataExtend|FileCreate,Archive,4269829328,C:\$Extend\$UsnJrnl:$J
+UrlBilling.store.4_13407948938290768,.4_13407948938290768,51845,64,48880,82,,34334600536,2025-11-18 14:15:38.2904445,DataExtend|FileCreate|Close,Archive,4269829464,C:\$Extend\$UsnJrnl:$J
+UrlBilling.store_new,.store_new,71651,196,48880,82,,34334600672,2025-11-18 14:15:38.2914268,FileCreate,Archive,4269829600,C:\$Extend\$UsnJrnl:$J
+UrlBilling.store_new,.store_new,71651,196,48880,82,,34334600776,2025-11-18 14:15:38.2914268,DataExtend|FileCreate,Archive,4269829704,C:\$Extend\$UsnJrnl:$J
+UrlBilling.store_new,.store_new,71651,196,48880,82,,34334600880,2025-11-18 14:15:38.2914268,DataExtend|FileCreate|Close,Archive,4269829808,C:\$Extend\$UsnJrnl:$J
+UrlBilling.store,.store,160017,60,48880,82,,34334600984,2025-11-18 14:15:38.2926833,FileDelete|Close,Archive,4269829912,C:\$Extend\$UsnJrnl:$J
+UrlBilling.store_new,.store_new,71651,196,48880,82,,34334601080,2025-11-18 14:15:38.2926833,RenameOldName,Archive,4269830008,C:\$Extend\$UsnJrnl:$J
+UrlBilling.store,.store,71651,196,48880,82,,34334601216,2025-11-18 14:15:38.2926833,RenameNewName,Archive,4269830144,C:\$Extend\$UsnJrnl:$J
+UrlBilling.store,.store,71651,196,48880,82,,34334601312,2025-11-18 14:15:38.2926833,RenameNewName|Close,Archive,4269830240,C:\$Extend\$UsnJrnl:$J
+UrlBilling.store.4_13407945338281885,.4_13407945338281885,52212,61,48880,82,,34334601408,2025-11-18 14:15:38.2936638,FileDelete|Close,Archive,4269830336,C:\$Extend\$UsnJrnl:$J
+Wifi132232231110320220.tile,.tile,53108,11,107074,2,,34334601544,2025-11-18 14:15:38.9169137,DataOverwrite,Archive|NotContentIndexed,4269830472,C:\$Extend\$UsnJrnl:$J
+Wifi132232231110231331.tile,.tile,53114,11,107074,2,,34334601664,2025-11-18 14:15:38.9173221,DataOverwrite,Archive|NotContentIndexed,4269830592,C:\$Extend\$UsnJrnl:$J
+5e393c6f-ddec-4397-8be2-d7614a580cfd.tmp,.tmp,52212,62,209048,39,,34334601784,2025-11-18 14:15:39.3828411,FileCreate,Archive,4269830712,C:\$Extend\$UsnJrnl:$J
+5e393c6f-ddec-4397-8be2-d7614a580cfd.tmp,.tmp,52212,62,209048,39,,34334601928,2025-11-18 14:15:39.3838481,DataExtend|FileCreate,Archive,4269830856,C:\$Extend\$UsnJrnl:$J
+5e393c6f-ddec-4397-8be2-d7614a580cfd.tmp,.tmp,52212,62,209048,39,,34334602072,2025-11-18 14:15:39.3848749,DataExtend|FileCreate|Close,Archive,4269831000,C:\$Extend\$UsnJrnl:$J
+5e393c6f-ddec-4397-8be2-d7614a580cfd.tmp,.tmp,52212,62,209048,39,,34334602216,2025-11-18 14:15:39.3938497,BasicInfoChange,Archive,4269831144,C:\$Extend\$UsnJrnl:$J
+5e393c6f-ddec-4397-8be2-d7614a580cfd.tmp,.tmp,52212,62,209048,39,,34334602360,2025-11-18 14:15:39.3938497,SecurityChange|BasicInfoChange,Archive,4269831288,C:\$Extend\$UsnJrnl:$J
+TransportSecurity~RF267ae51.TMP,.TMP,160017,61,209048,39,,34334602504,2025-11-18 14:15:39.3938497,FileCreate,Hidden|Archive|Temporary,4269831432,C:\$Extend\$UsnJrnl:$J
+TransportSecurity~RF267ae51.TMP,.TMP,160017,61,209048,39,,34334602632,2025-11-18 14:15:39.3938497,FileCreate|Close,Hidden|Archive|Temporary,4269831560,C:\$Extend\$UsnJrnl:$J
+TransportSecurity~RF267ae51.TMP,.TMP,160017,61,209048,39,,34334602760,2025-11-18 14:15:39.3959263,FileDelete|Close,Hidden|Archive|Temporary,4269831688,C:\$Extend\$UsnJrnl:$J
+TransportSecurity,,260612,39,209048,39,,34334602888,2025-11-18 14:15:39.3959263,RenameOldName,Archive,4269831816,C:\$Extend\$UsnJrnl:$J
+TransportSecurity~RF267ae51.TMP,.TMP,260612,39,209048,39,,34334602984,2025-11-18 14:15:39.3959263,RenameNewName,Archive,4269831912,C:\$Extend\$UsnJrnl:$J
+5e393c6f-ddec-4397-8be2-d7614a580cfd.tmp,.tmp,52212,62,209048,39,,34334603112,2025-11-18 14:15:39.3972785,SecurityChange|RenameOldName|BasicInfoChange,Archive,4269832040,C:\$Extend\$UsnJrnl:$J
+TransportSecurity,,52212,62,209048,39,,34334603256,2025-11-18 14:15:39.3972785,SecurityChange|RenameNewName|BasicInfoChange,Archive,4269832184,C:\$Extend\$UsnJrnl:$J
+TransportSecurity~RF267ae51.TMP,.TMP,260612,39,209048,39,,34334603352,2025-11-18 14:15:39.3972785,RenameNewName|Close,Archive,4269832280,C:\$Extend\$UsnJrnl:$J
+TransportSecurity,,52212,62,209048,39,,34334603480,2025-11-18 14:15:39.3972785,SecurityChange|RenameNewName|BasicInfoChange|Close,Archive,4269832408,C:\$Extend\$UsnJrnl:$J
+TransportSecurity~RF267ae51.TMP,.TMP,260612,39,209048,39,,34334603576,2025-11-18 14:15:39.3972785,FileDelete|Close,Archive,4269832504,C:\$Extend\$UsnJrnl:$J
+3b48c249-ff9c-4461-8433-866da096bcb1.tmp,.tmp,160017,62,34395,48,,34334603704,2025-11-18 14:15:40.4045308,FileCreate,Archive,4269832632,C:\$Extend\$UsnJrnl:$J
+3b48c249-ff9c-4461-8433-866da096bcb1.tmp,.tmp,160017,62,34395,48,,34334603848,2025-11-18 14:15:40.4045308,DataExtend|FileCreate,Archive,4269832776,C:\$Extend\$UsnJrnl:$J
+3b48c249-ff9c-4461-8433-866da096bcb1.tmp,.tmp,160017,62,34395,48,,34334603992,2025-11-18 14:15:40.4067087,DataExtend|FileCreate|Close,Archive,4269832920,C:\$Extend\$UsnJrnl:$J
+3b48c249-ff9c-4461-8433-866da096bcb1.tmp,.tmp,160017,62,34395,48,,34334604136,2025-11-18 14:15:40.4067087,BasicInfoChange,Archive,4269833064,C:\$Extend\$UsnJrnl:$J
+3b48c249-ff9c-4461-8433-866da096bcb1.tmp,.tmp,160017,62,34395,48,,34334604280,2025-11-18 14:15:40.4067087,SecurityChange|BasicInfoChange,Archive,4269833208,C:\$Extend\$UsnJrnl:$J
+Preferences~RF267b249.TMP,.TMP,260612,40,34395,48,,34334604424,2025-11-18 14:15:40.4067087,FileCreate,Hidden|Archive|Temporary,4269833352,C:\$Extend\$UsnJrnl:$J
+Preferences~RF267b249.TMP,.TMP,260612,40,34395,48,,34334604536,2025-11-18 14:15:40.4067087,FileCreate|Close,Hidden|Archive|Temporary,4269833464,C:\$Extend\$UsnJrnl:$J
+Preferences~RF267b249.TMP,.TMP,260612,40,34395,48,,34334604648,2025-11-18 14:15:40.4084001,FileDelete|Close,Hidden|Archive|Temporary,4269833576,C:\$Extend\$UsnJrnl:$J
+Preferences,,176028,74,34395,48,,34334604760,2025-11-18 14:15:40.4084001,RenameOldName,Archive,4269833688,C:\$Extend\$UsnJrnl:$J
+Preferences~RF267b249.TMP,.TMP,176028,74,34395,48,,34334604848,2025-11-18 14:15:40.4084001,RenameNewName,Archive,4269833776,C:\$Extend\$UsnJrnl:$J
+3b48c249-ff9c-4461-8433-866da096bcb1.tmp,.tmp,160017,62,34395,48,,34334604960,2025-11-18 14:15:40.4096406,SecurityChange|RenameOldName|BasicInfoChange,Archive,4269833888,C:\$Extend\$UsnJrnl:$J
+Preferences,,160017,62,34395,48,,34334605104,2025-11-18 14:15:40.4096406,SecurityChange|RenameNewName|BasicInfoChange,Archive,4269834032,C:\$Extend\$UsnJrnl:$J
+Preferences~RF267b249.TMP,.TMP,176028,74,34395,48,,34334605192,2025-11-18 14:15:40.4096406,RenameNewName|Close,Archive,4269834120,C:\$Extend\$UsnJrnl:$J
+Preferences,,160017,62,34395,48,,34334605312,2025-11-18 14:15:40.4096406,SecurityChange|RenameNewName|BasicInfoChange|Close,Archive,4269834240,C:\$Extend\$UsnJrnl:$J
+Preferences~RF267b249.TMP,.TMP,176028,74,34395,48,,34334605400,2025-11-18 14:15:40.4106067,FileDelete|Close,Archive,4269834328,C:\$Extend\$UsnJrnl:$J
+055260.ldb,.ldb,176028,75,4217,126,,34334605512,2025-11-18 14:15:43.9754794,FileCreate,Archive,4269834440,C:\$Extend\$UsnJrnl:$J
+055260.ldb,.ldb,176028,75,4217,126,,34334605592,2025-11-18 14:15:43.9754794,DataExtend|FileCreate,Archive,4269834520,C:\$Extend\$UsnJrnl:$J
+055260.ldb,.ldb,176028,75,4217,126,,34334605672,2025-11-18 14:15:43.9862997,DataExtend|FileCreate|Close,Archive,4269834600,C:\$Extend\$UsnJrnl:$J
+055261.ldb,.ldb,260612,41,4217,126,,34334605752,2025-11-18 14:15:43.9862997,FileCreate,Archive,4269834680,C:\$Extend\$UsnJrnl:$J
+055261.ldb,.ldb,260612,41,4217,126,,34334605832,2025-11-18 14:15:43.9862997,DataExtend|FileCreate,Archive,4269834760,C:\$Extend\$UsnJrnl:$J
+055261.ldb,.ldb,260612,41,4217,126,,34334605912,2025-11-18 14:15:43.9887782,DataExtend|FileCreate|Close,Archive,4269834840,C:\$Extend\$UsnJrnl:$J
+055262.ldb,.ldb,799731,16,4217,126,,34334605992,2025-11-18 14:15:43.9893777,FileCreate,Archive,4269834920,C:\$Extend\$UsnJrnl:$J
+055262.ldb,.ldb,799731,16,4217,126,,34334606072,2025-11-18 14:15:43.9893777,DataExtend|FileCreate,Archive,4269835000,C:\$Extend\$UsnJrnl:$J
+055262.ldb,.ldb,799731,16,4217,126,,34334606152,2025-11-18 14:15:43.9913793,DataExtend|FileCreate|Close,Archive,4269835080,C:\$Extend\$UsnJrnl:$J
+055263.ldb,.ldb,800494,92,4217,126,,34334606232,2025-11-18 14:15:43.9913793,FileCreate,Archive,4269835160,C:\$Extend\$UsnJrnl:$J
+055263.ldb,.ldb,800494,92,4217,126,,34334606312,2025-11-18 14:15:43.9913793,DataExtend|FileCreate,Archive,4269835240,C:\$Extend\$UsnJrnl:$J
+055263.ldb,.ldb,800494,92,4217,126,,34334606392,2025-11-18 14:15:43.9964762,DataExtend|FileCreate|Close,Archive,4269835320,C:\$Extend\$UsnJrnl:$J
+055264.ldb,.ldb,801297,38,4217,126,,34334606472,2025-11-18 14:15:43.9964762,FileCreate,Archive,4269835400,C:\$Extend\$UsnJrnl:$J
+055264.ldb,.ldb,801297,38,4217,126,,34334606552,2025-11-18 14:15:43.9964762,DataExtend|FileCreate,Archive,4269835480,C:\$Extend\$UsnJrnl:$J
+055264.ldb,.ldb,801297,38,4217,126,,34334606632,2025-11-18 14:15:43.9982699,DataExtend|FileCreate|Close,Archive,4269835560,C:\$Extend\$UsnJrnl:$J
+055265.ldb,.ldb,801347,38,4217,126,,34334606712,2025-11-18 14:15:43.9982699,FileCreate,Archive,4269835640,C:\$Extend\$UsnJrnl:$J
+055265.ldb,.ldb,801347,38,4217,126,,34334606792,2025-11-18 14:15:43.9982699,DataExtend|FileCreate,Archive,4269835720,C:\$Extend\$UsnJrnl:$J
+055265.ldb,.ldb,801347,38,4217,126,,34334606872,2025-11-18 14:15:43.9992716,DataExtend|FileCreate|Close,Archive,4269835800,C:\$Extend\$UsnJrnl:$J
+055216.ldb,.ldb,314994,7,4217,126,,34334606952,2025-11-18 14:15:44.0014479,FileDelete|Close,Archive,4269835880,C:\$Extend\$UsnJrnl:$J
+055217.ldb,.ldb,314995,6,4217,126,,34334607032,2025-11-18 14:15:44.0022624,FileDelete|Close,Archive,4269835960,C:\$Extend\$UsnJrnl:$J
+055218.ldb,.ldb,314996,6,4217,126,,34334607112,2025-11-18 14:15:44.0031293,FileDelete|Close,Archive,4269836040,C:\$Extend\$UsnJrnl:$J
+055259.ldb,.ldb,771926,28,4217,126,,34334607192,2025-11-18 14:15:44.0031293,FileDelete|Close,Archive,4269836120,C:\$Extend\$UsnJrnl:$J
+renderer_js.log,.log,1989,104,7171,51,,34334607272,2025-11-18 14:15:44.0362906,DataExtend,Archive,4269836200,C:\$Extend\$UsnJrnl:$J
+renderer_js.log,.log,1989,104,7171,51,,34334607368,2025-11-18 14:15:44.0362906,DataExtend|Close,Archive,4269836296,C:\$Extend\$UsnJrnl:$J
+renderer_js.log,.log,1989,104,7171,51,,34334607464,2025-11-18 14:15:44.0372871,DataExtend,Archive,4269836392,C:\$Extend\$UsnJrnl:$J
+renderer_js.log,.log,1989,104,7171,51,,34334607560,2025-11-18 14:15:44.0372871,DataExtend|Close,Archive,4269836488,C:\$Extend\$UsnJrnl:$J
+renderer_js.log,.log,1989,104,7171,51,,34334607656,2025-11-18 14:15:44.0372871,DataExtend,Archive,4269836584,C:\$Extend\$UsnJrnl:$J
+renderer_js.log,.log,1989,104,7171,51,,34334607752,2025-11-18 14:15:44.0372871,DataExtend|Close,Archive,4269836680,C:\$Extend\$UsnJrnl:$J
+renderer_js.log,.log,1989,104,7171,51,,34334607848,2025-11-18 14:15:44.0372871,DataExtend,Archive,4269836776,C:\$Extend\$UsnJrnl:$J
+renderer_js.log,.log,1989,104,7171,51,,34334607944,2025-11-18 14:15:44.0372871,DataExtend|Close,Archive,4269836872,C:\$Extend\$UsnJrnl:$J
+renderer_js.log,.log,1989,104,7171,51,,34334608040,2025-11-18 14:15:44.0382868,DataExtend,Archive,4269836968,C:\$Extend\$UsnJrnl:$J
+renderer_js.log,.log,1989,104,7171,51,,34334608136,2025-11-18 14:15:44.0382868,DataExtend|Close,Archive,4269837064,C:\$Extend\$UsnJrnl:$J
+renderer_js.log,.log,1989,104,7171,51,,34334608232,2025-11-18 14:15:44.0382868,DataExtend,Archive,4269837160,C:\$Extend\$UsnJrnl:$J
+renderer_js.log,.log,1989,104,7171,51,,34334608328,2025-11-18 14:15:44.0382868,DataExtend|Close,Archive,4269837256,C:\$Extend\$UsnJrnl:$J
+Microsoft.ListSync.Settings.db-journal,.db-journal,314994,8,149883,2,,34334608424,2025-11-18 14:15:45.2917311,FileCreate,Archive,4269837352,C:\$Extend\$UsnJrnl:$J
+Microsoft.ListSync.Settings.db-journal,.db-journal,314994,8,149883,2,,34334608560,2025-11-18 14:15:45.2917311,DataExtend|FileCreate,Archive,4269837488,C:\$Extend\$UsnJrnl:$J
+Microsoft.ListSync.Settings.db-journal,.db-journal,314994,8,149883,2,,34334608696,2025-11-18 14:15:45.2927337,DataOverwrite|DataExtend|FileCreate,Archive,4269837624,C:\$Extend\$UsnJrnl:$J
+Microsoft.ListSync.Settings.db,.db,119729,24,149883,2,,34334608832,2025-11-18 14:15:45.2938677,DataOverwrite,Archive,4269837760,C:\$Extend\$UsnJrnl:$J
+Microsoft.ListSync.Settings.db-journal,.db-journal,314994,8,149883,2,,34334608952,2025-11-18 14:15:45.2948770,DataOverwrite|DataExtend|FileCreate|Close,Archive,4269837880,C:\$Extend\$UsnJrnl:$J
+Microsoft.ListSync.Settings.db-journal,.db-journal,314994,8,149883,2,,34334609088,2025-11-18 14:15:45.2958757,FileDelete|Close,Archive,4269838016,C:\$Extend\$UsnJrnl:$J
+Microsoft.ListSync.Settings.db,.db,119729,24,149883,2,,34334609224,2025-11-18 14:15:45.2958757,DataOverwrite|Close,Archive,4269838152,C:\$Extend\$UsnJrnl:$J
+2_1763475303_521_23376_0,,39136,84,235784,11,,34334609408,2025-11-18 14:15:46.3825366,DataExtend|DataTruncation|FileCreate,Archive,4269838336,C:\$Extend\$UsnJrnl:$J
+2_1763475303_521_23376_0,,39136,84,235784,11,,34334609520,2025-11-18 14:15:46.3825366,DataExtend|DataTruncation|FileCreate|Close,Archive,4269838448,C:\$Extend\$UsnJrnl:$J
+2_1763475303_521_23376_0,,39136,84,235784,11,,34334609632,2025-11-18 14:15:46.3835435,RenameOldName,Archive,4269838560,C:\$Extend\$UsnJrnl:$J
+2_1763475303_521_23376_0,,39136,84,235809,10,,34334609744,2025-11-18 14:15:46.3835435,RenameNewName,Archive,4269838672,C:\$Extend\$UsnJrnl:$J
+2_1763475303_521_23376_0,,39136,84,235809,10,,34334609856,2025-11-18 14:15:46.3845428,RenameNewName|Close,Archive,4269838784,C:\$Extend\$UsnJrnl:$J
+2_1763475303_521_23376_0,,39136,84,235809,10,,34334609968,2025-11-18 14:15:46.4252456,FileDelete|Close,Archive,4269838896,C:\$Extend\$UsnJrnl:$J
+27fcb363-deca-4a14-a22f-814d39ce5560.tmp,.tmp,39136,85,235946,15,,34334610080,2025-11-18 14:15:50.1337073,FileCreate,Archive,4269839008,C:\$Extend\$UsnJrnl:$J
+27fcb363-deca-4a14-a22f-814d39ce5560.tmp,.tmp,39136,85,235946,15,,34334610224,2025-11-18 14:15:50.1347162,DataExtend|FileCreate,Archive,4269839152,C:\$Extend\$UsnJrnl:$J
+27fcb363-deca-4a14-a22f-814d39ce5560.tmp,.tmp,39136,85,235946,15,,34334610368,2025-11-18 14:15:50.1364903,DataExtend|FileCreate|Close,Archive,4269839296,C:\$Extend\$UsnJrnl:$J
+27fcb363-deca-4a14-a22f-814d39ce5560.tmp,.tmp,39136,85,235946,15,,34334610512,2025-11-18 14:15:50.1457187,BasicInfoChange,Archive,4269839440,C:\$Extend\$UsnJrnl:$J
+27fcb363-deca-4a14-a22f-814d39ce5560.tmp,.tmp,39136,85,235946,15,,34334610656,2025-11-18 14:15:50.1467171,SecurityChange|BasicInfoChange,Archive,4269839584,C:\$Extend\$UsnJrnl:$J
+local_prefs.json~RF267d84f.TMP,.TMP,314994,9,235946,15,,34334610800,2025-11-18 14:15:50.1467171,FileCreate,Hidden|Archive|Temporary,4269839728,C:\$Extend\$UsnJrnl:$J
+local_prefs.json~RF267d84f.TMP,.TMP,314994,9,235946,15,,34334610920,2025-11-18 14:15:50.1467171,FileCreate|Close,Hidden|Archive|Temporary,4269839848,C:\$Extend\$UsnJrnl:$J
+local_prefs.json~RF267d84f.TMP,.TMP,314994,9,235946,15,,34334611040,2025-11-18 14:15:50.1467171,FileDelete|Close,Hidden|Archive|Temporary,4269839968,C:\$Extend\$UsnJrnl:$J
+local_prefs.json,.json,661462,36,235946,15,,34334611160,2025-11-18 14:15:50.1467171,RenameOldName,Archive,4269840088,C:\$Extend\$UsnJrnl:$J
+local_prefs.json~RF267d84f.TMP,.TMP,661462,36,235946,15,,34334611256,2025-11-18 14:15:50.1467171,RenameNewName,Archive,4269840184,C:\$Extend\$UsnJrnl:$J
+27fcb363-deca-4a14-a22f-814d39ce5560.tmp,.tmp,39136,85,235946,15,,34334611376,2025-11-18 14:15:50.1467171,SecurityChange|RenameOldName|BasicInfoChange,Archive,4269840304,C:\$Extend\$UsnJrnl:$J
+local_prefs.json,.json,39136,85,235946,15,,34334611520,2025-11-18 14:15:50.1467171,SecurityChange|RenameNewName|BasicInfoChange,Archive,4269840448,C:\$Extend\$UsnJrnl:$J
+local_prefs.json~RF267d84f.TMP,.TMP,661462,36,235946,15,,34334611616,2025-11-18 14:15:50.1467171,RenameNewName|Close,Archive,4269840544,C:\$Extend\$UsnJrnl:$J
+local_prefs.json,.json,39136,85,235946,15,,34334611736,2025-11-18 14:15:50.1467171,SecurityChange|RenameNewName|BasicInfoChange|Close,Archive,4269840664,C:\$Extend\$UsnJrnl:$J
+local_prefs.json~RF267d84f.TMP,.TMP,661462,36,235946,15,,34334611832,2025-11-18 14:15:50.1477172,FileDelete|Close,Archive,4269840760,C:\$Extend\$UsnJrnl:$J
+d0fc9aca-e806-4ca5-bec3-0dadc7440488.tmp,.tmp,314994,10,235922,14,,34334611952,2025-11-18 14:15:50.5223038,FileCreate,Archive,4269840880,C:\$Extend\$UsnJrnl:$J
+d0fc9aca-e806-4ca5-bec3-0dadc7440488.tmp,.tmp,314994,10,235922,14,,34334612096,2025-11-18 14:15:50.5223038,DataExtend|FileCreate,Archive,4269841024,C:\$Extend\$UsnJrnl:$J
+d0fc9aca-e806-4ca5-bec3-0dadc7440488.tmp,.tmp,314994,10,235922,14,,34334612240,2025-11-18 14:15:50.5248056,DataExtend|FileCreate|Close,Archive,4269841168,C:\$Extend\$UsnJrnl:$J
+d0fc9aca-e806-4ca5-bec3-0dadc7440488.tmp,.tmp,314994,10,235922,14,,34334612384,2025-11-18 14:15:50.5327497,BasicInfoChange,Archive,4269841312,C:\$Extend\$UsnJrnl:$J
+d0fc9aca-e806-4ca5-bec3-0dadc7440488.tmp,.tmp,314994,10,235922,14,,34334612528,2025-11-18 14:15:50.5327497,SecurityChange|BasicInfoChange,Archive,4269841456,C:\$Extend\$UsnJrnl:$J
+local_prefs.json~RF267d9d6.TMP,.TMP,314995,7,235922,14,,34334612672,2025-11-18 14:15:50.5327497,FileCreate,Hidden|Archive|Temporary,4269841600,C:\$Extend\$UsnJrnl:$J
+local_prefs.json~RF267d9d6.TMP,.TMP,314995,7,235922,14,,34334612792,2025-11-18 14:15:50.5327497,FileCreate|Close,Hidden|Archive|Temporary,4269841720,C:\$Extend\$UsnJrnl:$J
+local_prefs.json~RF267d9d6.TMP,.TMP,314995,7,235922,14,,34334612912,2025-11-18 14:15:50.5356387,FileDelete|Close,Hidden|Archive|Temporary,4269841840,C:\$Extend\$UsnJrnl:$J
+local_prefs.json,.json,322064,37,235922,14,,34334613032,2025-11-18 14:15:50.5356387,RenameOldName,Archive,4269841960,C:\$Extend\$UsnJrnl:$J
+local_prefs.json~RF267d9d6.TMP,.TMP,322064,37,235922,14,,34334613128,2025-11-18 14:15:50.5356387,RenameNewName,Archive,4269842056,C:\$Extend\$UsnJrnl:$J
+d0fc9aca-e806-4ca5-bec3-0dadc7440488.tmp,.tmp,314994,10,235922,14,,34334613248,2025-11-18 14:15:50.5372911,SecurityChange|RenameOldName|BasicInfoChange,Archive,4269842176,C:\$Extend\$UsnJrnl:$J
+local_prefs.json,.json,314994,10,235922,14,,34334613392,2025-11-18 14:15:50.5372911,SecurityChange|RenameNewName|BasicInfoChange,Archive,4269842320,C:\$Extend\$UsnJrnl:$J
+local_prefs.json~RF267d9d6.TMP,.TMP,322064,37,235922,14,,34334613504,2025-11-18 14:15:50.5372911,RenameNewName|Close,Archive,4269842432,C:\$Extend\$UsnJrnl:$J
+local_prefs.json,.json,314994,10,235922,14,,34334613624,2025-11-18 14:15:50.5372911,SecurityChange|RenameNewName|BasicInfoChange|Close,Archive,4269842552,C:\$Extend\$UsnJrnl:$J
+local_prefs.json~RF267d9d6.TMP,.TMP,322064,37,235922,14,,34334613720,2025-11-18 14:15:50.5387572,FileDelete|Close,Archive,4269842648,C:\$Extend\$UsnJrnl:$J
+8e440ac0-6c37-4644-a67e-689ddede4eaa.tmp,.tmp,314995,8,84580,44,,34334613840,2025-11-18 14:15:51.4786913,FileCreate,Archive,4269842768,C:\$Extend\$UsnJrnl:$J
+8e440ac0-6c37-4644-a67e-689ddede4eaa.tmp,.tmp,314995,8,84580,44,,34334613984,2025-11-18 14:15:51.4786913,DataExtend|FileCreate,Archive,4269842912,C:\$Extend\$UsnJrnl:$J
+8e440ac0-6c37-4644-a67e-689ddede4eaa.tmp,.tmp,314995,8,84580,44,,34334614128,2025-11-18 14:15:51.4796753,DataExtend|FileCreate|Close,Archive,4269843056,C:\$Extend\$UsnJrnl:$J
+8e440ac0-6c37-4644-a67e-689ddede4eaa.tmp,.tmp,314995,8,84580,44,,34334614272,2025-11-18 14:15:51.4806867,BasicInfoChange,Archive,4269843200,C:\$Extend\$UsnJrnl:$J
+8e440ac0-6c37-4644-a67e-689ddede4eaa.tmp,.tmp,314995,8,84580,44,,34334614416,2025-11-18 14:15:51.4806867,SecurityChange|BasicInfoChange,Archive,4269843344,C:\$Extend\$UsnJrnl:$J
+Local State~RF267dd8f.TMP,.TMP,314996,7,84580,44,,34334614560,2025-11-18 14:15:51.4806867,FileCreate,Hidden|Archive|Temporary,4269843488,C:\$Extend\$UsnJrnl:$J
+Local State~RF267dd8f.TMP,.TMP,314996,7,84580,44,,34334614672,2025-11-18 14:15:51.4806867,FileCreate|Close,Hidden|Archive|Temporary,4269843600,C:\$Extend\$UsnJrnl:$J
+Local State~RF267dd8f.TMP,.TMP,314996,7,84580,44,,34334614784,2025-11-18 14:15:51.4824267,FileDelete|Close,Hidden|Archive|Temporary,4269843712,C:\$Extend\$UsnJrnl:$J
+Local State,,314969,57,84580,44,,34334614896,2025-11-18 14:15:51.4824267,RenameOldName,Archive,4269843824,C:\$Extend\$UsnJrnl:$J
+Local State~RF267dd8f.TMP,.TMP,314969,57,84580,44,,34334614984,2025-11-18 14:15:51.4824267,RenameNewName,Archive,4269843912,C:\$Extend\$UsnJrnl:$J
+8e440ac0-6c37-4644-a67e-689ddede4eaa.tmp,.tmp,314995,8,84580,44,,34334615096,2025-11-18 14:15:51.4841021,SecurityChange|RenameOldName|BasicInfoChange,Archive,4269844024,C:\$Extend\$UsnJrnl:$J
+Local State,,314995,8,84580,44,,34334615240,2025-11-18 14:15:51.4841021,SecurityChange|RenameNewName|BasicInfoChange,Archive,4269844168,C:\$Extend\$UsnJrnl:$J
+Local State~RF267dd8f.TMP,.TMP,314969,57,84580,44,,34334615328,2025-11-18 14:15:51.4841021,RenameNewName|Close,Archive,4269844256,C:\$Extend\$UsnJrnl:$J
+Local State,,314995,8,84580,44,,34334615440,2025-11-18 14:15:51.4841021,SecurityChange|RenameNewName|BasicInfoChange|Close,Archive,4269844368,C:\$Extend\$UsnJrnl:$J
+Local State~RF267dd8f.TMP,.TMP,314969,57,84580,44,,34334615528,2025-11-18 14:15:51.4851143,FileDelete|Close,Archive,4269844456,C:\$Extend\$UsnJrnl:$J
+Microsoft-Windows-StateRepository%4Operational.evtx,.evtx,1540397,9,722261,11,,34334615640,2025-11-18 14:15:52.0317692,DataOverwrite,Archive,4269844568,C:\$Extend\$UsnJrnl:$J
+8d601e201ba77ae21a7d8872a59a34d2_1.tmp,.tmp,314969,58,1081180,14,,34334615808,2025-11-18 14:15:56.7819237,FileCreate,Archive,4269844736,C:\$Extend\$UsnJrnl:$J
+8d601e201ba77ae21a7d8872a59a34d2_1.tmp,.tmp,314969,58,1081180,14,,34334615944,2025-11-18 14:15:56.7819237,DataExtend|FileCreate,Archive,4269844872,C:\$Extend\$UsnJrnl:$J
+8d601e201ba77ae21a7d8872a59a34d2_1.tmp,.tmp,314969,58,1081180,14,,34334616080,2025-11-18 14:15:56.7840477,DataExtend|FileCreate|Close,Archive,4269845008,C:\$Extend\$UsnJrnl:$J
+8d601e201ba77ae21a7d8872a59a34d2_1.object,.object,314967,39,1081180,14,,34334616216,2025-11-18 14:15:56.7850474,FileDelete|Close,Archive,4269845144,C:\$Extend\$UsnJrnl:$J
+8d601e201ba77ae21a7d8872a59a34d2_1.tmp,.tmp,314969,58,1081180,14,,34334616360,2025-11-18 14:15:56.7850474,RenameOldName,Archive,4269845288,C:\$Extend\$UsnJrnl:$J
+8d601e201ba77ae21a7d8872a59a34d2_1.object,.object,314969,58,1081180,14,,34334616496,2025-11-18 14:15:56.7850474,RenameNewName,Archive,4269845424,C:\$Extend\$UsnJrnl:$J
+8d601e201ba77ae21a7d8872a59a34d2_1.object,.object,314969,58,1081180,14,,34334616640,2025-11-18 14:15:56.7850474,RenameNewName|Close,Archive,4269845568,C:\$Extend\$UsnJrnl:$J
+60b33734-742e-44b1-9814-7d75edcb2976.tmp,.tmp,314967,40,37167,79,,34334616784,2025-11-18 14:16:00.6075977,FileCreate,Archive,4269845712,C:\$Extend\$UsnJrnl:$J
+60b33734-742e-44b1-9814-7d75edcb2976.tmp,.tmp,314967,40,37167,79,,34334616928,2025-11-18 14:16:00.6087240,DataExtend|FileCreate,Archive,4269845856,C:\$Extend\$UsnJrnl:$J
+60b33734-742e-44b1-9814-7d75edcb2976.tmp,.tmp,314967,40,37167,79,,34334617072,2025-11-18 14:16:00.6113344,DataExtend|FileCreate|Close,Archive,4269846000,C:\$Extend\$UsnJrnl:$J
+60b33734-742e-44b1-9814-7d75edcb2976.tmp,.tmp,314967,40,37167,79,,34334617216,2025-11-18 14:16:00.6113344,BasicInfoChange,Archive,4269846144,C:\$Extend\$UsnJrnl:$J
+60b33734-742e-44b1-9814-7d75edcb2976.tmp,.tmp,314967,40,37167,79,,34334617360,2025-11-18 14:16:00.6113344,SecurityChange|BasicInfoChange,Archive,4269846288,C:\$Extend\$UsnJrnl:$J
+Nigori.bin~RF2680134.TMP,.TMP,314996,8,37167,79,,34334617600,2025-11-18 14:16:00.6113344,FileCreate,Hidden|Archive|Temporary,4269846528,C:\$Extend\$UsnJrnl:$J
+Nigori.bin~RF2680134.TMP,.TMP,314996,8,37167,79,,34334617712,2025-11-18 14:16:00.6113344,FileCreate|Close,Hidden|Archive|Temporary,4269846640,C:\$Extend\$UsnJrnl:$J
+Nigori.bin~RF2680134.TMP,.TMP,314996,8,37167,79,,34334617824,2025-11-18 14:16:00.6133903,FileDelete|Close,Hidden|Archive|Temporary,4269846752,C:\$Extend\$UsnJrnl:$J
+Nigori.bin,.bin,40985,136,37167,79,,34334617936,2025-11-18 14:16:00.6133903,RenameOldName,Archive,4269846864,C:\$Extend\$UsnJrnl:$J
+Nigori.bin~RF2680134.TMP,.TMP,40985,136,37167,79,,34334618016,2025-11-18 14:16:00.6133903,RenameNewName,Archive,4269846944,C:\$Extend\$UsnJrnl:$J
+60b33734-742e-44b1-9814-7d75edcb2976.tmp,.tmp,314967,40,37167,79,,34334618128,2025-11-18 14:16:00.6169029,SecurityChange|RenameOldName|BasicInfoChange,Archive,4269847056,C:\$Extend\$UsnJrnl:$J
+Nigori.bin,.bin,314967,40,37167,79,,34334618272,2025-11-18 14:16:00.6169029,SecurityChange|RenameNewName|BasicInfoChange,Archive,4269847200,C:\$Extend\$UsnJrnl:$J
+Nigori.bin~RF2680134.TMP,.TMP,40985,136,37167,79,,34334618352,2025-11-18 14:16:00.6169029,RenameNewName|Close,Archive,4269847280,C:\$Extend\$UsnJrnl:$J
+Nigori.bin,.bin,314967,40,37167,79,,34334618464,2025-11-18 14:16:00.6169029,SecurityChange|RenameNewName|BasicInfoChange|Close,Archive,4269847392,C:\$Extend\$UsnJrnl:$J
+Nigori.bin~RF2680134.TMP,.TMP,40985,136,37167,79,,34334618544,2025-11-18 14:16:00.6190810,FileDelete|Close,Archive,4269847472,C:\$Extend\$UsnJrnl:$J
+2_1763475363_522_23376_0,,40985,137,235784,11,,34334618656,2025-11-18 14:16:03.4570107,FileCreate,Archive,4269847584,C:\$Extend\$UsnJrnl:$J
+2_1763475363_522_23376_0,,40985,137,235784,11,,34334618768,2025-11-18 14:16:03.4570107,DataExtend|FileCreate,Archive,4269847696,C:\$Extend\$UsnJrnl:$J
+cf070b9a-8766-41fa-b8da-e9c503529909.tmp,.tmp,314996,9,517748,5,,34334618880,2025-11-18 14:16:07.1346835,FileCreate,Archive,4269847808,C:\$Extend\$UsnJrnl:$J
+cf070b9a-8766-41fa-b8da-e9c503529909.tmp,.tmp,314996,9,517748,5,,34334619024,2025-11-18 14:16:07.1356831,DataExtend|FileCreate,Archive,4269847952,C:\$Extend\$UsnJrnl:$J
+cf070b9a-8766-41fa-b8da-e9c503529909.tmp,.tmp,314996,9,517748,5,,34334619168,2025-11-18 14:16:07.1776726,DataExtend|FileCreate|Close,Archive,4269848096,C:\$Extend\$UsnJrnl:$J
+cf070b9a-8766-41fa-b8da-e9c503529909.tmp,.tmp,314996,9,517748,5,,34334619312,2025-11-18 14:16:07.1776726,BasicInfoChange,Archive,4269848240,C:\$Extend\$UsnJrnl:$J
+cf070b9a-8766-41fa-b8da-e9c503529909.tmp,.tmp,314996,9,517748,5,,34334619456,2025-11-18 14:16:07.1776726,SecurityChange|BasicInfoChange,Archive,4269848384,C:\$Extend\$UsnJrnl:$J
+Network Persistent State~RF2681ad6.TMP,.TMP,322064,38,517748,5,,34334619600,2025-11-18 14:16:07.1776726,FileCreate,Hidden|Archive|Temporary,4269848528,C:\$Extend\$UsnJrnl:$J
+Network Persistent State~RF2681ad6.TMP,.TMP,322064,38,517748,5,,34334619736,2025-11-18 14:16:07.1776726,FileCreate|Close,Hidden|Archive|Temporary,4269848664,C:\$Extend\$UsnJrnl:$J
+Network Persistent State~RF2681ad6.TMP,.TMP,322064,38,517748,5,,34334619872,2025-11-18 14:16:07.1796811,FileDelete|Close,Hidden|Archive|Temporary,4269848800,C:\$Extend\$UsnJrnl:$J
+Network Persistent State,,99161,97,517748,5,,34334620008,2025-11-18 14:16:07.1796811,RenameOldName,Archive,4269848936,C:\$Extend\$UsnJrnl:$J
+Network Persistent State~RF2681ad6.TMP,.TMP,99161,97,517748,5,,34334620120,2025-11-18 14:16:07.1796811,RenameNewName,Archive,4269849048,C:\$Extend\$UsnJrnl:$J
+cf070b9a-8766-41fa-b8da-e9c503529909.tmp,.tmp,314996,9,517748,5,,34334620256,2025-11-18 14:16:07.1815769,SecurityChange|RenameOldName|BasicInfoChange,Archive,4269849184,C:\$Extend\$UsnJrnl:$J
+Network Persistent State,,314996,9,517748,5,,34334620400,2025-11-18 14:16:07.1815769,SecurityChange|RenameNewName|BasicInfoChange,Archive,4269849328,C:\$Extend\$UsnJrnl:$J
+Network Persistent State~RF2681ad6.TMP,.TMP,99161,97,517748,5,,34334620512,2025-11-18 14:16:07.1815769,RenameNewName|Close,Archive,4269849440,C:\$Extend\$UsnJrnl:$J
+Network Persistent State,,314996,9,517748,5,,34334620648,2025-11-18 14:16:07.1815769,SecurityChange|RenameNewName|BasicInfoChange|Close,Archive,4269849576,C:\$Extend\$UsnJrnl:$J
+Network Persistent State~RF2681ad6.TMP,.TMP,99161,97,517748,5,,34334620760,2025-11-18 14:16:07.1829418,FileDelete|Close,Archive,4269849688,C:\$Extend\$UsnJrnl:$J
+0dcba02f-6634-46ce-95a5-88c3f54acd63.tmp,.tmp,99161,98,34395,48,,34334620896,2025-11-18 14:16:10.6280104,FileCreate,Archive,4269849824,C:\$Extend\$UsnJrnl:$J
+0dcba02f-6634-46ce-95a5-88c3f54acd63.tmp,.tmp,99161,98,34395,48,,34334621040,2025-11-18 14:16:10.6280104,DataExtend|FileCreate,Archive,4269849968,C:\$Extend\$UsnJrnl:$J
+0dcba02f-6634-46ce-95a5-88c3f54acd63.tmp,.tmp,99161,98,34395,48,,34334621184,2025-11-18 14:16:10.6293423,DataExtend|FileCreate|Close,Archive,4269850112,C:\$Extend\$UsnJrnl:$J
+0dcba02f-6634-46ce-95a5-88c3f54acd63.tmp,.tmp,99161,98,34395,48,,34334621328,2025-11-18 14:16:10.6293423,BasicInfoChange,Archive,4269850256,C:\$Extend\$UsnJrnl:$J
+0dcba02f-6634-46ce-95a5-88c3f54acd63.tmp,.tmp,99161,98,34395,48,,34334621472,2025-11-18 14:16:10.6293423,SecurityChange|BasicInfoChange,Archive,4269850400,C:\$Extend\$UsnJrnl:$J
+Preferences~RF2682854.TMP,.TMP,322064,39,34395,48,,34334621696,2025-11-18 14:16:10.6293423,FileCreate,Hidden|Archive|Temporary,4269850624,C:\$Extend\$UsnJrnl:$J
+Preferences~RF2682854.TMP,.TMP,322064,39,34395,48,,34334621808,2025-11-18 14:16:10.6293423,FileCreate|Close,Hidden|Archive|Temporary,4269850736,C:\$Extend\$UsnJrnl:$J
+Preferences~RF2682854.TMP,.TMP,322064,39,34395,48,,34334621920,2025-11-18 14:16:10.6312017,FileDelete|Close,Hidden|Archive|Temporary,4269850848,C:\$Extend\$UsnJrnl:$J
+Preferences,,160017,62,34395,48,,34334622032,2025-11-18 14:16:10.6312017,RenameOldName,Archive,4269850960,C:\$Extend\$UsnJrnl:$J
+Preferences~RF2682854.TMP,.TMP,160017,62,34395,48,,34334622120,2025-11-18 14:16:10.6312017,RenameNewName,Archive,4269851048,C:\$Extend\$UsnJrnl:$J
+0dcba02f-6634-46ce-95a5-88c3f54acd63.tmp,.tmp,99161,98,34395,48,,34334622232,2025-11-18 14:16:10.6326198,SecurityChange|RenameOldName|BasicInfoChange,Archive,4269851160,C:\$Extend\$UsnJrnl:$J
+Preferences,,99161,98,34395,48,,34334622376,2025-11-18 14:16:10.6326198,SecurityChange|RenameNewName|BasicInfoChange,Archive,4269851304,C:\$Extend\$UsnJrnl:$J
+Preferences~RF2682854.TMP,.TMP,160017,62,34395,48,,34334622464,2025-11-18 14:16:10.6326198,RenameNewName|Close,Archive,4269851392,C:\$Extend\$UsnJrnl:$J
+Preferences,,99161,98,34395,48,,34334622576,2025-11-18 14:16:10.6326198,SecurityChange|RenameNewName|BasicInfoChange|Close,Archive,4269851504,C:\$Extend\$UsnJrnl:$J
+Preferences~RF2682854.TMP,.TMP,160017,62,34395,48,,34334622664,2025-11-18 14:16:10.6332882,FileDelete|Close,Archive,4269851592,C:\$Extend\$UsnJrnl:$J
+504a43f1-8c39-4ba9-b77e-dddf64312069.tmp,.tmp,160017,63,84580,44,,34334622776,2025-11-18 14:16:11.4912793,FileCreate,Archive,4269851704,C:\$Extend\$UsnJrnl:$J
+504a43f1-8c39-4ba9-b77e-dddf64312069.tmp,.tmp,160017,63,84580,44,,34334622920,2025-11-18 14:16:11.4912793,DataExtend|FileCreate,Archive,4269851848,C:\$Extend\$UsnJrnl:$J
+504a43f1-8c39-4ba9-b77e-dddf64312069.tmp,.tmp,160017,63,84580,44,,34334623064,2025-11-18 14:16:11.4932023,DataExtend|FileCreate|Close,Archive,4269851992,C:\$Extend\$UsnJrnl:$J
+504a43f1-8c39-4ba9-b77e-dddf64312069.tmp,.tmp,160017,63,84580,44,,34334623208,2025-11-18 14:16:11.4932023,BasicInfoChange,Archive,4269852136,C:\$Extend\$UsnJrnl:$J
+504a43f1-8c39-4ba9-b77e-dddf64312069.tmp,.tmp,160017,63,84580,44,,34334623352,2025-11-18 14:16:11.4932023,SecurityChange|BasicInfoChange,Archive,4269852280,C:\$Extend\$UsnJrnl:$J
+Local State~RF2682bbf.TMP,.TMP,322064,40,84580,44,,34334623496,2025-11-18 14:16:11.4932023,FileCreate,Hidden|Archive|Temporary,4269852424,C:\$Extend\$UsnJrnl:$J
+Local State~RF2682bbf.TMP,.TMP,322064,40,84580,44,,34334623608,2025-11-18 14:16:11.4932023,FileCreate|Close,Hidden|Archive|Temporary,4269852536,C:\$Extend\$UsnJrnl:$J
+Local State~RF2682bbf.TMP,.TMP,322064,40,84580,44,,34334623720,2025-11-18 14:16:11.4942741,FileDelete|Close,Hidden|Archive|Temporary,4269852648,C:\$Extend\$UsnJrnl:$J
+Local State,,314995,8,84580,44,,34334623832,2025-11-18 14:16:11.4942741,RenameOldName,Archive,4269852760,C:\$Extend\$UsnJrnl:$J
+Local State~RF2682bbf.TMP,.TMP,314995,8,84580,44,,34334623920,2025-11-18 14:16:11.4942741,RenameNewName,Archive,4269852848,C:\$Extend\$UsnJrnl:$J
+504a43f1-8c39-4ba9-b77e-dddf64312069.tmp,.tmp,160017,63,84580,44,,34334624032,2025-11-18 14:16:11.4964917,SecurityChange|RenameOldName|BasicInfoChange,Archive,4269852960,C:\$Extend\$UsnJrnl:$J
+Local State,,160017,63,84580,44,,34334624176,2025-11-18 14:16:11.4964917,SecurityChange|RenameNewName|BasicInfoChange,Archive,4269853104,C:\$Extend\$UsnJrnl:$J
+Local State~RF2682bbf.TMP,.TMP,314995,8,84580,44,,34334624264,2025-11-18 14:16:11.4964917,RenameNewName|Close,Archive,4269853192,C:\$Extend\$UsnJrnl:$J
+Local State,,160017,63,84580,44,,34334624376,2025-11-18 14:16:11.4964917,SecurityChange|RenameNewName|BasicInfoChange|Close,Archive,4269853304,C:\$Extend\$UsnJrnl:$J
+Local State~RF2682bbf.TMP,.TMP,314995,8,84580,44,,34334624464,2025-11-18 14:16:11.4978512,FileDelete|Close,Archive,4269853392,C:\$Extend\$UsnJrnl:$J
+de3c3982-d2ba-423c-97a6-93de46ef21b2.tmp,.tmp,314995,9,1458312,5,,34334624576,2025-11-18 14:16:13.0347689,FileCreate,Archive,4269853504,C:\$Extend\$UsnJrnl:$J
+de3c3982-d2ba-423c-97a6-93de46ef21b2.tmp,.tmp,314995,9,1458312,5,,34334624720,2025-11-18 14:16:13.0347689,DataExtend|FileCreate,Archive,4269853648,C:\$Extend\$UsnJrnl:$J
+de3c3982-d2ba-423c-97a6-93de46ef21b2.tmp,.tmp,314995,9,1458312,5,,34334624864,2025-11-18 14:16:13.0373301,DataExtend|FileCreate|Close,Archive,4269853792,C:\$Extend\$UsnJrnl:$J
+de3c3982-d2ba-423c-97a6-93de46ef21b2.tmp,.tmp,314995,9,1458312,5,,34334625008,2025-11-18 14:16:13.0373301,BasicInfoChange,Archive,4269853936,C:\$Extend\$UsnJrnl:$J
+de3c3982-d2ba-423c-97a6-93de46ef21b2.tmp,.tmp,314995,9,1458312,5,,34334625152,2025-11-18 14:16:13.0373301,SecurityChange|BasicInfoChange,Archive,4269854080,C:\$Extend\$UsnJrnl:$J
+TransportSecurity~RF26831ba.TMP,.TMP,322064,41,1458312,5,,34334625296,2025-11-18 14:16:13.0373301,FileCreate,Hidden|Archive|Temporary,4269854224,C:\$Extend\$UsnJrnl:$J
+TransportSecurity~RF26831ba.TMP,.TMP,322064,41,1458312,5,,34334625424,2025-11-18 14:16:13.0373301,FileCreate|Close,Hidden|Archive|Temporary,4269854352,C:\$Extend\$UsnJrnl:$J
+TransportSecurity~RF26831ba.TMP,.TMP,322064,41,1458312,5,,34334625552,2025-11-18 14:16:13.0391807,FileDelete|Close,Hidden|Archive|Temporary,4269854480,C:\$Extend\$UsnJrnl:$J
+TransportSecurity,,374371,75,1458312,5,,34334625680,2025-11-18 14:16:13.0391807,RenameOldName,Archive,4269854608,C:\$Extend\$UsnJrnl:$J
+TransportSecurity~RF26831ba.TMP,.TMP,374371,75,1458312,5,,34334625792,2025-11-18 14:16:13.0391807,RenameNewName,Archive,4269854720,C:\$Extend\$UsnJrnl:$J
+de3c3982-d2ba-423c-97a6-93de46ef21b2.tmp,.tmp,314995,9,1458312,5,,34334625920,2025-11-18 14:16:13.0407195,SecurityChange|RenameOldName|BasicInfoChange,Archive,4269854848,C:\$Extend\$UsnJrnl:$J
+TransportSecurity,,314995,9,1458312,5,,34334626064,2025-11-18 14:16:13.0407195,SecurityChange|RenameNewName|BasicInfoChange,Archive,4269854992,C:\$Extend\$UsnJrnl:$J
+TransportSecurity~RF26831ba.TMP,.TMP,374371,75,1458312,5,,34334626160,2025-11-18 14:16:13.0407195,RenameNewName|Close,Archive,4269855088,C:\$Extend\$UsnJrnl:$J
+TransportSecurity,,314995,9,1458312,5,,34334626288,2025-11-18 14:16:13.0407195,SecurityChange|RenameNewName|BasicInfoChange|Close,Archive,4269855216,C:\$Extend\$UsnJrnl:$J
+TransportSecurity~RF26831ba.TMP,.TMP,374371,75,1458312,5,,34334626384,2025-11-18 14:16:13.0418553,FileDelete|Close,Archive,4269855312,C:\$Extend\$UsnJrnl:$J
+mm_regular_event_20251118(221527.321).dat,.dat,322064,42,1080950,14,,34334626512,2025-11-18 14:16:16.2755075,FileCreate,Archive,4269855440,C:\$Extend\$UsnJrnl:$J
+mm_regular_event_20251118(221527.321).dat,.dat,322064,42,1080950,14,,34334626656,2025-11-18 14:16:16.2755075,DataExtend|FileCreate,Archive,4269855584,C:\$Extend\$UsnJrnl:$J
+mm_regular_event_20251118(221527.321).dat,.dat,322064,42,1080950,14,,34334626800,2025-11-18 14:16:16.2765150,DataExtend|FileCreate|Close,Archive,4269855728,C:\$Extend\$UsnJrnl:$J
+mm_regular_event_20251118(221527.321).dat,.dat,322064,42,1080950,14,,34334626944,2025-11-18 14:16:16.5183602,FileDelete|Close,Archive,4269855872,C:\$Extend\$UsnJrnl:$J
+Microsoft-Windows-WMI-Activity%4Operational.evtx,.evtx,1526416,6,722261,11,,34334627088,2025-11-18 14:16:18.7862084,DataOverwrite,Archive,4269856016,C:\$Extend\$UsnJrnl:$J
+QotSubDiagnose_20251118_150618_105589749_26904_V13818.db-journal,.db-journal,322064,43,1080153,17,,34334627248,2025-11-18 14:16:27.5603239,FileCreate,Archive,4269856176,C:\$Extend\$UsnJrnl:$J
+QotSubDiagnose_20251118_150618_105589749_26904_V13818.db-journal,.db-journal,322064,43,1080153,17,,34334627440,2025-11-18 14:16:27.5603239,DataExtend|FileCreate,Archive,4269856368,C:\$Extend\$UsnJrnl:$J
+QotSubDiagnose_20251118_150618_105589749_26904_V13818.db-journal,.db-journal,322064,43,1080153,17,,34334627632,2025-11-18 14:16:27.5618119,DataOverwrite|DataExtend|FileCreate,Archive,4269856560,C:\$Extend\$UsnJrnl:$J
+QotSubDiagnose_20251118_150618_105589749_26904_V13818.db-journal,.db-journal,322064,43,1080153,17,,34334627824,2025-11-18 14:16:27.5635086,DataOverwrite|DataExtend|FileCreate|Close,Archive,4269856752,C:\$Extend\$UsnJrnl:$J
+QotSubDiagnose_20251118_150618_105589749_26904_V13818.db-journal,.db-journal,322064,43,1080153,17,,34334628016,2025-11-18 14:16:27.5645185,RenameOldName,Archive,4269856944,C:\$Extend\$UsnJrnl:$J
+002B00000004EA107673252F,,322064,43,29,1,,34334628208,2025-11-18 14:16:27.5645185,RenameNewName,Archive,4269857136,C:\$Extend\$UsnJrnl:$J
+QotSubDiagnose_20251118_150618_105589749_26904_V13818.db-journal,.db-journal,374371,76,1080153,17,,34334628320,2025-11-18 14:16:27.5645185,FileCreate,Archive,4269857248,C:\$Extend\$UsnJrnl:$J
+QotSubDiagnose_20251118_150618_105589749_26904_V13818.db-journal,.db-journal,374371,76,1080153,17,,34334628512,2025-11-18 14:16:27.5645185,DataExtend|FileCreate,Archive,4269857440,C:\$Extend\$UsnJrnl:$J
+QotSubDiagnose_20251118_150618_105589749_26904_V13818.db-journal,.db-journal,374371,76,1080153,17,,34334628704,2025-11-18 14:16:27.5655152,DataOverwrite|DataExtend|FileCreate,Archive,4269857632,C:\$Extend\$UsnJrnl:$J
+QotSubDiagnose_20251118_150618_105589749_26904_V13818.db-journal,.db-journal,374371,76,1080153,17,,34334628896,2025-11-18 14:16:27.5665153,DataOverwrite|DataExtend|FileCreate|Close,Archive,4269857824,C:\$Extend\$UsnJrnl:$J
+QotSubDiagnose_20251118_150618_105589749_26904_V13818.db-journal,.db-journal,374371,76,1080153,17,,34334629088,2025-11-18 14:16:27.5695153,RenameOldName,Archive,4269858016,C:\$Extend\$UsnJrnl:$J
+004C00000005B66311DDF449,,374371,76,29,1,,34334629280,2025-11-18 14:16:27.5695153,RenameNewName,Archive,4269858208,C:\$Extend\$UsnJrnl:$J
+QotSubDiagnose_20251118_150618_105589749_26904_V13818.db-journal,.db-journal,661462,37,1080153,17,,34334629392,2025-11-18 14:16:27.5695153,FileCreate,Archive,4269858320,C:\$Extend\$UsnJrnl:$J
+QotSubDiagnose_20251118_150618_105589749_26904_V13818.db-journal,.db-journal,661462,37,1080153,17,,34334629584,2025-11-18 14:16:27.5695153,DataExtend|FileCreate,Archive,4269858512,C:\$Extend\$UsnJrnl:$J
+QotSubDiagnose_20251118_150618_105589749_26904_V13818.db-journal,.db-journal,661462,37,1080153,17,,34334629888,2025-11-18 14:16:27.5705154,DataOverwrite|DataExtend|FileCreate,Archive,4269858816,C:\$Extend\$UsnJrnl:$J
+QotSubDiagnose_20251118_150618_105589749_26904_V13818.db-journal,.db-journal,661462,37,1080153,17,,34334630080,2025-11-18 14:16:27.5715152,DataOverwrite|DataExtend|FileCreate|Close,Archive,4269859008,C:\$Extend\$UsnJrnl:$J
+QotSubDiagnose_20251118_150618_105589749_26904_V13818.db-journal,.db-journal,661462,37,1080153,17,,34334630272,2025-11-18 14:16:27.5725153,RenameOldName,Archive,4269859200,C:\$Extend\$UsnJrnl:$J
+00250000000A17D67290CAA7,,661462,37,29,1,,34334630464,2025-11-18 14:16:27.5725153,RenameNewName,Archive,4269859392,C:\$Extend\$UsnJrnl:$J
+002B00000004EA107673252F,,322064,43,29,1,,34334630576,2025-11-18 14:16:28.3189912,FileDelete|RenameNewName|Close,Archive,4269859504,C:\$Extend\$UsnJrnl:$J
+00250000000A17D67290CAA7,,661462,37,29,1,,34334630688,2025-11-18 14:16:28.3189912,FileDelete|RenameNewName|Close,Archive,4269859616,C:\$Extend\$UsnJrnl:$J
+004C00000005B66311DDF449,,374371,76,29,1,,34334630800,2025-11-18 14:16:28.3189912,FileDelete|RenameNewName|Close,Archive,4269859728,C:\$Extend\$UsnJrnl:$J
+01c5cb21ab1d4fd56e65159d6c36cd5db1f647e1.tbres,.tbres,760879,34,104985,1,,34334630912,2025-11-18 14:16:29.6567371,DataOverwrite,System|Archive,4269859840,C:\$Extend\$UsnJrnl:$J
+01c5cb21ab1d4fd56e65159d6c36cd5db1f647e1.tbres,.tbres,760879,34,104985,1,,34334631064,2025-11-18 14:16:29.6567371,DataOverwrite|Close,System|Archive,4269859992,C:\$Extend\$UsnJrnl:$J
+BACKGROUNDTASKHOST.EXE-CAD1DF16.pf,.pf,631,156,5995,119,,34334631216,2025-11-18 14:16:29.6687377,DataTruncation,Archive|NotContentIndexed,4269860144,C:\$Extend\$UsnJrnl:$J
+BACKGROUNDTASKHOST.EXE-CAD1DF16.pf,.pf,631,156,5995,119,,34334631344,2025-11-18 14:16:29.6687377,DataExtend|DataTruncation,Archive|NotContentIndexed,4269860272,C:\$Extend\$UsnJrnl:$J
+BACKGROUNDTASKHOST.EXE-CAD1DF16.pf,.pf,631,156,5995,119,,34334631472,2025-11-18 14:16:29.6687377,DataExtend|DataTruncation|Close,Archive|NotContentIndexed,4269860400,C:\$Extend\$UsnJrnl:$J
+749028e110087378297054fdae0e10518452e56f.tbres,.tbres,240274,22,104985,1,,34334631600,2025-11-18 14:16:29.6817418,FileDelete|Close,System|Archive,4269860528,C:\$Extend\$UsnJrnl:$J
+8d601e201ba77ae21a7d8872a59a34d2_1.tmp,.tmp,240274,23,1081180,14,,34334631752,2025-11-18 14:16:29.8077897,FileCreate,Archive,4269860680,C:\$Extend\$UsnJrnl:$J
+8d601e201ba77ae21a7d8872a59a34d2_1.tmp,.tmp,240274,23,1081180,14,,34334631888,2025-11-18 14:16:29.8077897,DataExtend|FileCreate,Archive,4269860816,C:\$Extend\$UsnJrnl:$J
+8d601e201ba77ae21a7d8872a59a34d2_1.tmp,.tmp,240274,23,1081180,14,,34334632024,2025-11-18 14:16:29.8087886,DataExtend|FileCreate|Close,Archive,4269860952,C:\$Extend\$UsnJrnl:$J
+8d601e201ba77ae21a7d8872a59a34d2_1.object,.object,314969,58,1081180,14,,34334632160,2025-11-18 14:16:29.8107892,FileDelete|Close,Archive,4269861088,C:\$Extend\$UsnJrnl:$J
+8d601e201ba77ae21a7d8872a59a34d2_1.tmp,.tmp,240274,23,1081180,14,,34334632304,2025-11-18 14:16:29.8107892,RenameOldName,Archive,4269861232,C:\$Extend\$UsnJrnl:$J
+8d601e201ba77ae21a7d8872a59a34d2_1.object,.object,240274,23,1081180,14,,34334632440,2025-11-18 14:16:29.8107892,RenameNewName,Archive,4269861368,C:\$Extend\$UsnJrnl:$J
+8d601e201ba77ae21a7d8872a59a34d2_1.object,.object,240274,23,1081180,14,,34334632584,2025-11-18 14:16:29.8107892,RenameNewName|Close,Archive,4269861512,C:\$Extend\$UsnJrnl:$J
+f974fc39-99e3-41b0-98f9-df90dfc430e1.tmp,.tmp,314969,59,84580,44,,34334632728,2025-11-18 14:16:30.5935399,FileCreate,Archive,4269861656,C:\$Extend\$UsnJrnl:$J
+f974fc39-99e3-41b0-98f9-df90dfc430e1.tmp,.tmp,314969,59,84580,44,,34334632872,2025-11-18 14:16:30.5935399,DataExtend|FileCreate,Archive,4269861800,C:\$Extend\$UsnJrnl:$J
+f974fc39-99e3-41b0-98f9-df90dfc430e1.tmp,.tmp,314969,59,84580,44,,34334633016,2025-11-18 14:16:30.5948459,DataExtend|FileCreate|Close,Archive,4269861944,C:\$Extend\$UsnJrnl:$J
+f974fc39-99e3-41b0-98f9-df90dfc430e1.tmp,.tmp,314969,59,84580,44,,34334633160,2025-11-18 14:16:30.5948459,BasicInfoChange,Archive,4269862088,C:\$Extend\$UsnJrnl:$J
+f974fc39-99e3-41b0-98f9-df90dfc430e1.tmp,.tmp,314969,59,84580,44,,34334633304,2025-11-18 14:16:30.5948459,SecurityChange|BasicInfoChange,Archive,4269862232,C:\$Extend\$UsnJrnl:$J
+Local State~RF2687654.TMP,.TMP,322064,44,84580,44,,34334633448,2025-11-18 14:16:30.5948459,FileCreate,Hidden|Archive|Temporary,4269862376,C:\$Extend\$UsnJrnl:$J
+Local State~RF2687654.TMP,.TMP,322064,44,84580,44,,34334633560,2025-11-18 14:16:30.5948459,FileCreate|Close,Hidden|Archive|Temporary,4269862488,C:\$Extend\$UsnJrnl:$J
+Local State~RF2687654.TMP,.TMP,322064,44,84580,44,,34334633672,2025-11-18 14:16:30.5961418,FileDelete|Close,Hidden|Archive|Temporary,4269862600,C:\$Extend\$UsnJrnl:$J
+Local State,,160017,63,84580,44,,34334633784,2025-11-18 14:16:30.5961418,RenameOldName,Archive,4269862712,C:\$Extend\$UsnJrnl:$J
+Local State~RF2687654.TMP,.TMP,160017,63,84580,44,,34334633872,2025-11-18 14:16:30.5961418,RenameNewName,Archive,4269862800,C:\$Extend\$UsnJrnl:$J
+f974fc39-99e3-41b0-98f9-df90dfc430e1.tmp,.tmp,314969,59,84580,44,,34334633984,2025-11-18 14:16:30.5970162,SecurityChange|RenameOldName|BasicInfoChange,Archive,4269862912,C:\$Extend\$UsnJrnl:$J
+Local State,,314969,59,84580,44,,34334634128,2025-11-18 14:16:30.5970162,SecurityChange|RenameNewName|BasicInfoChange,Archive,4269863056,C:\$Extend\$UsnJrnl:$J
+Local State~RF2687654.TMP,.TMP,160017,63,84580,44,,34334634216,2025-11-18 14:16:30.5970162,RenameNewName|Close,Archive,4269863144,C:\$Extend\$UsnJrnl:$J
+Local State,,314969,59,84580,44,,34334634328,2025-11-18 14:16:30.5970162,SecurityChange|RenameNewName|BasicInfoChange|Close,Archive,4269863256,C:\$Extend\$UsnJrnl:$J
+Local State~RF2687654.TMP,.TMP,160017,63,84580,44,,34334634416,2025-11-18 14:16:30.5979040,FileDelete|Close,Archive,4269863344,C:\$Extend\$UsnJrnl:$J
+3ebfc976-0b3e-474d-aa4d-50aaa8b120b9.tmp,.tmp,160017,64,37167,79,,34334634528,2025-11-18 14:16:30.8237703,FileCreate,Archive,4269863456,C:\$Extend\$UsnJrnl:$J
+3ebfc976-0b3e-474d-aa4d-50aaa8b120b9.tmp,.tmp,160017,64,37167,79,,34334634672,2025-11-18 14:16:30.8237703,DataExtend|FileCreate,Archive,4269863600,C:\$Extend\$UsnJrnl:$J
+3ebfc976-0b3e-474d-aa4d-50aaa8b120b9.tmp,.tmp,160017,64,37167,79,,34334634816,2025-11-18 14:16:30.8257703,DataExtend|FileCreate|Close,Archive,4269863744,C:\$Extend\$UsnJrnl:$J
+3ebfc976-0b3e-474d-aa4d-50aaa8b120b9.tmp,.tmp,160017,64,37167,79,,34334634960,2025-11-18 14:16:30.8257703,BasicInfoChange,Archive,4269863888,C:\$Extend\$UsnJrnl:$J
+3ebfc976-0b3e-474d-aa4d-50aaa8b120b9.tmp,.tmp,160017,64,37167,79,,34334635104,2025-11-18 14:16:30.8257703,SecurityChange|BasicInfoChange,Archive,4269864032,C:\$Extend\$UsnJrnl:$J
+Nigori.bin~RF268773f.TMP,.TMP,322064,45,37167,79,,34334635248,2025-11-18 14:16:30.8257703,FileCreate,Hidden|Archive|Temporary,4269864176,C:\$Extend\$UsnJrnl:$J
+Nigori.bin~RF268773f.TMP,.TMP,322064,45,37167,79,,34334635360,2025-11-18 14:16:30.8257703,FileCreate|Close,Hidden|Archive|Temporary,4269864288,C:\$Extend\$UsnJrnl:$J
+Nigori.bin~RF268773f.TMP,.TMP,322064,45,37167,79,,34334635472,2025-11-18 14:16:30.8287720,FileDelete|Close,Hidden|Archive|Temporary,4269864400,C:\$Extend\$UsnJrnl:$J
+Nigori.bin,.bin,314967,40,37167,79,,34334635584,2025-11-18 14:16:30.8297703,RenameOldName,Archive,4269864512,C:\$Extend\$UsnJrnl:$J
+Nigori.bin~RF268773f.TMP,.TMP,314967,40,37167,79,,34334635664,2025-11-18 14:16:30.8297703,RenameNewName,Archive,4269864592,C:\$Extend\$UsnJrnl:$J
+3ebfc976-0b3e-474d-aa4d-50aaa8b120b9.tmp,.tmp,160017,64,37167,79,,34334635776,2025-11-18 14:16:30.8307703,SecurityChange|RenameOldName|BasicInfoChange,Archive,4269864704,C:\$Extend\$UsnJrnl:$J
+Nigori.bin,.bin,160017,64,37167,79,,34334635920,2025-11-18 14:16:30.8307703,SecurityChange|RenameNewName|BasicInfoChange,Archive,4269864848,C:\$Extend\$UsnJrnl:$J
+Nigori.bin~RF268773f.TMP,.TMP,314967,40,37167,79,,34334636000,2025-11-18 14:16:30.8307703,RenameNewName|Close,Archive,4269864928,C:\$Extend\$UsnJrnl:$J
+Nigori.bin,.bin,160017,64,37167,79,,34334636112,2025-11-18 14:16:30.8307703,SecurityChange|RenameNewName|BasicInfoChange|Close,Archive,4269865040,C:\$Extend\$UsnJrnl:$J
+Nigori.bin~RF268773f.TMP,.TMP,314967,40,37167,79,,34334636192,2025-11-18 14:16:30.8327702,FileDelete|Close,Archive,4269865120,C:\$Extend\$UsnJrnl:$J
+6407b599-cd65-45e5-b05e-ced5cab6bf06.tmp,.tmp,314967,41,34395,48,,34334636304,2025-11-18 14:16:31.0120058,FileCreate,Archive,4269865232,C:\$Extend\$UsnJrnl:$J
+6407b599-cd65-45e5-b05e-ced5cab6bf06.tmp,.tmp,314967,41,34395,48,,34334636448,2025-11-18 14:16:31.0120058,DataExtend|FileCreate,Archive,4269865376,C:\$Extend\$UsnJrnl:$J
+6407b599-cd65-45e5-b05e-ced5cab6bf06.tmp,.tmp,314967,41,34395,48,,34334636592,2025-11-18 14:16:31.0130057,DataExtend|FileCreate|Close,Archive,4269865520,C:\$Extend\$UsnJrnl:$J
+6407b599-cd65-45e5-b05e-ced5cab6bf06.tmp,.tmp,314967,41,34395,48,,34334636736,2025-11-18 14:16:31.0130057,BasicInfoChange,Archive,4269865664,C:\$Extend\$UsnJrnl:$J
+6407b599-cd65-45e5-b05e-ced5cab6bf06.tmp,.tmp,314967,41,34395,48,,34334636880,2025-11-18 14:16:31.0130057,SecurityChange|BasicInfoChange,Archive,4269865808,C:\$Extend\$UsnJrnl:$J
+Preferences~RF26877fa.TMP,.TMP,322064,46,34395,48,,34334637024,2025-11-18 14:16:31.0130057,FileCreate,Hidden|Archive|Temporary,4269865952,C:\$Extend\$UsnJrnl:$J
+Preferences~RF26877fa.TMP,.TMP,322064,46,34395,48,,34334637136,2025-11-18 14:16:31.0130057,FileCreate|Close,Hidden|Archive|Temporary,4269866064,C:\$Extend\$UsnJrnl:$J
+Preferences~RF26877fa.TMP,.TMP,322064,46,34395,48,,34334637248,2025-11-18 14:16:31.0150068,FileDelete|Close,Hidden|Archive|Temporary,4269866176,C:\$Extend\$UsnJrnl:$J
+Preferences,,99161,98,34395,48,,34334637360,2025-11-18 14:16:31.0150068,RenameOldName,Archive,4269866288,C:\$Extend\$UsnJrnl:$J
+Preferences~RF26877fa.TMP,.TMP,99161,98,34395,48,,34334637448,2025-11-18 14:16:31.0150068,RenameNewName,Archive,4269866376,C:\$Extend\$UsnJrnl:$J
+6407b599-cd65-45e5-b05e-ced5cab6bf06.tmp,.tmp,314967,41,34395,48,,34334637560,2025-11-18 14:16:31.0160058,SecurityChange|RenameOldName|BasicInfoChange,Archive,4269866488,C:\$Extend\$UsnJrnl:$J
+Preferences,,314967,41,34395,48,,34334637704,2025-11-18 14:16:31.0160058,SecurityChange|RenameNewName|BasicInfoChange,Archive,4269866632,C:\$Extend\$UsnJrnl:$J
+Preferences~RF26877fa.TMP,.TMP,99161,98,34395,48,,34334637792,2025-11-18 14:16:31.0160058,RenameNewName|Close,Archive,4269866720,C:\$Extend\$UsnJrnl:$J
+Preferences,,314967,41,34395,48,,34334637904,2025-11-18 14:16:31.0160058,SecurityChange|RenameNewName|BasicInfoChange|Close,Archive,4269866832,C:\$Extend\$UsnJrnl:$J
+Preferences~RF26877fa.TMP,.TMP,99161,98,34395,48,,34334638080,2025-11-18 14:16:31.0170058,FileDelete|Close,Archive,4269867008,C:\$Extend\$UsnJrnl:$J
+RefreshCache,,1543692,9,1543691,9,,34334638192,2025-11-18 14:16:31.6315380,DataTruncation,Archive,4269867120,C:\$Extend\$UsnJrnl:$J
+RefreshCache,,1543692,9,1543691,9,,34334638280,2025-11-18 14:16:31.6315380,DataExtend|DataTruncation,Archive,4269867208,C:\$Extend\$UsnJrnl:$J
+RefreshCache,,1543692,9,1543691,9,,34334638368,2025-11-18 14:16:31.6325499,DataExtend|DataTruncation|Close,Archive,4269867296,C:\$Extend\$UsnJrnl:$J
+TASKHOSTW.EXE-2E5D4B75.pf,.pf,8022,36,5995,119,,34334638456,2025-11-18 14:16:31.6525574,DataTruncation,Archive|NotContentIndexed,4269867384,C:\$Extend\$UsnJrnl:$J
+TASKHOSTW.EXE-2E5D4B75.pf,.pf,8022,36,5995,119,,34334638568,2025-11-18 14:16:31.6535575,DataExtend|DataTruncation,Archive|NotContentIndexed,4269867496,C:\$Extend\$UsnJrnl:$J
+TASKHOSTW.EXE-2E5D4B75.pf,.pf,8022,36,5995,119,,34334638680,2025-11-18 14:16:31.6535575,DataExtend|DataTruncation|Close,Archive|NotContentIndexed,4269867608,C:\$Extend\$UsnJrnl:$J
+e6ad5203-089e-4327-bac5-a50e095e60dc.tmp,.tmp,99161,99,1458312,5,,34334638792,2025-11-18 14:16:33.2359206,FileCreate,Archive,4269867720,C:\$Extend\$UsnJrnl:$J
+e6ad5203-089e-4327-bac5-a50e095e60dc.tmp,.tmp,99161,99,1458312,5,,34334638936,2025-11-18 14:16:33.2369203,DataExtend|FileCreate,Archive,4269867864,C:\$Extend\$UsnJrnl:$J
+e6ad5203-089e-4327-bac5-a50e095e60dc.tmp,.tmp,99161,99,1458312,5,,34334639080,2025-11-18 14:16:33.2380172,DataExtend|FileCreate|Close,Archive,4269868008,C:\$Extend\$UsnJrnl:$J
+e6ad5203-089e-4327-bac5-a50e095e60dc.tmp,.tmp,99161,99,1458312,5,,34334639224,2025-11-18 14:16:33.2380172,BasicInfoChange,Archive,4269868152,C:\$Extend\$UsnJrnl:$J
+e6ad5203-089e-4327-bac5-a50e095e60dc.tmp,.tmp,99161,99,1458312,5,,34334639368,2025-11-18 14:16:33.2380172,SecurityChange|BasicInfoChange,Archive,4269868296,C:\$Extend\$UsnJrnl:$J
+Network Persistent State~RF26880a5.TMP,.TMP,322064,47,1458312,5,,34334639512,2025-11-18 14:16:33.2380172,FileCreate,Hidden|Archive|Temporary,4269868440,C:\$Extend\$UsnJrnl:$J
+Network Persistent State~RF26880a5.TMP,.TMP,322064,47,1458312,5,,34334639648,2025-11-18 14:16:33.2380172,FileCreate|Close,Hidden|Archive|Temporary,4269868576,C:\$Extend\$UsnJrnl:$J
+Network Persistent State~RF26880a5.TMP,.TMP,322064,47,1458312,5,,34334639784,2025-11-18 14:16:33.2403011,FileDelete|Close,Hidden|Archive|Temporary,4269868712,C:\$Extend\$UsnJrnl:$J
+Network Persistent State,,160082,61,1458312,5,,34334639920,2025-11-18 14:16:33.2403011,RenameOldName,Archive,4269868848,C:\$Extend\$UsnJrnl:$J
+Network Persistent State~RF26880a5.TMP,.TMP,160082,61,1458312,5,,34334640032,2025-11-18 14:16:33.2403011,RenameNewName,Archive,4269868960,C:\$Extend\$UsnJrnl:$J
+e6ad5203-089e-4327-bac5-a50e095e60dc.tmp,.tmp,99161,99,1458312,5,,34334640168,2025-11-18 14:16:33.2413082,SecurityChange|RenameOldName|BasicInfoChange,Archive,4269869096,C:\$Extend\$UsnJrnl:$J
+Network Persistent State,,99161,99,1458312,5,,34334640312,2025-11-18 14:16:33.2413082,SecurityChange|RenameNewName|BasicInfoChange,Archive,4269869240,C:\$Extend\$UsnJrnl:$J
+Network Persistent State~RF26880a5.TMP,.TMP,160082,61,1458312,5,,34334640424,2025-11-18 14:16:33.2413082,RenameNewName|Close,Archive,4269869352,C:\$Extend\$UsnJrnl:$J
+Network Persistent State,,99161,99,1458312,5,,34334640560,2025-11-18 14:16:33.2413082,SecurityChange|RenameNewName|BasicInfoChange|Close,Archive,4269869488,C:\$Extend\$UsnJrnl:$J
+Network Persistent State~RF26880a5.TMP,.TMP,160082,61,1458312,5,,34334640672,2025-11-18 14:16:33.2429878,FileDelete|Close,Archive,4269869600,C:\$Extend\$UsnJrnl:$J
+SVCHOST.EXE-F952D9A9.pf,.pf,9180,317,5995,119,,34334640808,2025-11-18 14:16:39.8601794,DataTruncation,Archive|NotContentIndexed,4269869736,C:\$Extend\$UsnJrnl:$J
+SVCHOST.EXE-F952D9A9.pf,.pf,9180,317,5995,119,,34334640920,2025-11-18 14:16:39.8601794,DataExtend|DataTruncation,Archive|NotContentIndexed,4269869848,C:\$Extend\$UsnJrnl:$J
+SVCHOST.EXE-F952D9A9.pf,.pf,9180,317,5995,119,,34334641032,2025-11-18 14:16:39.8601794,DataExtend|DataTruncation|Close,Archive|NotContentIndexed,4269869960,C:\$Extend\$UsnJrnl:$J
+SPPSVC.EXE-96070FE0.pf,.pf,70745,76,5995,119,,34334641144,2025-11-18 14:16:41.0477943,DataTruncation,Archive|NotContentIndexed,4269870072,C:\$Extend\$UsnJrnl:$J
+SPPSVC.EXE-96070FE0.pf,.pf,70745,76,5995,119,,34334641248,2025-11-18 14:16:41.0477943,DataExtend|DataTruncation,Archive|NotContentIndexed,4269870176,C:\$Extend\$UsnJrnl:$J
+SPPSVC.EXE-96070FE0.pf,.pf,70745,76,5995,119,,34334641352,2025-11-18 14:16:41.0477943,DataExtend|DataTruncation|Close,Archive|NotContentIndexed,4269870280,C:\$Extend\$UsnJrnl:$J
+dd08cea5-1102-4fdc-8c8d-2cc7a0cc0d3c.tmp,.tmp,160082,62,218494,17,,34334641456,2025-11-18 14:16:46.3726467,FileCreate,Archive,4269870384,C:\$Extend\$UsnJrnl:$J
+dd08cea5-1102-4fdc-8c8d-2cc7a0cc0d3c.tmp,.tmp,160082,62,218494,17,,34334641600,2025-11-18 14:16:46.3736481,DataExtend|FileCreate,Archive,4269870528,C:\$Extend\$UsnJrnl:$J
+dd08cea5-1102-4fdc-8c8d-2cc7a0cc0d3c.tmp,.tmp,160082,62,218494,17,,34334641744,2025-11-18 14:16:46.3748826,DataExtend|FileCreate|Close,Archive,4269870672,C:\$Extend\$UsnJrnl:$J
+dd08cea5-1102-4fdc-8c8d-2cc7a0cc0d3c.tmp,.tmp,160082,62,218494,17,,34334641888,2025-11-18 14:16:46.3748826,BasicInfoChange,Archive,4269870816,C:\$Extend\$UsnJrnl:$J
+dd08cea5-1102-4fdc-8c8d-2cc7a0cc0d3c.tmp,.tmp,160082,62,218494,17,,34334642032,2025-11-18 14:16:46.3748826,SecurityChange|BasicInfoChange,Archive,4269870960,C:\$Extend\$UsnJrnl:$J
+Network Persistent State~RF268b3fa.TMP,.TMP,322064,48,218494,17,,34334642176,2025-11-18 14:16:46.3748826,FileCreate,Hidden|Archive|Temporary,4269871104,C:\$Extend\$UsnJrnl:$J
+Network Persistent State~RF268b3fa.TMP,.TMP,322064,48,218494,17,,34334642312,2025-11-18 14:16:46.3748826,FileCreate|Close,Hidden|Archive|Temporary,4269871240,C:\$Extend\$UsnJrnl:$J
+Network Persistent State~RF268b3fa.TMP,.TMP,322064,48,218494,17,,34334642448,2025-11-18 14:16:46.3768033,FileDelete|Close,Hidden|Archive|Temporary,4269871376,C:\$Extend\$UsnJrnl:$J
+Network Persistent State,,119013,278,218494,17,,34334642584,2025-11-18 14:16:46.3768033,RenameOldName,Archive,4269871512,C:\$Extend\$UsnJrnl:$J
+Network Persistent State~RF268b3fa.TMP,.TMP,119013,278,218494,17,,34334642696,2025-11-18 14:16:46.3768033,RenameNewName,Archive,4269871624,C:\$Extend\$UsnJrnl:$J
+dd08cea5-1102-4fdc-8c8d-2cc7a0cc0d3c.tmp,.tmp,160082,62,218494,17,,34334642832,2025-11-18 14:16:46.3784909,SecurityChange|RenameOldName|BasicInfoChange,Archive,4269871760,C:\$Extend\$UsnJrnl:$J
+Network Persistent State,,160082,62,218494,17,,34334642976,2025-11-18 14:16:46.3784909,SecurityChange|RenameNewName|BasicInfoChange,Archive,4269871904,C:\$Extend\$UsnJrnl:$J
+Network Persistent State~RF268b3fa.TMP,.TMP,119013,278,218494,17,,34334643088,2025-11-18 14:16:46.3784909,RenameNewName|Close,Archive,4269872016,C:\$Extend\$UsnJrnl:$J
+Network Persistent State,,160082,62,218494,17,,34334643224,2025-11-18 14:16:46.3784909,SecurityChange|RenameNewName|BasicInfoChange|Close,Archive,4269872152,C:\$Extend\$UsnJrnl:$J
+Network Persistent State~RF268b3fa.TMP,.TMP,119013,278,218494,17,,34334643336,2025-11-18 14:16:46.3784909,FileDelete|Close,Archive,4269872264,C:\$Extend\$UsnJrnl:$J
+2_1763475363_522_23376_0,,40985,137,235784,11,,34334643472,2025-11-18 14:16:46.4333962,DataExtend|DataTruncation|FileCreate,Archive,4269872400,C:\$Extend\$UsnJrnl:$J
+2_1763475363_522_23376_0,,40985,137,235784,11,,34334643584,2025-11-18 14:16:46.4333962,DataExtend|DataTruncation|FileCreate|Close,Archive,4269872512,C:\$Extend\$UsnJrnl:$J
+2_1763475363_522_23376_0,,40985,137,235784,11,,34334643696,2025-11-18 14:16:46.4358359,RenameOldName,Archive,4269872624,C:\$Extend\$UsnJrnl:$J
+2_1763475363_522_23376_0,,40985,137,235809,10,,34334643808,2025-11-18 14:16:46.4358359,RenameNewName,Archive,4269872736,C:\$Extend\$UsnJrnl:$J
+2_1763475363_522_23376_0,,40985,137,235809,10,,34334643920,2025-11-18 14:16:46.4358359,RenameNewName|Close,Archive,4269872848,C:\$Extend\$UsnJrnl:$J
+2_1763475363_522_23376_0,,40985,137,235809,10,,34334644032,2025-11-18 14:16:46.4770533,FileDelete|Close,Archive,4269872960,C:\$Extend\$UsnJrnl:$J
+c026e700-81c3-401c-94bb-1a9072abbcc7.tmp,.tmp,40985,138,84580,44,,34334644144,2025-11-18 14:16:51.5095032,FileCreate,Archive,4269873072,C:\$Extend\$UsnJrnl:$J
+c026e700-81c3-401c-94bb-1a9072abbcc7.tmp,.tmp,40985,138,84580,44,,34334644288,2025-11-18 14:16:51.5095032,DataExtend|FileCreate,Archive,4269873216,C:\$Extend\$UsnJrnl:$J
+c026e700-81c3-401c-94bb-1a9072abbcc7.tmp,.tmp,40985,138,84580,44,,34334644432,2025-11-18 14:16:51.5106537,DataExtend|FileCreate|Close,Archive,4269873360,C:\$Extend\$UsnJrnl:$J
+c026e700-81c3-401c-94bb-1a9072abbcc7.tmp,.tmp,40985,138,84580,44,,34334644576,2025-11-18 14:16:51.5106537,BasicInfoChange,Archive,4269873504,C:\$Extend\$UsnJrnl:$J
+c026e700-81c3-401c-94bb-1a9072abbcc7.tmp,.tmp,40985,138,84580,44,,34334644720,2025-11-18 14:16:51.5106537,SecurityChange|BasicInfoChange,Archive,4269873648,C:\$Extend\$UsnJrnl:$J
+Local State~RF268c80e.TMP,.TMP,119013,279,84580,44,,34334644864,2025-11-18 14:16:51.5106537,FileCreate,Hidden|Archive|Temporary,4269873792,C:\$Extend\$UsnJrnl:$J
+Local State~RF268c80e.TMP,.TMP,119013,279,84580,44,,34334644976,2025-11-18 14:16:51.5106537,FileCreate|Close,Hidden|Archive|Temporary,4269873904,C:\$Extend\$UsnJrnl:$J
+Local State~RF268c80e.TMP,.TMP,119013,279,84580,44,,34334645088,2025-11-18 14:16:51.5122665,FileDelete|Close,Hidden|Archive|Temporary,4269874016,C:\$Extend\$UsnJrnl:$J
+Local State,,314969,59,84580,44,,34334645200,2025-11-18 14:16:51.5122665,RenameOldName,Archive,4269874128,C:\$Extend\$UsnJrnl:$J
+Local State~RF268c80e.TMP,.TMP,314969,59,84580,44,,34334645288,2025-11-18 14:16:51.5122665,RenameNewName,Archive,4269874216,C:\$Extend\$UsnJrnl:$J
+c026e700-81c3-401c-94bb-1a9072abbcc7.tmp,.tmp,40985,138,84580,44,,34334645400,2025-11-18 14:16:51.5135412,SecurityChange|RenameOldName|BasicInfoChange,Archive,4269874328,C:\$Extend\$UsnJrnl:$J
+Local State,,40985,138,84580,44,,34334645544,2025-11-18 14:16:51.5135412,SecurityChange|RenameNewName|BasicInfoChange,Archive,4269874472,C:\$Extend\$UsnJrnl:$J
+Local State~RF268c80e.TMP,.TMP,314969,59,84580,44,,34334645632,2025-11-18 14:16:51.5135412,RenameNewName|Close,Archive,4269874560,C:\$Extend\$UsnJrnl:$J
+Local State,,40985,138,84580,44,,34334645744,2025-11-18 14:16:51.5135412,SecurityChange|RenameNewName|BasicInfoChange|Close,Archive,4269874672,C:\$Extend\$UsnJrnl:$J
+Local State~RF268c80e.TMP,.TMP,314969,59,84580,44,,34334645832,2025-11-18 14:16:51.5147110,FileDelete|Close,Archive,4269874760,C:\$Extend\$UsnJrnl:$J
+1f9cd,,119013,280,253232,95,,34334645944,2025-11-18 14:16:55.9868749,FileCreate,Archive,4269874872,C:\$Extend\$UsnJrnl:$J
+1f9cd,,119013,280,253232,95,,34334646016,2025-11-18 14:16:55.9868749,DataExtend|FileCreate,Archive,4269874944,C:\$Extend\$UsnJrnl:$J
+1f9cd,,119013,280,253232,95,,34334646088,2025-11-18 14:16:55.9868749,DataExtend|FileCreate|Close,Archive,4269875016,C:\$Extend\$UsnJrnl:$J
+1f9cc,,237069,40,253232,95,,34334646160,2025-11-18 14:16:55.9878750,FileDelete|Close,Archive,4269875088,C:\$Extend\$UsnJrnl:$J
+8d601e201ba77ae21a7d8872a59a34d2_1.tmp,.tmp,237069,41,1081180,14,,34334646272,2025-11-18 14:16:58.7125526,FileCreate,Archive,4269875200,C:\$Extend\$UsnJrnl:$J
+8d601e201ba77ae21a7d8872a59a34d2_1.tmp,.tmp,237069,41,1081180,14,,34334646408,2025-11-18 14:16:58.7136775,DataExtend|FileCreate,Archive,4269875336,C:\$Extend\$UsnJrnl:$J
+8d601e201ba77ae21a7d8872a59a34d2_1.tmp,.tmp,237069,41,1081180,14,,34334646544,2025-11-18 14:16:58.7136775,DataExtend|FileCreate|Close,Archive,4269875472,C:\$Extend\$UsnJrnl:$J
+8d601e201ba77ae21a7d8872a59a34d2_1.object,.object,240274,23,1081180,14,,34334646680,2025-11-18 14:16:58.7196772,FileDelete|Close,Archive,4269875608,C:\$Extend\$UsnJrnl:$J
+8d601e201ba77ae21a7d8872a59a34d2_1.tmp,.tmp,237069,41,1081180,14,,34334646824,2025-11-18 14:16:58.7196772,RenameOldName,Archive,4269875752,C:\$Extend\$UsnJrnl:$J
+8d601e201ba77ae21a7d8872a59a34d2_1.object,.object,237069,41,1081180,14,,34334646960,2025-11-18 14:16:58.7196772,RenameNewName,Archive,4269875888,C:\$Extend\$UsnJrnl:$J
+8d601e201ba77ae21a7d8872a59a34d2_1.object,.object,237069,41,1081180,14,,34334647104,2025-11-18 14:16:58.7196772,RenameNewName|Close,Archive,4269876032,C:\$Extend\$UsnJrnl:$J
+b41bac38-8d6d-41e5-89c7-21bcbe8e1128.tmp,.tmp,240274,24,37167,79,,34334647248,2025-11-18 14:17:01.0863926,FileCreate,Archive,4269876176,C:\$Extend\$UsnJrnl:$J
+b41bac38-8d6d-41e5-89c7-21bcbe8e1128.tmp,.tmp,240274,24,37167,79,,34334647392,2025-11-18 14:17:01.0863926,DataExtend|FileCreate,Archive,4269876320,C:\$Extend\$UsnJrnl:$J
+b41bac38-8d6d-41e5-89c7-21bcbe8e1128.tmp,.tmp,240274,24,37167,79,,34334647536,2025-11-18 14:17:01.0893494,DataExtend|FileCreate|Close,Archive,4269876464,C:\$Extend\$UsnJrnl:$J
+b41bac38-8d6d-41e5-89c7-21bcbe8e1128.tmp,.tmp,240274,24,37167,79,,34334647680,2025-11-18 14:17:01.0893494,BasicInfoChange,Archive,4269876608,C:\$Extend\$UsnJrnl:$J
+b41bac38-8d6d-41e5-89c7-21bcbe8e1128.tmp,.tmp,240274,24,37167,79,,34334647824,2025-11-18 14:17:01.0893494,SecurityChange|BasicInfoChange,Archive,4269876752,C:\$Extend\$UsnJrnl:$J
+Nigori.bin~RF268ed78.TMP,.TMP,314969,60,37167,79,,34334647968,2025-11-18 14:17:01.0893494,FileCreate,Hidden|Archive|Temporary,4269876896,C:\$Extend\$UsnJrnl:$J
+Nigori.bin~RF268ed78.TMP,.TMP,314969,60,37167,79,,34334648080,2025-11-18 14:17:01.0893494,FileCreate|Close,Hidden|Archive|Temporary,4269877008,C:\$Extend\$UsnJrnl:$J
+Nigori.bin~RF268ed78.TMP,.TMP,314969,60,37167,79,,34334648192,2025-11-18 14:17:01.0917579,FileDelete|Close,Hidden|Archive|Temporary,4269877120,C:\$Extend\$UsnJrnl:$J
+Nigori.bin,.bin,160017,64,37167,79,,34334648304,2025-11-18 14:17:01.0917579,RenameOldName,Archive,4269877232,C:\$Extend\$UsnJrnl:$J
+Nigori.bin~RF268ed78.TMP,.TMP,160017,64,37167,79,,34334648384,2025-11-18 14:17:01.0917579,RenameNewName,Archive,4269877312,C:\$Extend\$UsnJrnl:$J
+b41bac38-8d6d-41e5-89c7-21bcbe8e1128.tmp,.tmp,240274,24,37167,79,,34334648496,2025-11-18 14:17:01.0933575,SecurityChange|RenameOldName|BasicInfoChange,Archive,4269877424,C:\$Extend\$UsnJrnl:$J
+Nigori.bin,.bin,240274,24,37167,79,,34334648640,2025-11-18 14:17:01.0933575,SecurityChange|RenameNewName|BasicInfoChange,Archive,4269877568,C:\$Extend\$UsnJrnl:$J
+Nigori.bin~RF268ed78.TMP,.TMP,160017,64,37167,79,,34334648720,2025-11-18 14:17:01.0933575,RenameNewName|Close,Archive,4269877648,C:\$Extend\$UsnJrnl:$J
+Nigori.bin,.bin,240274,24,37167,79,,34334648832,2025-11-18 14:17:01.0933575,SecurityChange|RenameNewName|BasicInfoChange|Close,Archive,4269877760,C:\$Extend\$UsnJrnl:$J
+Nigori.bin~RF268ed78.TMP,.TMP,160017,64,37167,79,,34334648912,2025-11-18 14:17:01.0951976,FileDelete|Close,Archive,4269877840,C:\$Extend\$UsnJrnl:$J
+SvcRestartTask,,1543804,9,1543803,9,,34334649024,2025-11-18 14:17:01.3002984,DataTruncation,Archive,4269877952,C:\$Extend\$UsnJrnl:$J
+SvcRestartTask,,1543804,9,1543803,9,,34334649112,2025-11-18 14:17:01.3002984,DataExtend|DataTruncation,Archive,4269878040,C:\$Extend\$UsnJrnl:$J
+SvcRestartTask,,1543804,9,1543803,9,,34334649200,2025-11-18 14:17:01.3015778,DataExtend|DataTruncation|Close,Archive,4269878128,C:\$Extend\$UsnJrnl:$J
+4fabd0a6-f6fd-4577-b95d-078464ba7ebb.tmp,.tmp,160017,65,489220,11,,34334649288,2025-11-18 14:17:02.4665534,FileCreate,Archive,4269878216,C:\$Extend\$UsnJrnl:$J
+4d386cb0-7f47-4483-a8fa-37dbcc362d33.tmp,.tmp,314969,61,217952,94,,34334649432,2025-11-18 14:17:02.4665534,FileCreate,Archive,4269878360,C:\$Extend\$UsnJrnl:$J
+4fabd0a6-f6fd-4577-b95d-078464ba7ebb.tmp,.tmp,160017,65,489220,11,,34334649576,2025-11-18 14:17:02.4665534,DataExtend|FileCreate,Archive,4269878504,C:\$Extend\$UsnJrnl:$J
+4d386cb0-7f47-4483-a8fa-37dbcc362d33.tmp,.tmp,314969,61,217952,94,,34334649720,2025-11-18 14:17:02.4665534,DataExtend|FileCreate,Archive,4269878648,C:\$Extend\$UsnJrnl:$J
+4d386cb0-7f47-4483-a8fa-37dbcc362d33.tmp,.tmp,314969,61,217952,94,,34334649864,2025-11-18 14:17:02.4675529,DataExtend|FileCreate|Close,Archive,4269878792,C:\$Extend\$UsnJrnl:$J
+4d386cb0-7f47-4483-a8fa-37dbcc362d33.tmp,.tmp,314969,61,217952,94,,34334650008,2025-11-18 14:17:02.4675529,BasicInfoChange,Archive,4269878936,C:\$Extend\$UsnJrnl:$J
+4d386cb0-7f47-4483-a8fa-37dbcc362d33.tmp,.tmp,314969,61,217952,94,,34334650152,2025-11-18 14:17:02.4675529,SecurityChange|BasicInfoChange,Archive,4269879080,C:\$Extend\$UsnJrnl:$J
+Preferences~RF268f2d7.TMP,.TMP,322064,49,217952,94,,34334650368,2025-11-18 14:17:02.4675529,FileCreate,Hidden|Archive|Temporary,4269879296,C:\$Extend\$UsnJrnl:$J
+Preferences~RF268f2d7.TMP,.TMP,322064,49,217952,94,,34334650480,2025-11-18 14:17:02.4675529,FileCreate|Close,Hidden|Archive|Temporary,4269879408,C:\$Extend\$UsnJrnl:$J
+a8652ed1-75e9-4d11-9801-2f3677279412.tmp,.tmp,374371,77,195014,36,,34334650592,2025-11-18 14:17:02.4685530,FileCreate,Archive,4269879520,C:\$Extend\$UsnJrnl:$J
+4fabd0a6-f6fd-4577-b95d-078464ba7ebb.tmp,.tmp,160017,65,489220,11,,34334650736,2025-11-18 14:17:02.4685530,DataExtend|FileCreate|Close,Archive,4269879664,C:\$Extend\$UsnJrnl:$J
+4fabd0a6-f6fd-4577-b95d-078464ba7ebb.tmp,.tmp,160017,65,489220,11,,34334650880,2025-11-18 14:17:02.4685530,BasicInfoChange,Archive,4269879808,C:\$Extend\$UsnJrnl:$J
+a8652ed1-75e9-4d11-9801-2f3677279412.tmp,.tmp,374371,77,195014,36,,34334651024,2025-11-18 14:17:02.4685530,DataExtend|FileCreate,Archive,4269879952,C:\$Extend\$UsnJrnl:$J
+4fabd0a6-f6fd-4577-b95d-078464ba7ebb.tmp,.tmp,160017,65,489220,11,,34334651168,2025-11-18 14:17:02.4685530,SecurityChange|BasicInfoChange,Archive,4269880096,C:\$Extend\$UsnJrnl:$J
+Preferences~RF268f2d7.TMP,.TMP,661462,38,489220,11,,34334651312,2025-11-18 14:17:02.4685530,FileCreate,Hidden|Archive|Temporary,4269880240,C:\$Extend\$UsnJrnl:$J
+Preferences~RF268f2d7.TMP,.TMP,661462,38,489220,11,,34334651424,2025-11-18 14:17:02.4685530,FileCreate|Close,Hidden|Archive|Temporary,4269880352,C:\$Extend\$UsnJrnl:$J
+Preferences~RF268f2d7.TMP,.TMP,322064,49,217952,94,,34334651536,2025-11-18 14:17:02.4685530,FileDelete|Close,Hidden|Archive|Temporary,4269880464,C:\$Extend\$UsnJrnl:$J
+Preferences,,799753,19,217952,94,,34334651648,2025-11-18 14:17:02.4685530,RenameOldName,Archive,4269880576,C:\$Extend\$UsnJrnl:$J
+Preferences~RF268f2d7.TMP,.TMP,799753,19,217952,94,,34334651736,2025-11-18 14:17:02.4685530,RenameNewName,Archive,4269880664,C:\$Extend\$UsnJrnl:$J
+a8652ed1-75e9-4d11-9801-2f3677279412.tmp,.tmp,374371,77,195014,36,,34334651848,2025-11-18 14:17:02.4695529,DataExtend|FileCreate|Close,Archive,4269880776,C:\$Extend\$UsnJrnl:$J
+a8652ed1-75e9-4d11-9801-2f3677279412.tmp,.tmp,374371,77,195014,36,,34334651992,2025-11-18 14:17:02.4695529,BasicInfoChange,Archive,4269880920,C:\$Extend\$UsnJrnl:$J
+a8652ed1-75e9-4d11-9801-2f3677279412.tmp,.tmp,374371,77,195014,36,,34334652136,2025-11-18 14:17:02.4695529,SecurityChange|BasicInfoChange,Archive,4269881064,C:\$Extend\$UsnJrnl:$J
+Preferences~RF268f2d7.TMP,.TMP,322064,50,195014,36,,34334652280,2025-11-18 14:17:02.4705531,FileCreate,Hidden|Archive|Temporary,4269881208,C:\$Extend\$UsnJrnl:$J
+Preferences~RF268f2d7.TMP,.TMP,322064,50,195014,36,,34334652392,2025-11-18 14:17:02.4705531,FileCreate|Close,Hidden|Archive|Temporary,4269881320,C:\$Extend\$UsnJrnl:$J
+Preferences~RF268f2d7.TMP,.TMP,661462,38,489220,11,,34334652504,2025-11-18 14:17:02.4705531,FileDelete|Close,Hidden|Archive|Temporary,4269881432,C:\$Extend\$UsnJrnl:$J
+Preferences,,98976,350,489220,11,,34334652616,2025-11-18 14:17:02.4705531,RenameOldName,Archive,4269881544,C:\$Extend\$UsnJrnl:$J
+Preferences~RF268f2d7.TMP,.TMP,98976,350,489220,11,,34334652704,2025-11-18 14:17:02.4705531,RenameNewName,Archive,4269881632,C:\$Extend\$UsnJrnl:$J
+4d386cb0-7f47-4483-a8fa-37dbcc362d33.tmp,.tmp,314969,61,217952,94,,34334652816,2025-11-18 14:17:02.4715642,SecurityChange|RenameOldName|BasicInfoChange,Archive,4269881744,C:\$Extend\$UsnJrnl:$J
+Preferences,,314969,61,217952,94,,34334652960,2025-11-18 14:17:02.4715642,SecurityChange|RenameNewName|BasicInfoChange,Archive,4269881888,C:\$Extend\$UsnJrnl:$J
+Preferences~RF268f2d7.TMP,.TMP,799753,19,217952,94,,34334653048,2025-11-18 14:17:02.4715642,RenameNewName|Close,Archive,4269881976,C:\$Extend\$UsnJrnl:$J
+Preferences,,314969,61,217952,94,,34334653160,2025-11-18 14:17:02.4715642,SecurityChange|RenameNewName|BasicInfoChange|Close,Archive,4269882088,C:\$Extend\$UsnJrnl:$J
+Preferences~RF268f2d7.TMP,.TMP,322064,50,195014,36,,34334653248,2025-11-18 14:17:02.4725132,FileDelete|Close,Hidden|Archive|Temporary,4269882176,C:\$Extend\$UsnJrnl:$J
+Preferences,,799754,13,195014,36,,34334653360,2025-11-18 14:17:02.4725132,RenameOldName,Archive,4269882288,C:\$Extend\$UsnJrnl:$J
+Preferences~RF268f2d7.TMP,.TMP,799754,13,195014,36,,34334653448,2025-11-18 14:17:02.4725132,RenameNewName,Archive,4269882376,C:\$Extend\$UsnJrnl:$J
+4fabd0a6-f6fd-4577-b95d-078464ba7ebb.tmp,.tmp,160017,65,489220,11,,34334653560,2025-11-18 14:17:02.4734194,SecurityChange|RenameOldName|BasicInfoChange,Archive,4269882488,C:\$Extend\$UsnJrnl:$J
+Preferences,,160017,65,489220,11,,34334653704,2025-11-18 14:17:02.4734194,SecurityChange|RenameNewName|BasicInfoChange,Archive,4269882632,C:\$Extend\$UsnJrnl:$J
+Preferences~RF268f2d7.TMP,.TMP,98976,350,489220,11,,34334653792,2025-11-18 14:17:02.4734194,RenameNewName|Close,Archive,4269882720,C:\$Extend\$UsnJrnl:$J
+Preferences,,160017,65,489220,11,,34334653904,2025-11-18 14:17:02.4734194,SecurityChange|RenameNewName|BasicInfoChange|Close,Archive,4269882832,C:\$Extend\$UsnJrnl:$J
+Preferences~RF268f2d7.TMP,.TMP,799753,19,217952,94,,34334653992,2025-11-18 14:17:02.4743000,FileDelete|Close,Archive,4269882920,C:\$Extend\$UsnJrnl:$J
+a8652ed1-75e9-4d11-9801-2f3677279412.tmp,.tmp,374371,77,195014,36,,34334654104,2025-11-18 14:17:02.4753091,SecurityChange|RenameOldName|BasicInfoChange,Archive,4269883032,C:\$Extend\$UsnJrnl:$J
+Preferences,,374371,77,195014,36,,34334654248,2025-11-18 14:17:02.4753091,SecurityChange|RenameNewName|BasicInfoChange,Archive,4269883176,C:\$Extend\$UsnJrnl:$J
+Preferences~RF268f2d7.TMP,.TMP,799754,13,195014,36,,34334654336,2025-11-18 14:17:02.4753091,RenameNewName|Close,Archive,4269883264,C:\$Extend\$UsnJrnl:$J
+Preferences,,374371,77,195014,36,,34334654464,2025-11-18 14:17:02.4753091,SecurityChange|RenameNewName|BasicInfoChange|Close,Archive,4269883392,C:\$Extend\$UsnJrnl:$J
+Preferences~RF268f2d7.TMP,.TMP,98976,350,489220,11,,34334654552,2025-11-18 14:17:02.4763209,FileDelete|Close,Archive,4269883480,C:\$Extend\$UsnJrnl:$J
+Preferences~RF268f2d7.TMP,.TMP,799754,13,195014,36,,34334654664,2025-11-18 14:17:02.4772082,FileDelete|Close,Archive,4269883592,C:\$Extend\$UsnJrnl:$J
+2_1763475423_523_23376_0,,98976,351,235784,11,,34334654776,2025-11-18 14:17:03.5435172,FileCreate,Archive,4269883704,C:\$Extend\$UsnJrnl:$J
+2_1763475423_523_23376_0,,98976,351,235784,11,,34334654888,2025-11-18 14:17:03.5435172,DataExtend|FileCreate,Archive,4269883816,C:\$Extend\$UsnJrnl:$J
+MicrosoftEdgeUpdate.log,.log,3292,143,101765,1,,34334655000,2025-11-18 14:17:07.7031345,DataExtend,Archive|NotContentIndexed,4269883928,C:\$Extend\$UsnJrnl:$J
+MicrosoftEdgeUpdate.log,.log,3292,143,101765,1,,34334655112,2025-11-18 14:17:07.8020604,DataExtend|Close,Archive|NotContentIndexed,4269884040,C:\$Extend\$UsnJrnl:$J
+MICROSOFTEDGEUPDATE.EXE-7A595326.pf,.pf,8363,103,5995,119,,34334655224,2025-11-18 14:17:07.8080602,DataTruncation,Archive|NotContentIndexed,4269884152,C:\$Extend\$UsnJrnl:$J
+MICROSOFTEDGEUPDATE.EXE-7A595326.pf,.pf,8363,103,5995,119,,34334655360,2025-11-18 14:17:07.8080602,DataExtend|DataTruncation,Archive|NotContentIndexed,4269884288,C:\$Extend\$UsnJrnl:$J
+MICROSOFTEDGEUPDATE.EXE-7A595326.pf,.pf,8363,103,5995,119,,34334655496,2025-11-18 14:17:07.8080602,DataExtend|DataTruncation|Close,Archive|NotContentIndexed,4269884424,C:\$Extend\$UsnJrnl:$J
+62570a51-603a-4ee8-8011-5dca27388179.tmp,.tmp,322064,51,34395,48,,34334655632,2025-11-18 14:17:11.1078123,FileCreate,Archive,4269884560,C:\$Extend\$UsnJrnl:$J
+62570a51-603a-4ee8-8011-5dca27388179.tmp,.tmp,322064,51,34395,48,,34334655776,2025-11-18 14:17:11.1078123,DataExtend|FileCreate,Archive,4269884704,C:\$Extend\$UsnJrnl:$J
+62570a51-603a-4ee8-8011-5dca27388179.tmp,.tmp,322064,51,34395,48,,34334655920,2025-11-18 14:17:11.1088196,DataExtend|FileCreate|Close,Archive,4269884848,C:\$Extend\$UsnJrnl:$J
+62570a51-603a-4ee8-8011-5dca27388179.tmp,.tmp,322064,51,34395,48,,34334656064,2025-11-18 14:17:11.1088196,BasicInfoChange,Archive,4269884992,C:\$Extend\$UsnJrnl:$J
+62570a51-603a-4ee8-8011-5dca27388179.tmp,.tmp,322064,51,34395,48,,34334656208,2025-11-18 14:17:11.1098226,SecurityChange|BasicInfoChange,Archive,4269885136,C:\$Extend\$UsnJrnl:$J
+Preferences~RF2691498.TMP,.TMP,661462,39,34395,48,,34334656352,2025-11-18 14:17:11.1098226,FileCreate,Hidden|Archive|Temporary,4269885280,C:\$Extend\$UsnJrnl:$J
+Preferences~RF2691498.TMP,.TMP,661462,39,34395,48,,34334656464,2025-11-18 14:17:11.1098226,FileCreate|Close,Hidden|Archive|Temporary,4269885392,C:\$Extend\$UsnJrnl:$J
+Preferences~RF2691498.TMP,.TMP,661462,39,34395,48,,34334656576,2025-11-18 14:17:11.1110517,FileDelete|Close,Hidden|Archive|Temporary,4269885504,C:\$Extend\$UsnJrnl:$J
+Preferences,,314967,41,34395,48,,34334656688,2025-11-18 14:17:11.1110517,RenameOldName,Archive,4269885616,C:\$Extend\$UsnJrnl:$J
+Preferences~RF2691498.TMP,.TMP,314967,41,34395,48,,34334656776,2025-11-18 14:17:11.1110517,RenameNewName,Archive,4269885704,C:\$Extend\$UsnJrnl:$J
+62570a51-603a-4ee8-8011-5dca27388179.tmp,.tmp,322064,51,34395,48,,34334656888,2025-11-18 14:17:11.1123557,SecurityChange|RenameOldName|BasicInfoChange,Archive,4269885816,C:\$Extend\$UsnJrnl:$J
+Preferences,,322064,51,34395,48,,34334657032,2025-11-18 14:17:11.1123557,SecurityChange|RenameNewName|BasicInfoChange,Archive,4269885960,C:\$Extend\$UsnJrnl:$J
+Preferences~RF2691498.TMP,.TMP,314967,41,34395,48,,34334657120,2025-11-18 14:17:11.1123557,RenameNewName|Close,Archive,4269886048,C:\$Extend\$UsnJrnl:$J
+Preferences,,322064,51,34395,48,,34334657232,2025-11-18 14:17:11.1123557,SecurityChange|RenameNewName|BasicInfoChange|Close,Archive,4269886160,C:\$Extend\$UsnJrnl:$J
+Preferences~RF2691498.TMP,.TMP,314967,41,34395,48,,34334657320,2025-11-18 14:17:11.1139214,FileDelete|Close,Archive,4269886248,C:\$Extend\$UsnJrnl:$J
+74d4b8f9-ba55-478f-9102-b3f15208367c.tmp,.tmp,314967,42,84580,44,,34334657432,2025-11-18 14:17:11.5236007,FileCreate,Archive,4269886360,C:\$Extend\$UsnJrnl:$J
+74d4b8f9-ba55-478f-9102-b3f15208367c.tmp,.tmp,314967,42,84580,44,,34334657576,2025-11-18 14:17:11.5236007,DataExtend|FileCreate,Archive,4269886504,C:\$Extend\$UsnJrnl:$J
+74d4b8f9-ba55-478f-9102-b3f15208367c.tmp,.tmp,314967,42,84580,44,,34334657720,2025-11-18 14:17:11.5255333,DataExtend|FileCreate|Close,Archive,4269886648,C:\$Extend\$UsnJrnl:$J
+74d4b8f9-ba55-478f-9102-b3f15208367c.tmp,.tmp,314967,42,84580,44,,34334657864,2025-11-18 14:17:11.5255333,BasicInfoChange,Archive,4269886792,C:\$Extend\$UsnJrnl:$J
+74d4b8f9-ba55-478f-9102-b3f15208367c.tmp,.tmp,314967,42,84580,44,,34334658008,2025-11-18 14:17:11.5255333,SecurityChange|BasicInfoChange,Archive,4269886936,C:\$Extend\$UsnJrnl:$J
+Local State~RF269163e.TMP,.TMP,661462,40,84580,44,,34334658152,2025-11-18 14:17:11.5255333,FileCreate,Hidden|Archive|Temporary,4269887080,C:\$Extend\$UsnJrnl:$J
+Local State~RF269163e.TMP,.TMP,661462,40,84580,44,,34334658264,2025-11-18 14:17:11.5255333,FileCreate|Close,Hidden|Archive|Temporary,4269887192,C:\$Extend\$UsnJrnl:$J
+Local State~RF269163e.TMP,.TMP,661462,40,84580,44,,34334658376,2025-11-18 14:17:11.5272759,FileDelete|Close,Hidden|Archive|Temporary,4269887304,C:\$Extend\$UsnJrnl:$J
+Local State,,40985,138,84580,44,,34334658560,2025-11-18 14:17:11.5272759,RenameOldName,Archive,4269887488,C:\$Extend\$UsnJrnl:$J
+Local State~RF269163e.TMP,.TMP,40985,138,84580,44,,34334658648,2025-11-18 14:17:11.5272759,RenameNewName,Archive,4269887576,C:\$Extend\$UsnJrnl:$J
+74d4b8f9-ba55-478f-9102-b3f15208367c.tmp,.tmp,314967,42,84580,44,,34334658760,2025-11-18 14:17:11.5286781,SecurityChange|RenameOldName|BasicInfoChange,Archive,4269887688,C:\$Extend\$UsnJrnl:$J
+Local State,,314967,42,84580,44,,34334658904,2025-11-18 14:17:11.5286781,SecurityChange|RenameNewName|BasicInfoChange,Archive,4269887832,C:\$Extend\$UsnJrnl:$J
+Local State~RF269163e.TMP,.TMP,40985,138,84580,44,,34334658992,2025-11-18 14:17:11.5286781,RenameNewName|Close,Archive,4269887920,C:\$Extend\$UsnJrnl:$J
+Local State,,314967,42,84580,44,,34334659104,2025-11-18 14:17:11.5286781,SecurityChange|RenameNewName|BasicInfoChange|Close,Archive,4269888032,C:\$Extend\$UsnJrnl:$J
+Local State~RF269163e.TMP,.TMP,40985,138,84580,44,,34334659192,2025-11-18 14:17:11.5296840,FileDelete|Close,Archive,4269888120,C:\$Extend\$UsnJrnl:$J
+003572.log,.log,99148,16,135250,2,,34334659304,2025-11-18 14:17:16.1415238,DataExtend,Archive,4269888232,C:\$Extend\$UsnJrnl:$J
+06a2c740-ccd5-4fc7-9a17-29f9cbbb2e97.tmp,.tmp,40985,139,209048,39,,34334659384,2025-11-18 14:17:20.0968126,FileCreate,Archive,4269888312,C:\$Extend\$UsnJrnl:$J
+06a2c740-ccd5-4fc7-9a17-29f9cbbb2e97.tmp,.tmp,40985,139,209048,39,,34334659528,2025-11-18 14:17:20.0968126,DataExtend|FileCreate,Archive,4269888456,C:\$Extend\$UsnJrnl:$J
+06a2c740-ccd5-4fc7-9a17-29f9cbbb2e97.tmp,.tmp,40985,139,209048,39,,34334659672,2025-11-18 14:17:20.0990130,DataExtend|FileCreate|Close,Archive,4269888600,C:\$Extend\$UsnJrnl:$J
+06a2c740-ccd5-4fc7-9a17-29f9cbbb2e97.tmp,.tmp,40985,139,209048,39,,34334659816,2025-11-18 14:17:20.1120160,BasicInfoChange,Archive,4269888744,C:\$Extend\$UsnJrnl:$J
+06a2c740-ccd5-4fc7-9a17-29f9cbbb2e97.tmp,.tmp,40985,139,209048,39,,34334659960,2025-11-18 14:17:20.1120160,SecurityChange|BasicInfoChange,Archive,4269888888,C:\$Extend\$UsnJrnl:$J
+Network Persistent State~RF26937c0.TMP,.TMP,661462,41,209048,39,,34334660104,2025-11-18 14:17:20.1120160,FileCreate,Hidden|Archive|Temporary,4269889032,C:\$Extend\$UsnJrnl:$J
+Network Persistent State~RF26937c0.TMP,.TMP,661462,41,209048,39,,34334660240,2025-11-18 14:17:20.1120160,FileCreate|Close,Hidden|Archive|Temporary,4269889168,C:\$Extend\$UsnJrnl:$J
+Network Persistent State~RF26937c0.TMP,.TMP,661462,41,209048,39,,34334660376,2025-11-18 14:17:20.1142947,FileDelete|Close,Hidden|Archive|Temporary,4269889304,C:\$Extend\$UsnJrnl:$J
+Network Persistent State,,800407,23,209048,39,,34334660512,2025-11-18 14:17:20.1142947,RenameOldName,Archive,4269889440,C:\$Extend\$UsnJrnl:$J
+Network Persistent State~RF26937c0.TMP,.TMP,800407,23,209048,39,,34334660624,2025-11-18 14:17:20.1142947,RenameNewName,Archive,4269889552,C:\$Extend\$UsnJrnl:$J
+06a2c740-ccd5-4fc7-9a17-29f9cbbb2e97.tmp,.tmp,40985,139,209048,39,,34334660760,2025-11-18 14:17:20.1156349,SecurityChange|RenameOldName|BasicInfoChange,Archive,4269889688,C:\$Extend\$UsnJrnl:$J
+Network Persistent State,,40985,139,209048,39,,34334660904,2025-11-18 14:17:20.1156349,SecurityChange|RenameNewName|BasicInfoChange,Archive,4269889832,C:\$Extend\$UsnJrnl:$J
+Network Persistent State~RF26937c0.TMP,.TMP,800407,23,209048,39,,34334661016,2025-11-18 14:17:20.1156349,RenameNewName|Close,Archive,4269889944,C:\$Extend\$UsnJrnl:$J
+Network Persistent State,,40985,139,209048,39,,34334661152,2025-11-18 14:17:20.1156349,SecurityChange|RenameNewName|BasicInfoChange|Close,Archive,4269890080,C:\$Extend\$UsnJrnl:$J
+Network Persistent State~RF26937c0.TMP,.TMP,800407,23,209048,39,,34334661264,2025-11-18 14:17:20.1156349,FileDelete|Close,Archive,4269890192,C:\$Extend\$UsnJrnl:$J
+1f9ce,,661462,42,253232,95,,34334661400,2025-11-18 14:17:20.9804472,FileCreate,Archive,4269890328,C:\$Extend\$UsnJrnl:$J
+1f9ce,,661462,42,253232,95,,34334661472,2025-11-18 14:17:20.9804472,DataExtend|FileCreate,Archive,4269890400,C:\$Extend\$UsnJrnl:$J
+1f9ce,,661462,42,253232,95,,34334661544,2025-11-18 14:17:20.9804472,DataExtend|FileCreate|Close,Archive,4269890472,C:\$Extend\$UsnJrnl:$J
+1f9cd,,119013,280,253232,95,,34334661616,2025-11-18 14:17:20.9814465,FileDelete|Close,Archive,4269890544,C:\$Extend\$UsnJrnl:$J
+es_counters.dat,.dat,9154,113,135249,2,,34334661688,2025-11-18 14:17:21.1482965,DataTruncation,Archive,4269890616,C:\$Extend\$UsnJrnl:$J
+es_counters.dat,.dat,9154,113,135249,2,,34334661784,2025-11-18 14:17:21.1482965,DataExtend|DataTruncation,Archive,4269890712,C:\$Extend\$UsnJrnl:$J
+es_counters.dat,.dat,9154,113,135249,2,,34334661880,2025-11-18 14:17:21.1482965,DataOverwrite|DataExtend|DataTruncation,Archive,4269890808,C:\$Extend\$UsnJrnl:$J
+es_counters.dat,.dat,9154,113,135249,2,,34334661976,2025-11-18 14:17:21.1482965,DataOverwrite|DataExtend|DataTruncation|Close,Archive,4269890904,C:\$Extend\$UsnJrnl:$J
+8d601e201ba77ae21a7d8872a59a34d2_1.tmp,.tmp,119013,281,1081180,14,,34334662072,2025-11-18 14:17:26.7574979,FileCreate,Archive,4269891000,C:\$Extend\$UsnJrnl:$J
+8d601e201ba77ae21a7d8872a59a34d2_1.tmp,.tmp,119013,281,1081180,14,,34334662208,2025-11-18 14:17:26.7574979,DataExtend|FileCreate,Archive,4269891136,C:\$Extend\$UsnJrnl:$J
+8d601e201ba77ae21a7d8872a59a34d2_1.tmp,.tmp,119013,281,1081180,14,,34334662344,2025-11-18 14:17:26.7586235,DataExtend|FileCreate|Close,Archive,4269891272,C:\$Extend\$UsnJrnl:$J
+8d601e201ba77ae21a7d8872a59a34d2_1.object,.object,237069,41,1081180,14,,34334662480,2025-11-18 14:17:26.7606232,FileDelete|Close,Archive,4269891408,C:\$Extend\$UsnJrnl:$J
+8d601e201ba77ae21a7d8872a59a34d2_1.tmp,.tmp,119013,281,1081180,14,,34334662656,2025-11-18 14:17:26.7606232,RenameOldName,Archive,4269891584,C:\$Extend\$UsnJrnl:$J
+8d601e201ba77ae21a7d8872a59a34d2_1.object,.object,119013,281,1081180,14,,34334662792,2025-11-18 14:17:26.7606232,RenameNewName,Archive,4269891720,C:\$Extend\$UsnJrnl:$J
+8d601e201ba77ae21a7d8872a59a34d2_1.object,.object,119013,281,1081180,14,,34334662936,2025-11-18 14:17:26.7606232,RenameNewName|Close,Archive,4269891864,C:\$Extend\$UsnJrnl:$J
+QotSubDiagnose_20251118_150618_105589749_26904_V13818.db-journal,.db-journal,237069,42,1080153,17,,34334663080,2025-11-18 14:17:27.6168625,FileCreate,Archive,4269892008,C:\$Extend\$UsnJrnl:$J
+QotSubDiagnose_20251118_150618_105589749_26904_V13818.db-journal,.db-journal,237069,42,1080153,17,,34334663272,2025-11-18 14:17:27.6168625,DataExtend|FileCreate,Archive,4269892200,C:\$Extend\$UsnJrnl:$J
+QotSubDiagnose_20251118_150618_105589749_26904_V13818.db-journal,.db-journal,237069,42,1080153,17,,34334663464,2025-11-18 14:17:27.6179724,DataOverwrite|DataExtend|FileCreate,Archive,4269892392,C:\$Extend\$UsnJrnl:$J
+QotSubDiagnose_20251118_150618_105589749_26904_V13818.db-journal,.db-journal,237069,42,1080153,17,,34334663656,2025-11-18 14:17:27.6197302,DataOverwrite|DataExtend|FileCreate|Close,Archive,4269892584,C:\$Extend\$UsnJrnl:$J
+QotSubDiagnose_20251118_150618_105589749_26904_V13818.db-journal,.db-journal,237069,42,1080153,17,,34334663848,2025-11-18 14:17:27.6207376,RenameOldName,Archive,4269892776,C:\$Extend\$UsnJrnl:$J
+002A000000039E0D3AEB8494,,237069,42,29,1,,34334664040,2025-11-18 14:17:27.6207376,RenameNewName,Archive,4269892968,C:\$Extend\$UsnJrnl:$J
+QotSubDiagnose_20251118_150618_105589749_26904_V13818.db-journal,.db-journal,771926,29,1080153,17,,34334664152,2025-11-18 14:17:27.6207376,FileCreate,Archive,4269893080,C:\$Extend\$UsnJrnl:$J
+QotSubDiagnose_20251118_150618_105589749_26904_V13818.db-journal,.db-journal,771926,29,1080153,17,,34334664344,2025-11-18 14:17:27.6207376,DataExtend|FileCreate,Archive,4269893272,C:\$Extend\$UsnJrnl:$J
+QotSubDiagnose_20251118_150618_105589749_26904_V13818.db-journal,.db-journal,771926,29,1080153,17,,34334664536,2025-11-18 14:17:27.6217383,DataOverwrite|DataExtend|FileCreate,Archive,4269893464,C:\$Extend\$UsnJrnl:$J
+QotSubDiagnose_20251118_150618_105589749_26904_V13818.db-journal,.db-journal,771926,29,1080153,17,,34334664728,2025-11-18 14:17:27.6227443,DataOverwrite|DataExtend|FileCreate|Close,Archive,4269893656,C:\$Extend\$UsnJrnl:$J
+QotSubDiagnose_20251118_150618_105589749_26904_V13818.db-journal,.db-journal,771926,29,1080153,17,,34334664920,2025-11-18 14:17:27.6237365,RenameOldName,Archive,4269893848,C:\$Extend\$UsnJrnl:$J
+001D0000000BC756291BBBFC,,771926,29,29,1,,34334665112,2025-11-18 14:17:27.6237365,RenameNewName,Archive,4269894040,C:\$Extend\$UsnJrnl:$J
+QotSubDiagnose_20251118_150618_105589749_26904_V13818.db-journal,.db-journal,799753,20,1080153,17,,34334665224,2025-11-18 14:17:27.6237365,FileCreate,Archive,4269894152,C:\$Extend\$UsnJrnl:$J
+QotSubDiagnose_20251118_150618_105589749_26904_V13818.db-journal,.db-journal,799753,20,1080153,17,,34334665416,2025-11-18 14:17:27.6237365,DataExtend|FileCreate,Archive,4269894344,C:\$Extend\$UsnJrnl:$J
+QotSubDiagnose_20251118_150618_105589749_26904_V13818.db-journal,.db-journal,799753,20,1080153,17,,34334665608,2025-11-18 14:17:27.6247371,DataOverwrite|DataExtend|FileCreate,Archive,4269894536,C:\$Extend\$UsnJrnl:$J
+QotSubDiagnose_20251118_150618_105589749_26904_V13818.db-journal,.db-journal,799753,20,1080153,17,,34334665800,2025-11-18 14:17:27.6267369,DataOverwrite|DataExtend|FileCreate|Close,Archive,4269894728,C:\$Extend\$UsnJrnl:$J
+QotSubDiagnose_20251118_150618_105589749_26904_V13818.db-journal,.db-journal,799753,20,1080153,17,,34334665992,2025-11-18 14:17:27.6277368,FileDelete|Close,Archive,4269894920,C:\$Extend\$UsnJrnl:$J
+002A000000039E0D3AEB8494,,237069,42,29,1,,34334666184,2025-11-18 14:17:28.2959236,FileDelete|RenameNewName|Close,Archive,4269895112,C:\$Extend\$UsnJrnl:$J
+001D0000000BC756291BBBFC,,771926,29,29,1,,34334666296,2025-11-18 14:17:28.2959236,FileDelete|RenameNewName|Close,Archive,4269895224,C:\$Extend\$UsnJrnl:$J
+df7e7bfd-0c1e-4f49-9aa6-ac6ab9c709d9.tmp,.tmp,237069,43,37167,79,,34334666408,2025-11-18 14:17:31.3338455,FileCreate,Archive,4269895336,C:\$Extend\$UsnJrnl:$J
+df7e7bfd-0c1e-4f49-9aa6-ac6ab9c709d9.tmp,.tmp,237069,43,37167,79,,34334666552,2025-11-18 14:17:31.3338455,DataExtend|FileCreate,Archive,4269895480,C:\$Extend\$UsnJrnl:$J
+df7e7bfd-0c1e-4f49-9aa6-ac6ab9c709d9.tmp,.tmp,237069,43,37167,79,,34334666752,2025-11-18 14:17:31.3355967,DataExtend|FileCreate|Close,Archive,4269895680,C:\$Extend\$UsnJrnl:$J
+df7e7bfd-0c1e-4f49-9aa6-ac6ab9c709d9.tmp,.tmp,237069,43,37167,79,,34334666896,2025-11-18 14:17:31.3355967,BasicInfoChange,Archive,4269895824,C:\$Extend\$UsnJrnl:$J
+df7e7bfd-0c1e-4f49-9aa6-ac6ab9c709d9.tmp,.tmp,237069,43,37167,79,,34334667040,2025-11-18 14:17:31.3355967,SecurityChange|BasicInfoChange,Archive,4269895968,C:\$Extend\$UsnJrnl:$J
+Nigori.bin~RF26963a2.TMP,.TMP,771926,30,37167,79,,34334667184,2025-11-18 14:17:31.3355967,FileCreate,Hidden|Archive|Temporary,4269896112,C:\$Extend\$UsnJrnl:$J
+Nigori.bin~RF26963a2.TMP,.TMP,771926,30,37167,79,,34334667296,2025-11-18 14:17:31.3355967,FileCreate|Close,Hidden|Archive|Temporary,4269896224,C:\$Extend\$UsnJrnl:$J
+Nigori.bin~RF26963a2.TMP,.TMP,771926,30,37167,79,,34334667408,2025-11-18 14:17:31.3389926,FileDelete|Close,Hidden|Archive|Temporary,4269896336,C:\$Extend\$UsnJrnl:$J
+Nigori.bin,.bin,240274,24,37167,79,,34334667520,2025-11-18 14:17:31.3389926,RenameOldName,Archive,4269896448,C:\$Extend\$UsnJrnl:$J
+Nigori.bin~RF26963a2.TMP,.TMP,240274,24,37167,79,,34334667600,2025-11-18 14:17:31.3389926,RenameNewName,Archive,4269896528,C:\$Extend\$UsnJrnl:$J
+df7e7bfd-0c1e-4f49-9aa6-ac6ab9c709d9.tmp,.tmp,237069,43,37167,79,,34334667712,2025-11-18 14:17:31.3415167,SecurityChange|RenameOldName|BasicInfoChange,Archive,4269896640,C:\$Extend\$UsnJrnl:$J
+Nigori.bin,.bin,237069,43,37167,79,,34334667856,2025-11-18 14:17:31.3415167,SecurityChange|RenameNewName|BasicInfoChange,Archive,4269896784,C:\$Extend\$UsnJrnl:$J
+Nigori.bin~RF26963a2.TMP,.TMP,240274,24,37167,79,,34334667936,2025-11-18 14:17:31.3415167,RenameNewName|Close,Archive,4269896864,C:\$Extend\$UsnJrnl:$J
+Nigori.bin,.bin,237069,43,37167,79,,34334668048,2025-11-18 14:17:31.3415167,SecurityChange|RenameNewName|BasicInfoChange|Close,Archive,4269896976,C:\$Extend\$UsnJrnl:$J
+Nigori.bin~RF26963a2.TMP,.TMP,240274,24,37167,79,,34334668128,2025-11-18 14:17:31.3425242,FileDelete|Close,Archive,4269897056,C:\$Extend\$UsnJrnl:$J
+a550eabe-64e5-4eb0-befd-5c3cc1f584bc.tmp,.tmp,240274,25,84580,44,,34334668240,2025-11-18 14:17:31.5332634,FileCreate,Archive,4269897168,C:\$Extend\$UsnJrnl:$J
+a550eabe-64e5-4eb0-befd-5c3cc1f584bc.tmp,.tmp,240274,25,84580,44,,34334668384,2025-11-18 14:17:31.5332634,DataExtend|FileCreate,Archive,4269897312,C:\$Extend\$UsnJrnl:$J
+a550eabe-64e5-4eb0-befd-5c3cc1f584bc.tmp,.tmp,240274,25,84580,44,,34334668528,2025-11-18 14:17:31.5349394,DataExtend|FileCreate|Close,Archive,4269897456,C:\$Extend\$UsnJrnl:$J
+a550eabe-64e5-4eb0-befd-5c3cc1f584bc.tmp,.tmp,240274,25,84580,44,,34334668672,2025-11-18 14:17:31.5349394,BasicInfoChange,Archive,4269897600,C:\$Extend\$UsnJrnl:$J
+a550eabe-64e5-4eb0-befd-5c3cc1f584bc.tmp,.tmp,240274,25,84580,44,,34334668816,2025-11-18 14:17:31.5349394,SecurityChange|BasicInfoChange,Archive,4269897744,C:\$Extend\$UsnJrnl:$J
+Local State~RF269645e.TMP,.TMP,771926,31,84580,44,,34334668960,2025-11-18 14:17:31.5349394,FileCreate,Hidden|Archive|Temporary,4269897888,C:\$Extend\$UsnJrnl:$J
+Local State~RF269645e.TMP,.TMP,771926,31,84580,44,,34334669072,2025-11-18 14:17:31.5349394,FileCreate|Close,Hidden|Archive|Temporary,4269898000,C:\$Extend\$UsnJrnl:$J
+Local State~RF269645e.TMP,.TMP,771926,31,84580,44,,34334669184,2025-11-18 14:17:31.5364012,FileDelete|Close,Hidden|Archive|Temporary,4269898112,C:\$Extend\$UsnJrnl:$J
+Local State,,314967,42,84580,44,,34334669296,2025-11-18 14:17:31.5364012,RenameOldName,Archive,4269898224,C:\$Extend\$UsnJrnl:$J
+Local State~RF269645e.TMP,.TMP,314967,42,84580,44,,34334669384,2025-11-18 14:17:31.5364012,RenameNewName,Archive,4269898312,C:\$Extend\$UsnJrnl:$J
+a550eabe-64e5-4eb0-befd-5c3cc1f584bc.tmp,.tmp,240274,25,84580,44,,34334669496,2025-11-18 14:17:31.5378954,SecurityChange|RenameOldName|BasicInfoChange,Archive,4269898424,C:\$Extend\$UsnJrnl:$J
+Local State,,240274,25,84580,44,,34334669640,2025-11-18 14:17:31.5378954,SecurityChange|RenameNewName|BasicInfoChange,Archive,4269898568,C:\$Extend\$UsnJrnl:$J
+Local State~RF269645e.TMP,.TMP,314967,42,84580,44,,34334669728,2025-11-18 14:17:31.5378954,RenameNewName|Close,Archive,4269898656,C:\$Extend\$UsnJrnl:$J
+Local State,,240274,25,84580,44,,34334669840,2025-11-18 14:17:31.5378954,SecurityChange|RenameNewName|BasicInfoChange|Close,Archive,4269898768,C:\$Extend\$UsnJrnl:$J
+Local State~RF269645e.TMP,.TMP,314967,42,84580,44,,34334669928,2025-11-18 14:17:31.5390237,FileDelete|Close,Archive,4269898856,C:\$Extend\$UsnJrnl:$J
+0c3c3213-94b1-4210-9dc7-603304f55a55.tmp,.tmp,314967,43,1458312,5,,34334670040,2025-11-18 14:17:34.0699696,FileCreate,Archive,4269898968,C:\$Extend\$UsnJrnl:$J
+0c3c3213-94b1-4210-9dc7-603304f55a55.tmp,.tmp,314967,43,1458312,5,,34334670184,2025-11-18 14:17:34.0699696,DataExtend|FileCreate,Archive,4269899112,C:\$Extend\$UsnJrnl:$J
+0c3c3213-94b1-4210-9dc7-603304f55a55.tmp,.tmp,314967,43,1458312,5,,34334670328,2025-11-18 14:17:34.0719719,DataExtend|FileCreate|Close,Archive,4269899256,C:\$Extend\$UsnJrnl:$J
+0c3c3213-94b1-4210-9dc7-603304f55a55.tmp,.tmp,314967,43,1458312,5,,34334670472,2025-11-18 14:17:34.0719719,BasicInfoChange,Archive,4269899400,C:\$Extend\$UsnJrnl:$J
+0c3c3213-94b1-4210-9dc7-603304f55a55.tmp,.tmp,314967,43,1458312,5,,34334670616,2025-11-18 14:17:34.0719719,SecurityChange|BasicInfoChange,Archive,4269899544,C:\$Extend\$UsnJrnl:$J
+Network Persistent State~RF2696e51.TMP,.TMP,771926,32,1458312,5,,34334670848,2025-11-18 14:17:34.0719719,FileCreate,Hidden|Archive|Temporary,4269899776,C:\$Extend\$UsnJrnl:$J
+Network Persistent State~RF2696e51.TMP,.TMP,771926,32,1458312,5,,34334670984,2025-11-18 14:17:34.0719719,FileCreate|Close,Hidden|Archive|Temporary,4269899912,C:\$Extend\$UsnJrnl:$J
+Network Persistent State~RF2696e51.TMP,.TMP,771926,32,1458312,5,,34334671120,2025-11-18 14:17:34.0736588,FileDelete|Close,Hidden|Archive|Temporary,4269900048,C:\$Extend\$UsnJrnl:$J
+Network Persistent State,,99161,99,1458312,5,,34334671256,2025-11-18 14:17:34.0736588,RenameOldName,Archive,4269900184,C:\$Extend\$UsnJrnl:$J
+Network Persistent State~RF2696e51.TMP,.TMP,99161,99,1458312,5,,34334671368,2025-11-18 14:17:34.0736588,RenameNewName,Archive,4269900296,C:\$Extend\$UsnJrnl:$J
+0c3c3213-94b1-4210-9dc7-603304f55a55.tmp,.tmp,314967,43,1458312,5,,34334671504,2025-11-18 14:17:34.0750577,SecurityChange|RenameOldName|BasicInfoChange,Archive,4269900432,C:\$Extend\$UsnJrnl:$J
+Network Persistent State,,314967,43,1458312,5,,34334671648,2025-11-18 14:17:34.0750577,SecurityChange|RenameNewName|BasicInfoChange,Archive,4269900576,C:\$Extend\$UsnJrnl:$J
+Network Persistent State~RF2696e51.TMP,.TMP,99161,99,1458312,5,,34334671760,2025-11-18 14:17:34.0750577,RenameNewName|Close,Archive,4269900688,C:\$Extend\$UsnJrnl:$J
+Network Persistent State,,314967,43,1458312,5,,34334671896,2025-11-18 14:17:34.0750577,SecurityChange|RenameNewName|BasicInfoChange|Close,Archive,4269900824,C:\$Extend\$UsnJrnl:$J
+Network Persistent State~RF2696e51.TMP,.TMP,99161,99,1458312,5,,34334672008,2025-11-18 14:17:34.0760709,FileDelete|Close,Archive,4269900936,C:\$Extend\$UsnJrnl:$J
+1f9cf,,99161,100,253232,95,,34334672144,2025-11-18 14:17:34.9950010,FileCreate,Archive,4269901072,C:\$Extend\$UsnJrnl:$J
+1f9cf,,99161,100,253232,95,,34334672216,2025-11-18 14:17:34.9950010,DataExtend|FileCreate,Archive,4269901144,C:\$Extend\$UsnJrnl:$J
+1f9cf,,99161,100,253232,95,,34334672288,2025-11-18 14:17:34.9950010,DataExtend|FileCreate|Close,Archive,4269901216,C:\$Extend\$UsnJrnl:$J
+1f9ce,,661462,42,253232,95,,34334672360,2025-11-18 14:17:34.9961068,FileDelete|Close,Archive,4269901288,C:\$Extend\$UsnJrnl:$J
+98b9ac67cca036c1_0,,661462,43,218297,21,,34334672432,2025-11-18 14:17:36.5392198,FileCreate,Archive,4269901360,C:\$Extend\$UsnJrnl:$J
+98b9ac67cca036c1_0,,661462,43,218297,21,,34334672528,2025-11-18 14:17:36.5392198,DataExtend|FileCreate,Archive,4269901456,C:\$Extend\$UsnJrnl:$J
+98b9ac67cca036c1_0,,661462,43,218297,21,,34334672624,2025-11-18 14:17:36.5392198,DataOverwrite|DataExtend|FileCreate,Archive,4269901552,C:\$Extend\$UsnJrnl:$J
+98b9ac67cca036c1_0,,661462,43,218297,21,,34334672720,2025-11-18 14:17:36.5392198,DataOverwrite|DataExtend|FileCreate|Close,Archive,4269901648,C:\$Extend\$UsnJrnl:$J
+es_counters.dat,.dat,9154,113,135249,2,,34334672816,2025-11-18 14:17:39.0638303,DataTruncation,Archive,4269901744,C:\$Extend\$UsnJrnl:$J
+es_counters.dat,.dat,9154,113,135249,2,,34334672912,2025-11-18 14:17:39.0638303,DataExtend|DataTruncation,Archive,4269901840,C:\$Extend\$UsnJrnl:$J
+es_counters.dat,.dat,9154,113,135249,2,,34334673008,2025-11-18 14:17:39.0647387,DataOverwrite|DataExtend|DataTruncation,Archive,4269901936,C:\$Extend\$UsnJrnl:$J
+es_counters.dat,.dat,9154,113,135249,2,,34334673104,2025-11-18 14:17:39.0647387,DataOverwrite|DataExtend|DataTruncation|Close,Archive,4269902032,C:\$Extend\$UsnJrnl:$J
+renderer_js.log,.log,1989,104,7171,51,,34334673200,2025-11-18 14:17:39.5743818,DataExtend,Archive,4269902128,C:\$Extend\$UsnJrnl:$J
+renderer_js.log,.log,1989,104,7171,51,,34334673296,2025-11-18 14:17:39.5743818,DataExtend|Close,Archive,4269902224,C:\$Extend\$UsnJrnl:$J
+renderer_js.log,.log,1989,104,7171,51,,34334673392,2025-11-18 14:17:39.5753811,DataExtend,Archive,4269902320,C:\$Extend\$UsnJrnl:$J
+renderer_js.log,.log,1989,104,7171,51,,34334673488,2025-11-18 14:17:39.5753811,DataExtend|Close,Archive,4269902416,C:\$Extend\$UsnJrnl:$J
+renderer_js.log,.log,1989,104,7171,51,,34334673584,2025-11-18 14:17:39.5759528,DataExtend,Archive,4269902512,C:\$Extend\$UsnJrnl:$J
+renderer_js.log,.log,1989,104,7171,51,,34334673680,2025-11-18 14:17:39.5759528,DataExtend|Close,Archive,4269902608,C:\$Extend\$UsnJrnl:$J
+renderer_js.log,.log,1989,104,7171,51,,34334673776,2025-11-18 14:17:39.5759528,DataExtend,Archive,4269902704,C:\$Extend\$UsnJrnl:$J
+renderer_js.log,.log,1989,104,7171,51,,34334673872,2025-11-18 14:17:39.5759528,DataExtend|Close,Archive,4269902800,C:\$Extend\$UsnJrnl:$J
+renderer_js.log,.log,1989,104,7171,51,,34334673968,2025-11-18 14:17:39.5759528,DataExtend,Archive,4269902896,C:\$Extend\$UsnJrnl:$J
+renderer_js.log,.log,1989,104,7171,51,,34334674064,2025-11-18 14:17:39.5769579,DataExtend|Close,Archive,4269902992,C:\$Extend\$UsnJrnl:$J
+renderer_js.log,.log,1989,104,7171,51,,34334674160,2025-11-18 14:17:39.5769579,DataExtend,Archive,4269903088,C:\$Extend\$UsnJrnl:$J
+renderer_js.log,.log,1989,104,7171,51,,34334674256,2025-11-18 14:17:39.5769579,DataExtend|Close,Archive,4269903184,C:\$Extend\$UsnJrnl:$J
+42bd22f5-acad-4e02-8629-662e1a7553f9.tmp,.tmp,771926,33,517748,5,,34334674352,2025-11-18 14:17:40.4397913,FileCreate,Archive,4269903280,C:\$Extend\$UsnJrnl:$J
+42bd22f5-acad-4e02-8629-662e1a7553f9.tmp,.tmp,771926,33,517748,5,,34334674496,2025-11-18 14:17:40.4407938,DataExtend|FileCreate,Archive,4269903424,C:\$Extend\$UsnJrnl:$J
+42bd22f5-acad-4e02-8629-662e1a7553f9.tmp,.tmp,771926,33,517748,5,,34334674640,2025-11-18 14:17:40.4417920,DataExtend|FileCreate|Close,Archive,4269903568,C:\$Extend\$UsnJrnl:$J
+42bd22f5-acad-4e02-8629-662e1a7553f9.tmp,.tmp,771926,33,517748,5,,34334674784,2025-11-18 14:17:40.4417920,BasicInfoChange,Archive,4269903712,C:\$Extend\$UsnJrnl:$J
+42bd22f5-acad-4e02-8629-662e1a7553f9.tmp,.tmp,771926,33,517748,5,,34334674944,2025-11-18 14:17:40.4427920,SecurityChange|BasicInfoChange,Archive,4269903872,C:\$Extend\$UsnJrnl:$J
+Network Persistent State~RF2698728.TMP,.TMP,799753,21,517748,5,,34334675088,2025-11-18 14:17:40.4427920,FileCreate,Hidden|Archive|Temporary,4269904016,C:\$Extend\$UsnJrnl:$J
+Network Persistent State~RF2698728.TMP,.TMP,799753,21,517748,5,,34334675224,2025-11-18 14:17:40.4427920,FileCreate|Close,Hidden|Archive|Temporary,4269904152,C:\$Extend\$UsnJrnl:$J
+Network Persistent State~RF2698728.TMP,.TMP,799753,21,517748,5,,34334675360,2025-11-18 14:17:40.4441809,FileDelete|Close,Hidden|Archive|Temporary,4269904288,C:\$Extend\$UsnJrnl:$J
+Network Persistent State,,314996,9,517748,5,,34334675496,2025-11-18 14:17:40.4441809,RenameOldName,Archive,4269904424,C:\$Extend\$UsnJrnl:$J
+Network Persistent State~RF2698728.TMP,.TMP,314996,9,517748,5,,34334675608,2025-11-18 14:17:40.4441809,RenameNewName,Archive,4269904536,C:\$Extend\$UsnJrnl:$J
+42bd22f5-acad-4e02-8629-662e1a7553f9.tmp,.tmp,771926,33,517748,5,,34334675744,2025-11-18 14:17:40.4456084,SecurityChange|RenameOldName|BasicInfoChange,Archive,4269904672,C:\$Extend\$UsnJrnl:$J
+Network Persistent State,,771926,33,517748,5,,34334675888,2025-11-18 14:17:40.4456084,SecurityChange|RenameNewName|BasicInfoChange,Archive,4269904816,C:\$Extend\$UsnJrnl:$J
+Network Persistent State~RF2698728.TMP,.TMP,314996,9,517748,5,,34334676000,2025-11-18 14:17:40.4456084,RenameNewName|Close,Archive,4269904928,C:\$Extend\$UsnJrnl:$J
+Network Persistent State,,771926,33,517748,5,,34334676136,2025-11-18 14:17:40.4456084,SecurityChange|RenameNewName|BasicInfoChange|Close,Archive,4269905064,C:\$Extend\$UsnJrnl:$J
+Network Persistent State~RF2698728.TMP,.TMP,314996,9,517748,5,,34334676248,2025-11-18 14:17:40.4468491,FileDelete|Close,Archive,4269905176,C:\$Extend\$UsnJrnl:$J
+41ae5d5c-19e4-4c25-8dc1-876d5835233d.tmp,.tmp,314996,10,34395,48,,34334676384,2025-11-18 14:17:41.3511653,FileCreate,Archive,4269905312,C:\$Extend\$UsnJrnl:$J
+41ae5d5c-19e4-4c25-8dc1-876d5835233d.tmp,.tmp,314996,10,34395,48,,34334676528,2025-11-18 14:17:41.3511653,DataExtend|FileCreate,Archive,4269905456,C:\$Extend\$UsnJrnl:$J
+41ae5d5c-19e4-4c25-8dc1-876d5835233d.tmp,.tmp,314996,10,34395,48,,34334676672,2025-11-18 14:17:41.3525901,DataExtend|FileCreate|Close,Archive,4269905600,C:\$Extend\$UsnJrnl:$J
+41ae5d5c-19e4-4c25-8dc1-876d5835233d.tmp,.tmp,314996,10,34395,48,,34334676816,2025-11-18 14:17:41.3525901,BasicInfoChange,Archive,4269905744,C:\$Extend\$UsnJrnl:$J
+41ae5d5c-19e4-4c25-8dc1-876d5835233d.tmp,.tmp,314996,10,34395,48,,34334676960,2025-11-18 14:17:41.3525901,SecurityChange|BasicInfoChange,Archive,4269905888,C:\$Extend\$UsnJrnl:$J
+Preferences~RF2698ac2.TMP,.TMP,799753,22,34395,48,,34334677104,2025-11-18 14:17:41.3525901,FileCreate,Hidden|Archive|Temporary,4269906032,C:\$Extend\$UsnJrnl:$J
+Preferences~RF2698ac2.TMP,.TMP,799753,22,34395,48,,34334677216,2025-11-18 14:17:41.3525901,FileCreate|Close,Hidden|Archive|Temporary,4269906144,C:\$Extend\$UsnJrnl:$J
+Preferences~RF2698ac2.TMP,.TMP,799753,22,34395,48,,34334677328,2025-11-18 14:17:41.3542673,FileDelete|Close,Hidden|Archive|Temporary,4269906256,C:\$Extend\$UsnJrnl:$J
+Preferences,,322064,51,34395,48,,34334677440,2025-11-18 14:17:41.3542673,RenameOldName,Archive,4269906368,C:\$Extend\$UsnJrnl:$J
+Preferences~RF2698ac2.TMP,.TMP,322064,51,34395,48,,34334677528,2025-11-18 14:17:41.3542673,RenameNewName,Archive,4269906456,C:\$Extend\$UsnJrnl:$J
+41ae5d5c-19e4-4c25-8dc1-876d5835233d.tmp,.tmp,314996,10,34395,48,,34334677640,2025-11-18 14:17:41.3556322,SecurityChange|RenameOldName|BasicInfoChange,Archive,4269906568,C:\$Extend\$UsnJrnl:$J
+Preferences,,314996,10,34395,48,,34334677784,2025-11-18 14:17:41.3556322,SecurityChange|RenameNewName|BasicInfoChange,Archive,4269906712,C:\$Extend\$UsnJrnl:$J
+Preferences~RF2698ac2.TMP,.TMP,322064,51,34395,48,,34334677872,2025-11-18 14:17:41.3556322,RenameNewName|Close,Archive,4269906800,C:\$Extend\$UsnJrnl:$J
+Preferences,,314996,10,34395,48,,34334677984,2025-11-18 14:17:41.3556322,SecurityChange|RenameNewName|BasicInfoChange|Close,Archive,4269906912,C:\$Extend\$UsnJrnl:$J
+Preferences~RF2698ac2.TMP,.TMP,322064,51,34395,48,,34334678072,2025-11-18 14:17:41.3566453,FileDelete|Close,Archive,4269907000,C:\$Extend\$UsnJrnl:$J
+2ac0d909-712f-44a6-906e-df3db33e78b8.tmp,.tmp,322064,52,217952,94,,34334678184,2025-11-18 14:17:46.4423756,FileCreate,Archive,4269907112,C:\$Extend\$UsnJrnl:$J
+2ac0d909-712f-44a6-906e-df3db33e78b8.tmp,.tmp,322064,52,217952,94,,34334678328,2025-11-18 14:17:46.4423756,DataExtend|FileCreate,Archive,4269907256,C:\$Extend\$UsnJrnl:$J
+2ac0d909-712f-44a6-906e-df3db33e78b8.tmp,.tmp,322064,52,217952,94,,34334678472,2025-11-18 14:17:46.4437843,DataExtend|FileCreate|Close,Archive,4269907400,C:\$Extend\$UsnJrnl:$J
+2ac0d909-712f-44a6-906e-df3db33e78b8.tmp,.tmp,322064,52,217952,94,,34334678616,2025-11-18 14:17:46.4437843,BasicInfoChange,Archive,4269907544,C:\$Extend\$UsnJrnl:$J
+2ac0d909-712f-44a6-906e-df3db33e78b8.tmp,.tmp,322064,52,217952,94,,34334678760,2025-11-18 14:17:46.4437843,SecurityChange|BasicInfoChange,Archive,4269907688,C:\$Extend\$UsnJrnl:$J
+Preferences~RF2699e98.TMP,.TMP,799753,23,217952,94,,34334678904,2025-11-18 14:17:46.4437843,FileCreate,Hidden|Archive|Temporary,4269907832,C:\$Extend\$UsnJrnl:$J
+Preferences~RF2699e98.TMP,.TMP,799753,23,217952,94,,34334679040,2025-11-18 14:17:46.4437843,FileCreate|Close,Hidden|Archive|Temporary,4269907968,C:\$Extend\$UsnJrnl:$J
+Preferences~RF2699e98.TMP,.TMP,799753,23,217952,94,,34334679152,2025-11-18 14:17:46.4459315,FileDelete|Close,Hidden|Archive|Temporary,4269908080,C:\$Extend\$UsnJrnl:$J
+Preferences,,314969,61,217952,94,,34334679264,2025-11-18 14:17:46.4459315,RenameOldName,Archive,4269908192,C:\$Extend\$UsnJrnl:$J
+Preferences~RF2699e98.TMP,.TMP,314969,61,217952,94,,34334679352,2025-11-18 14:17:46.4459315,RenameNewName,Archive,4269908280,C:\$Extend\$UsnJrnl:$J
+2ac0d909-712f-44a6-906e-df3db33e78b8.tmp,.tmp,322064,52,217952,94,,34334679464,2025-11-18 14:17:46.4480116,SecurityChange|RenameOldName|BasicInfoChange,Archive,4269908392,C:\$Extend\$UsnJrnl:$J
+Preferences,,322064,52,217952,94,,34334679608,2025-11-18 14:17:46.4480116,SecurityChange|RenameNewName|BasicInfoChange,Archive,4269908536,C:\$Extend\$UsnJrnl:$J
+Preferences~RF2699e98.TMP,.TMP,314969,61,217952,94,,34334679696,2025-11-18 14:17:46.4480116,RenameNewName|Close,Archive,4269908624,C:\$Extend\$UsnJrnl:$J
+Preferences,,322064,52,217952,94,,34334679808,2025-11-18 14:17:46.4480116,SecurityChange|RenameNewName|BasicInfoChange|Close,Archive,4269908736,C:\$Extend\$UsnJrnl:$J
+Preferences~RF2699e98.TMP,.TMP,314969,61,217952,94,,34334679896,2025-11-18 14:17:46.4500731,FileDelete|Close,Archive,4269908824,C:\$Extend\$UsnJrnl:$J
+2_1763475423_523_23376_0,,98976,351,235784,11,,34334680008,2025-11-18 14:17:46.4882736,DataExtend|DataTruncation|FileCreate,Archive,4269908936,C:\$Extend\$UsnJrnl:$J
+2_1763475423_523_23376_0,,98976,351,235784,11,,34334680120,2025-11-18 14:17:46.4882736,DataExtend|DataTruncation|FileCreate|Close,Archive,4269909048,C:\$Extend\$UsnJrnl:$J
+2_1763475423_523_23376_0,,98976,351,235784,11,,34334680232,2025-11-18 14:17:46.4904160,RenameOldName,Archive,4269909160,C:\$Extend\$UsnJrnl:$J
+2_1763475423_523_23376_0,,98976,351,235809,10,,34334680344,2025-11-18 14:17:46.4904160,RenameNewName,Archive,4269909272,C:\$Extend\$UsnJrnl:$J
+2_1763475423_523_23376_0,,98976,351,235809,10,,34334680456,2025-11-18 14:17:46.4904160,RenameNewName|Close,Archive,4269909384,C:\$Extend\$UsnJrnl:$J
+2_1763475423_523_23376_0,,98976,351,235809,10,,34334680568,2025-11-18 14:17:46.5390246,FileDelete|Close,Archive,4269909496,C:\$Extend\$UsnJrnl:$J
+a3db1a09-48ca-4b28-8712-2bbe09a51afd.tmp,.tmp,98976,352,84580,44,,34334680680,2025-11-18 14:17:51.5247235,FileCreate,Archive,4269909608,C:\$Extend\$UsnJrnl:$J
+a3db1a09-48ca-4b28-8712-2bbe09a51afd.tmp,.tmp,98976,352,84580,44,,34334680824,2025-11-18 14:17:51.5257224,DataExtend|FileCreate,Archive,4269909752,C:\$Extend\$UsnJrnl:$J
+a3db1a09-48ca-4b28-8712-2bbe09a51afd.tmp,.tmp,98976,352,84580,44,,34334680968,2025-11-18 14:17:51.5267227,DataExtend|FileCreate|Close,Archive,4269909896,C:\$Extend\$UsnJrnl:$J
+a3db1a09-48ca-4b28-8712-2bbe09a51afd.tmp,.tmp,98976,352,84580,44,,34334681112,2025-11-18 14:17:51.5267227,BasicInfoChange,Archive,4269910040,C:\$Extend\$UsnJrnl:$J
+a3db1a09-48ca-4b28-8712-2bbe09a51afd.tmp,.tmp,98976,352,84580,44,,34334681256,2025-11-18 14:17:51.5267227,SecurityChange|BasicInfoChange,Archive,4269910184,C:\$Extend\$UsnJrnl:$J
+Local State~RF269b27e.TMP,.TMP,314969,62,84580,44,,34334681400,2025-11-18 14:17:51.5267227,FileCreate,Hidden|Archive|Temporary,4269910328,C:\$Extend\$UsnJrnl:$J
+Local State~RF269b27e.TMP,.TMP,314969,62,84580,44,,34334681512,2025-11-18 14:17:51.5267227,FileCreate|Close,Hidden|Archive|Temporary,4269910440,C:\$Extend\$UsnJrnl:$J
+Local State~RF269b27e.TMP,.TMP,314969,62,84580,44,,34334681624,2025-11-18 14:17:51.5284336,FileDelete|Close,Hidden|Archive|Temporary,4269910552,C:\$Extend\$UsnJrnl:$J
+Local State,,240274,25,84580,44,,34334681736,2025-11-18 14:17:51.5284336,RenameOldName,Archive,4269910664,C:\$Extend\$UsnJrnl:$J
+Local State~RF269b27e.TMP,.TMP,240274,25,84580,44,,34334681824,2025-11-18 14:17:51.5284336,RenameNewName,Archive,4269910752,C:\$Extend\$UsnJrnl:$J
+a3db1a09-48ca-4b28-8712-2bbe09a51afd.tmp,.tmp,98976,352,84580,44,,34334681936,2025-11-18 14:17:51.5297992,SecurityChange|RenameOldName|BasicInfoChange,Archive,4269910864,C:\$Extend\$UsnJrnl:$J
+Local State,,98976,352,84580,44,,34334682080,2025-11-18 14:17:51.5297992,SecurityChange|RenameNewName|BasicInfoChange,Archive,4269911008,C:\$Extend\$UsnJrnl:$J
+Local State~RF269b27e.TMP,.TMP,240274,25,84580,44,,34334682168,2025-11-18 14:17:51.5297992,RenameNewName|Close,Archive,4269911096,C:\$Extend\$UsnJrnl:$J
+Local State,,98976,352,84580,44,,34334682280,2025-11-18 14:17:51.5297992,SecurityChange|RenameNewName|BasicInfoChange|Close,Archive,4269911208,C:\$Extend\$UsnJrnl:$J
+Local State~RF269b27e.TMP,.TMP,240274,25,84580,44,,34334682368,2025-11-18 14:17:51.5309397,FileDelete|Close,Archive,4269911296,C:\$Extend\$UsnJrnl:$J
+moomoo_20251118(145308.580)_26904.ftlog,.ftlog,1080942,14,106666,52,,34334682480,2025-11-18 14:17:51.6956929,DataExtend,Archive,4269911408,C:\$Extend\$UsnJrnl:$J
+moomoo_20251118(145308.580)_26904.ftlog,.ftlog,1080942,14,106666,52,,34334682624,2025-11-18 14:17:51.6956929,DataExtend|Close,Archive,4269911552,C:\$Extend\$UsnJrnl:$J
+012677.log,.log,240274,26,804,17,,34334682768,2025-11-18 14:17:53.4680795,FileCreate,Archive,4269911696,C:\$Extend\$UsnJrnl:$J
+012677.log,.log,240274,26,804,17,,34334682848,2025-11-18 14:17:53.4690838,FileCreate|SecurityChange,Archive,4269911776,C:\$Extend\$UsnJrnl:$J
+012671.log,.log,772484,32,804,17,,34334682928,2025-11-18 14:17:53.4690838,DataExtend|FileCreate|SecurityChange|Close,Archive,4269911856,C:\$Extend\$UsnJrnl:$J
+012677.log,.log,240274,26,804,17,,34334683008,2025-11-18 14:17:53.4690838,DataExtend|FileCreate|SecurityChange,Archive,4269911936,C:\$Extend\$UsnJrnl:$J
+012678.ldb,.ldb,314969,63,804,17,,34334683136,2025-11-18 14:17:53.4690838,FileCreate,Archive,4269912064,C:\$Extend\$UsnJrnl:$J
+012678.ldb,.ldb,314969,63,804,17,,34334683216,2025-11-18 14:17:53.4700817,FileCreate|SecurityChange,Archive,4269912144,C:\$Extend\$UsnJrnl:$J
+012678.ldb,.ldb,314969,63,804,17,,34334683296,2025-11-18 14:17:53.4710811,DataExtend|FileCreate|SecurityChange,Archive,4269912224,C:\$Extend\$UsnJrnl:$J
+012678.ldb,.ldb,314969,63,804,17,,34334683376,2025-11-18 14:17:53.4726373,DataExtend|FileCreate|SecurityChange|Close,Archive,4269912304,C:\$Extend\$UsnJrnl:$J
+012671.log,.log,772484,32,804,17,,34334683456,2025-11-18 14:17:53.4757464,FileDelete|Close,Archive,4269912384,C:\$Extend\$UsnJrnl:$J
+temp-index,,772484,33,218326,11,,34334683536,2025-11-18 14:17:56.5544186,FileCreate,Archive,4269912464,C:\$Extend\$UsnJrnl:$J
+temp-index,,772484,33,218326,11,,34334683616,2025-11-18 14:17:56.5544186,DataExtend|FileCreate,Archive,4269912544,C:\$Extend\$UsnJrnl:$J
+temp-index,,772484,33,218326,11,,34334683696,2025-11-18 14:17:56.5544186,DataExtend|FileCreate|Close,Archive,4269912624,C:\$Extend\$UsnJrnl:$J
+temp-index,,772484,33,218326,11,,34334683776,2025-11-18 14:17:56.5544186,BasicInfoChange,Archive,4269912704,C:\$Extend\$UsnJrnl:$J
+temp-index,,772484,33,218326,11,,34334683856,2025-11-18 14:17:56.5544186,SecurityChange|BasicInfoChange,Archive,4269912784,C:\$Extend\$UsnJrnl:$J
+the-real-index~RF269c625.TMP,.TMP,799753,24,218326,11,,34334683936,2025-11-18 14:17:56.5544186,FileCreate,Hidden|Archive|Temporary,4269912864,C:\$Extend\$UsnJrnl:$J
+the-real-index~RF269c625.TMP,.TMP,799753,24,218326,11,,34334684056,2025-11-18 14:17:56.5544186,FileCreate|Close,Hidden|Archive|Temporary,4269912984,C:\$Extend\$UsnJrnl:$J
+the-real-index~RF269c625.TMP,.TMP,799753,24,218326,11,,34334684176,2025-11-18 14:17:56.5565625,FileDelete|Close,Hidden|Archive|Temporary,4269913104,C:\$Extend\$UsnJrnl:$J
+the-real-index,,68574,97,218326,11,,34334684296,2025-11-18 14:17:56.5565625,RenameOldName,Archive,4269913224,C:\$Extend\$UsnJrnl:$J
+the-real-index~RF269c625.TMP,.TMP,68574,97,218326,11,,34334684384,2025-11-18 14:17:56.5565625,RenameNewName,Archive,4269913312,C:\$Extend\$UsnJrnl:$J
+temp-index,,772484,33,218326,11,,34334684504,2025-11-18 14:17:56.5578074,SecurityChange|RenameOldName|BasicInfoChange,Archive,4269913432,C:\$Extend\$UsnJrnl:$J
+the-real-index,,772484,33,218326,11,,34334684584,2025-11-18 14:17:56.5578074,SecurityChange|RenameNewName|BasicInfoChange,Archive,4269913512,C:\$Extend\$UsnJrnl:$J
+the-real-index~RF269c625.TMP,.TMP,68574,97,218326,11,,34334684672,2025-11-18 14:17:56.5578074,RenameNewName|Close,Archive,4269913600,C:\$Extend\$UsnJrnl:$J
+the-real-index,,772484,33,218326,11,,34334684792,2025-11-18 14:17:56.5578074,SecurityChange|RenameNewName|BasicInfoChange|Close,Archive,4269913720,C:\$Extend\$UsnJrnl:$J
+the-real-index~RF269c625.TMP,.TMP,68574,97,218326,11,,34334684880,2025-11-18 14:17:56.5593973,FileDelete|Close,Archive,4269913808,C:\$Extend\$UsnJrnl:$J
+UpdateSessionOrchestration.880a1925-fad6-47d1-bc15-df1208068909.4.etl,.etl,277927,22,475767,21,,34334685000,2025-11-18 14:17:57.9364830,FileDelete|Close,Archive|NotContentIndexed,4269913928,C:\$Extend\$UsnJrnl:$J
+UpdateSessionOrchestration.bcee511f-3da6-48c0-a273-1ad1284da60a.1.etl,.etl,3674,125,475767,21,,34334685200,2025-11-18 14:17:57.9374835,FileDelete|Close,Archive|NotContentIndexed,4269914128,C:\$Extend\$UsnJrnl:$J
+UpdateSessionOrchestration.bcee511f-3da6-48c0-a273-1ad1284da60a.2.etl,.etl,12321,15,475767,21,,34334685400,2025-11-18 14:17:57.9384920,FileDelete|Close,Archive|NotContentIndexed,4269914328,C:\$Extend\$UsnJrnl:$J
+UpdateSessionOrchestration.bcee511f-3da6-48c0-a273-1ad1284da60a.3.etl,.etl,42665,52,475767,21,,34334685600,2025-11-18 14:17:57.9394899,FileDelete|Close,Archive|NotContentIndexed,4269914528,C:\$Extend\$UsnJrnl:$J
+UpdateSessionOrchestration.bcee511f-3da6-48c0-a273-1ad1284da60a.4.etl,.etl,11051,21,475767,21,,34334685800,2025-11-18 14:17:57.9404851,FileDelete|Close,Archive|NotContentIndexed,4269914728,C:\$Extend\$UsnJrnl:$J
+UpdateSessionOrchestration.bcee511f-3da6-48c0-a273-1ad1284da60a.5.etl,.etl,61734,253,475767,21,,34334686000,2025-11-18 14:17:57.9414749,FileDelete|Close,Archive|NotContentIndexed,4269914928,C:\$Extend\$UsnJrnl:$J
+MoUxCoreWorker.3928e9fd-1252-4d03-95fe-264074836231.3.etl,.etl,245109,58,475767,21,,34334686200,2025-11-18 14:17:57.9434766,FileDelete|Close,Archive|NotContentIndexed,4269915128,C:\$Extend\$UsnJrnl:$J
+MoUxCoreWorker.3b207c19-e2b9-40ac-a8fb-b9b7baf2cf92.1.etl,.etl,131380,28,475767,21,,34334686376,2025-11-18 14:17:57.9448360,FileDelete|Close,Archive|NotContentIndexed,4269915304,C:\$Extend\$UsnJrnl:$J
+8d601e201ba77ae21a7d8872a59a34d2_1.tmp,.tmp,3674,126,1081180,14,,34334686552,2025-11-18 14:18:00.8335357,FileCreate,Archive,4269915480,C:\$Extend\$UsnJrnl:$J
+8d601e201ba77ae21a7d8872a59a34d2_1.tmp,.tmp,3674,126,1081180,14,,34334686688,2025-11-18 14:18:00.8335357,DataExtend|FileCreate,Archive,4269915616,C:\$Extend\$UsnJrnl:$J
+8d601e201ba77ae21a7d8872a59a34d2_1.tmp,.tmp,3674,126,1081180,14,,34334686824,2025-11-18 14:18:00.8345358,DataExtend|FileCreate|Close,Archive,4269915752,C:\$Extend\$UsnJrnl:$J
+8d601e201ba77ae21a7d8872a59a34d2_1.object,.object,119013,281,1081180,14,,34334686960,2025-11-18 14:18:00.8365364,FileDelete|Close,Archive,4269915888,C:\$Extend\$UsnJrnl:$J
+8d601e201ba77ae21a7d8872a59a34d2_1.tmp,.tmp,3674,126,1081180,14,,34334687232,2025-11-18 14:18:00.8365364,RenameOldName,Archive,4269916160,C:\$Extend\$UsnJrnl:$J
+8d601e201ba77ae21a7d8872a59a34d2_1.object,.object,3674,126,1081180,14,,34334687368,2025-11-18 14:18:00.8365364,RenameNewName,Archive,4269916296,C:\$Extend\$UsnJrnl:$J
+8d601e201ba77ae21a7d8872a59a34d2_1.object,.object,3674,126,1081180,14,,34334687512,2025-11-18 14:18:00.8365364,RenameNewName|Close,Archive,4269916440,C:\$Extend\$UsnJrnl:$J
+01f5e95e-60eb-4bbe-a5cc-3402165c923a.tmp,.tmp,11051,22,37167,79,,34334687656,2025-11-18 14:18:02.9500570,FileCreate,Archive,4269916584,C:\$Extend\$UsnJrnl:$J
+01f5e95e-60eb-4bbe-a5cc-3402165c923a.tmp,.tmp,11051,22,37167,79,,34334687800,2025-11-18 14:18:02.9500570,DataExtend|FileCreate,Archive,4269916728,C:\$Extend\$UsnJrnl:$J
+01f5e95e-60eb-4bbe-a5cc-3402165c923a.tmp,.tmp,11051,22,37167,79,,34334687944,2025-11-18 14:18:02.9526412,DataExtend|FileCreate|Close,Archive,4269916872,C:\$Extend\$UsnJrnl:$J
+01f5e95e-60eb-4bbe-a5cc-3402165c923a.tmp,.tmp,11051,22,37167,79,,34334688088,2025-11-18 14:18:02.9526412,BasicInfoChange,Archive,4269917016,C:\$Extend\$UsnJrnl:$J
+01f5e95e-60eb-4bbe-a5cc-3402165c923a.tmp,.tmp,11051,22,37167,79,,34334688232,2025-11-18 14:18:02.9526412,SecurityChange|BasicInfoChange,Archive,4269917160,C:\$Extend\$UsnJrnl:$J
+Nigori.bin~RF269df1c.TMP,.TMP,12321,16,37167,79,,34334688376,2025-11-18 14:18:02.9526412,FileCreate,Hidden|Archive|Temporary,4269917304,C:\$Extend\$UsnJrnl:$J
+Nigori.bin~RF269df1c.TMP,.TMP,12321,16,37167,79,,34334688488,2025-11-18 14:18:02.9526412,FileCreate|Close,Hidden|Archive|Temporary,4269917416,C:\$Extend\$UsnJrnl:$J
+Nigori.bin~RF269df1c.TMP,.TMP,12321,16,37167,79,,34334688600,2025-11-18 14:18:02.9558271,FileDelete|Close,Hidden|Archive|Temporary,4269917528,C:\$Extend\$UsnJrnl:$J
+Nigori.bin,.bin,237069,43,37167,79,,34334688712,2025-11-18 14:18:02.9558271,RenameOldName,Archive,4269917640,C:\$Extend\$UsnJrnl:$J
+Nigori.bin~RF269df1c.TMP,.TMP,237069,43,37167,79,,34334688792,2025-11-18 14:18:02.9558271,RenameNewName,Archive,4269917720,C:\$Extend\$UsnJrnl:$J
+01f5e95e-60eb-4bbe-a5cc-3402165c923a.tmp,.tmp,11051,22,37167,79,,34334688904,2025-11-18 14:18:02.9579530,SecurityChange|RenameOldName|BasicInfoChange,Archive,4269917832,C:\$Extend\$UsnJrnl:$J
+Nigori.bin,.bin,11051,22,37167,79,,34334689048,2025-11-18 14:18:02.9579530,SecurityChange|RenameNewName|BasicInfoChange,Archive,4269917976,C:\$Extend\$UsnJrnl:$J
+Nigori.bin~RF269df1c.TMP,.TMP,237069,43,37167,79,,34334689128,2025-11-18 14:18:02.9579530,RenameNewName|Close,Archive,4269918056,C:\$Extend\$UsnJrnl:$J
+Nigori.bin,.bin,11051,22,37167,79,,34334689240,2025-11-18 14:18:02.9579530,SecurityChange|RenameNewName|BasicInfoChange|Close,Archive,4269918168,C:\$Extend\$UsnJrnl:$J
+Nigori.bin~RF269df1c.TMP,.TMP,237069,43,37167,79,,34334689320,2025-11-18 14:18:02.9597230,FileDelete|Close,Archive,4269918248,C:\$Extend\$UsnJrnl:$J
+2_1763475483_524_23376_0,,12321,17,235784,11,,34334689432,2025-11-18 14:18:03.6241597,FileCreate,Archive,4269918360,C:\$Extend\$UsnJrnl:$J
+2_1763475483_524_23376_0,,12321,17,235784,11,,34334689544,2025-11-18 14:18:03.6241597,DataExtend|FileCreate,Archive,4269918472,C:\$Extend\$UsnJrnl:$J
+02d55eb5-47f2-4d98-92c9-3ef62a261693.tmp,.tmp,42665,53,84580,44,,34334689656,2025-11-18 14:18:11.5402148,FileCreate,Archive,4269918584,C:\$Extend\$UsnJrnl:$J
+02d55eb5-47f2-4d98-92c9-3ef62a261693.tmp,.tmp,42665,53,84580,44,,34334689800,2025-11-18 14:18:11.5402148,DataExtend|FileCreate,Archive,4269918728,C:\$Extend\$UsnJrnl:$J
+02d55eb5-47f2-4d98-92c9-3ef62a261693.tmp,.tmp,42665,53,84580,44,,34334689944,2025-11-18 14:18:11.5412140,DataExtend|FileCreate|Close,Archive,4269918872,C:\$Extend\$UsnJrnl:$J
+02d55eb5-47f2-4d98-92c9-3ef62a261693.tmp,.tmp,42665,53,84580,44,,34334690088,2025-11-18 14:18:11.5422150,BasicInfoChange,Archive,4269919016,C:\$Extend\$UsnJrnl:$J
+02d55eb5-47f2-4d98-92c9-3ef62a261693.tmp,.tmp,42665,53,84580,44,,34334690232,2025-11-18 14:18:11.5422150,SecurityChange|BasicInfoChange,Archive,4269919160,C:\$Extend\$UsnJrnl:$J
+Local State~RF26a00ad.TMP,.TMP,61734,254,84580,44,,34334690376,2025-11-18 14:18:11.5422150,FileCreate,Hidden|Archive|Temporary,4269919304,C:\$Extend\$UsnJrnl:$J
+Local State~RF26a00ad.TMP,.TMP,61734,254,84580,44,,34334690488,2025-11-18 14:18:11.5422150,FileCreate|Close,Hidden|Archive|Temporary,4269919416,C:\$Extend\$UsnJrnl:$J
+Local State~RF26a00ad.TMP,.TMP,61734,254,84580,44,,34334690600,2025-11-18 14:18:11.5432146,FileDelete|Close,Hidden|Archive|Temporary,4269919528,C:\$Extend\$UsnJrnl:$J
+Local State,,98976,352,84580,44,,34334690712,2025-11-18 14:18:11.5432146,RenameOldName,Archive,4269919640,C:\$Extend\$UsnJrnl:$J
+Local State~RF26a00ad.TMP,.TMP,98976,352,84580,44,,34334690800,2025-11-18 14:18:11.5432146,RenameNewName,Archive,4269919728,C:\$Extend\$UsnJrnl:$J
+02d55eb5-47f2-4d98-92c9-3ef62a261693.tmp,.tmp,42665,53,84580,44,,34334690912,2025-11-18 14:18:11.5451348,SecurityChange|RenameOldName|BasicInfoChange,Archive,4269919840,C:\$Extend\$UsnJrnl:$J
+Local State,,42665,53,84580,44,,34334691056,2025-11-18 14:18:11.5451348,SecurityChange|RenameNewName|BasicInfoChange,Archive,4269919984,C:\$Extend\$UsnJrnl:$J
+Local State~RF26a00ad.TMP,.TMP,98976,352,84580,44,,34334691144,2025-11-18 14:18:11.5451348,RenameNewName|Close,Archive,4269920072,C:\$Extend\$UsnJrnl:$J
+Local State,,42665,53,84580,44,,34334691328,2025-11-18 14:18:11.5451348,SecurityChange|RenameNewName|BasicInfoChange|Close,Archive,4269920256,C:\$Extend\$UsnJrnl:$J
+Local State~RF26a00ad.TMP,.TMP,98976,352,84580,44,,34334691416,2025-11-18 14:18:11.5464449,FileDelete|Close,Archive,4269920344,C:\$Extend\$UsnJrnl:$J
+4d9829ec-1f3d-41ee-ae84-6fa632b94959.tmp,.tmp,61734,255,34395,48,,34334691528,2025-11-18 14:18:12.9757352,FileCreate,Archive,4269920456,C:\$Extend\$UsnJrnl:$J
+4d9829ec-1f3d-41ee-ae84-6fa632b94959.tmp,.tmp,61734,255,34395,48,,34334691672,2025-11-18 14:18:12.9757352,DataExtend|FileCreate,Archive,4269920600,C:\$Extend\$UsnJrnl:$J
+4d9829ec-1f3d-41ee-ae84-6fa632b94959.tmp,.tmp,61734,255,34395,48,,34334691816,2025-11-18 14:18:12.9787337,DataExtend|FileCreate|Close,Archive,4269920744,C:\$Extend\$UsnJrnl:$J
+4d9829ec-1f3d-41ee-ae84-6fa632b94959.tmp,.tmp,61734,255,34395,48,,34334691960,2025-11-18 14:18:12.9787337,BasicInfoChange,Archive,4269920888,C:\$Extend\$UsnJrnl:$J
+4d9829ec-1f3d-41ee-ae84-6fa632b94959.tmp,.tmp,61734,255,34395,48,,34334692104,2025-11-18 14:18:12.9787337,SecurityChange|BasicInfoChange,Archive,4269921032,C:\$Extend\$UsnJrnl:$J
+Preferences~RF26a064b.TMP,.TMP,68574,98,34395,48,,34334692248,2025-11-18 14:18:12.9787337,FileCreate,Hidden|Archive|Temporary,4269921176,C:\$Extend\$UsnJrnl:$J
+Preferences~RF26a064b.TMP,.TMP,68574,98,34395,48,,34334692360,2025-11-18 14:18:12.9787337,FileCreate|Close,Hidden|Archive|Temporary,4269921288,C:\$Extend\$UsnJrnl:$J
+Preferences~RF26a064b.TMP,.TMP,68574,98,34395,48,,34334692472,2025-11-18 14:18:12.9805325,FileDelete|Close,Hidden|Archive|Temporary,4269921400,C:\$Extend\$UsnJrnl:$J
+Preferences,,314996,10,34395,48,,34334692584,2025-11-18 14:18:12.9805325,RenameOldName,Archive,4269921512,C:\$Extend\$UsnJrnl:$J
+Preferences~RF26a064b.TMP,.TMP,314996,10,34395,48,,34334692672,2025-11-18 14:18:12.9805325,RenameNewName,Archive,4269921600,C:\$Extend\$UsnJrnl:$J
+4d9829ec-1f3d-41ee-ae84-6fa632b94959.tmp,.tmp,61734,255,34395,48,,34334692784,2025-11-18 14:18:12.9820597,SecurityChange|RenameOldName|BasicInfoChange,Archive,4269921712,C:\$Extend\$UsnJrnl:$J
+Preferences,,61734,255,34395,48,,34334692928,2025-11-18 14:18:12.9820597,SecurityChange|RenameNewName|BasicInfoChange,Archive,4269921856,C:\$Extend\$UsnJrnl:$J
+Preferences~RF26a064b.TMP,.TMP,314996,10,34395,48,,34334693016,2025-11-18 14:18:12.9820597,RenameNewName|Close,Archive,4269921944,C:\$Extend\$UsnJrnl:$J
+Preferences,,61734,255,34395,48,,34334693128,2025-11-18 14:18:12.9820597,SecurityChange|RenameNewName|BasicInfoChange|Close,Archive,4269922056,C:\$Extend\$UsnJrnl:$J
+Preferences~RF26a064b.TMP,.TMP,314996,10,34395,48,,34334693216,2025-11-18 14:18:12.9832086,FileDelete|Close,Archive,4269922144,C:\$Extend\$UsnJrnl:$J
+0be64269-d312-436f-a422-c596827a36d5.tmp,.tmp,311733,26,334634,29,,34334693328,2025-11-18 14:18:16.5204586,DataOverwrite|DataExtend,Archive,4269922256,C:\$Extend\$UsnJrnl:$J
+DataStore.jfm,.jfm,1547040,9,1547033,9,,34334693472,2025-11-18 14:18:21.4670625,DataOverwrite|Close,Archive,4269922400,C:\$Extend\$UsnJrnl:$J
+edb.chk,.chk,1547039,9,1547034,9,,34334693560,2025-11-18 14:18:21.4680647,DataOverwrite,Archive,4269922488,C:\$Extend\$UsnJrnl:$J
+edb.chk,.chk,1547039,9,1547034,9,,34334693640,2025-11-18 14:18:21.4680647,DataOverwrite|Close,Archive,4269922568,C:\$Extend\$UsnJrnl:$J
+edb.chk,.chk,1547039,9,1547034,9,,34334693720,2025-11-18 14:18:21.4680647,DataOverwrite,Archive,4269922648,C:\$Extend\$UsnJrnl:$J

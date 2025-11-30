@@ -1,0 +1,451 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <title>TimeFusion Dashboard</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <!-- Bootstrap 5 CDN -->
+  <link
+    href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+    rel="stylesheet"
+  />
+  <style>
+    body {
+      background-color: #f5f7fb;
+    }
+    .tf-navbar {
+      box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+    }
+    .tf-card {
+      border-radius: 1rem;
+    }
+    .tf-stat {
+      font-size: 2rem;
+      font-weight: 600;
+    }
+    pre.json-block {
+      background: #111827;
+      color: #e5e7eb;
+      padding: 1rem;
+      border-radius: 0.5rem;
+      font-size: 0.85rem;
+      max-height: 260px;
+      overflow: auto;
+    }
+  </style>
+</head>
+<body>
+
+<nav class="navbar navbar-expand-lg navbar-light bg-white tf-navbar">
+  <div class="container-fluid">
+    <a class="navbar-brand fw-bold" href="/">TimeFusion</a>
+    <span class="navbar-text text-muted">
+      Digital Forensics Timeline Fusion &amp; Analytics
+    </span>
+  </div>
+</nav>
+
+<div class="container-fluid mt-4">
+  <div class="row mb-3">
+    <div class="col-lg-4 col-md-6">
+      <form method="get" action="/" class="d-flex gap-2 align-items-center">
+        <label class="form-label mb-0 fw-semibold">Host ID:</label>
+        <input
+          type="text"
+          name="host_id"
+          value="{{ host_id }}"
+          class="form-control form-control-sm"
+          style="max-width: 220px;"
+        />
+        <button class="btn btn-primary btn-sm" type="submit">Load</button>
+      </form>
+    </div>
+    <div class="col-lg-8 col-md-6">
+      <form method="post" action="/ingest/upload" enctype="multipart/form-data" class="row g-2">
+        <div class="col-md-3">
+          <label class="form-label mb-0 small">Artifact type</label>
+          <select name="artifact_type" class="form-select form-select-sm">
+            <option value="evtx">EVTX (.evtx)</option>
+            <option value="mft_csv">$MFT CSV</option>
+            <option value="usn_csv">USN CSV</option>
+            <option value="prefetch_csv">Prefetch CSV</option>
+            <option value="browser_edge">Edge History</option>
+            <option value="browser_firefox">Firefox Places</option>
+            <option value="browser_chrome">Chrome History</option>
+          </select>
+        </div>
+        <div class="col-md-3">
+          <label class="form-label mb-0 small">Host ID</label>
+          <input type="text" name="host_id" value="{{ host_id }}" class="form-control form-control-sm" />
+        </div>
+        <div class="col-md-4">
+          <label class="form-label mb-0 small">File</label>
+          <input type="file" name="file" accept=".evtx,.csv,.sqlite,.db" class="form-control form-control-sm" required />
+        </div>
+        <div class="col-md-2 d-flex align-items-end">
+          <button class="btn btn-success btn-sm w-100" type="submit">Upload</button>
+        </div>
+        <div class="small text-muted">
+          Upload raw artefacts to parse and ingest directly into the dashboard.
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <!-- Top stats cards -->
+  <div class="row g-3 mb-4">
+    <div class="col-md-4">
+      <div class="card tf-card shadow-sm h-100">
+        <div class="card-body">
+          <h6 class="text-muted text-uppercase mb-1">Events</h6>
+          <div class="tf-stat">{{ events_count }}</div>
+          <p class="mb-0 small text-muted">
+            Normalised events ingested from parsers and stored via the backend.
+          </p>
+        </div>
+      </div>
+    </div>
+    <div class="col-md-4">
+      <div class="card tf-card shadow-sm h-100">
+        <div class="card-body">
+          <h6 class="text-muted text-uppercase mb-1">Anomalies</h6>
+          <div class="tf-stat">{{ anomalies_count }}</div>
+          <p class="mb-0 small text-muted">
+            Detection results (rules R0–R11) associated with this host.
+          </p>
+        </div>
+      </div>
+    </div>
+    <div class="col-md-4">
+      <div class="card tf-card shadow-sm h-100">
+        <div class="card-body">
+          <h6 class="text-muted text-uppercase mb-1">Fusion windows</h6>
+          <div class="tf-stat">{{ windows_count }}</div>
+          <p class="mb-0 small text-muted">
+            Fused time windows with confidence scores and rationale.
+          </p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Tabs -->
+  <ul class="nav nav-tabs" id="tfTabs" role="tablist">
+    <li class="nav-item" role="presentation">
+      <button class="nav-link active" id="overview-tab" data-bs-toggle="tab"
+              data-bs-target="#overview" type="button" role="tab">
+        Overview
+      </button>
+    </li>
+    <li class="nav-item" role="presentation">
+      <button class="nav-link" id="events-tab" data-bs-toggle="tab"
+              data-bs-target="#events" type="button" role="tab">
+        Events 
+      </button>
+    </li>
+    <li class="nav-item" role="presentation">
+      <button class="nav-link" id="anomalies-tab" data-bs-toggle="tab"
+              data-bs-target="#anomalies" type="button" role="tab">
+        Anomalies 
+      </button>
+    </li>
+    <li class="nav-item" role="presentation">
+      <button class="nav-link" id="fusion-tab" data-bs-toggle="tab"
+              data-bs-target="#fusion" type="button" role="tab">
+        Fusion Windows 
+      </button>
+    </li>
+    <li class="nav-item" role="presentation">
+      <button class="nav-link" id="analytics-tab" data-bs-toggle="tab"
+              data-bs-target="#analytics" type="button" role="tab">
+        Analytics &amp; Reports 
+      </button>
+    </li>
+  </ul>
+
+  <div class="tab-content py-3" id="tfTabsContent">
+
+    <!-- Overview TAB -->
+    <div class="tab-pane fade show active" id="overview" role="tabpanel">
+      <div class="row">
+        <div class="col-lg-6 mb-3">
+          <div class="card tf-card shadow-sm">
+            <div class="card-header fw-semibold">
+              Pipeline (Ingestion & Storage)
+            </div>
+            <div class="card-body small">
+              <ol class="mb-2">
+                <li>Parsers convert artefacts (EVTX, $MFT CSV, USN, Prefetch, Browser).</li>
+                <li><code>timefusion.cli</code> emits normalised events (JSON/CSV).</li>
+                <li>Events are sent to the backend via <code>POST /ingest/timefusion</code>.</li>
+                <li>Stored in <code>timefusion.db</code> and visible on this dashboard.</li>
+              </ol>
+              <p class="mb-0">
+                For CLI commands and examples, see the project <code>README.md</code> and
+                <code>PARSERS-QUICKSTART.md</code>.
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-lg-6 mb-3">
+          <div class="card tf-card shadow-sm">
+            <div class="card-header fw-semibold">
+              Overview
+            </div>
+            <div class="card-body small">
+              <ul class="mb-2">
+                <li><strong>Detection</strong>: runs rules R0–R11 on event data and stores
+                    anomalies via <code>/anomalies</code>.</li>
+                <li><strong>Fusion</strong>: groups artefacts into time windows and stores
+                    fused results via <code>/fusion/windows</code>.</li>
+                <li><strong>Backend</strong>: exposes all data through REST and backs this UI.</li>
+                <li><strong>Analytics &amp; Reporting</strong>: computes integrity scores,
+                    statistics and generates JSON/PDF/CSV reports.</li>
+              </ul>
+              <p class="mb-0">
+                Use the tabs above to inspect each stage on host
+                <code>{{ host_id }}</code>.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Events TAB -->
+    <div class="tab-pane fade" id="events" role="tabpanel">
+      <div class="card tf-card shadow-sm">
+        <div class="card-header d-flex justify-content-between align-items-center">
+          <span class="fw-semibold">Events (Latest 50 rows for {{ host_id }})</span>
+        </div>
+        <div class="card-body p-0">
+          <div class="table-responsive">
+            <table class="table table-sm table-striped mb-0">
+              <thead class="table-light">
+                <tr>
+                  <th>Seq</th>
+                  <th>Event ID</th>
+                  <th>Type</th>
+                  <th>Description</th>
+                  <th>Start</th>
+                </tr>
+              </thead>
+              <tbody>
+                {% for e in events %}
+                <tr>
+                  <td>{{ loop.index }}</td>
+                  <td>{{ e.event_id }}</td>
+                  <td>{{ e.event_type }}</td>
+                  <td>{{ e.description }}</td>
+                  <td>{{ e.ts_start }}</td>
+                </tr>
+                {% else %}
+                <tr>
+                  <td colspan="4" class="text-center text-muted">
+                    No events found for this host.
+                  </td>
+                </tr>
+                {% endfor %}
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Anomalies TAB -->
+    <div class="tab-pane fade" id="anomalies" role="tabpanel">
+      <div class="card tf-card shadow-sm">
+        <div class="card-header d-flex justify-content-between align-items-center">
+          <span class="fw-semibold">Anomalies (Latest 50 rows for {{ host_id }})</span>
+        </div>
+        <div class="card-body p-0">
+          <div class="table-responsive">
+            <table class="table table-sm table-striped mb-0">
+              <thead class="table-light">
+                <tr>
+                  <th>Seq</th>
+                  <th>Anomaly ID</th>
+                  <th>Event ID</th>
+                  <th>Kind</th>
+                  <th>Severity</th>
+                  <th>Detected at</th>
+                </tr>
+              </thead>
+              <tbody>
+                {% for a in anomalies %}
+                <tr>
+                  <td>{{ loop.index }}</td>
+                  <td>{{ a.anomaly_id }}</td>
+                  <td>{{ a.event_id }}</td>
+                  <td>{{ a.kind }}</td>
+                  <td>{{ a.severity }}</td>
+                  <td>{{ a.detected_at }}</td>
+                </tr>
+                {% else %}
+                <tr>
+                  <td colspan="5" class="text-center text-muted">
+                    No anomalies stored for this host yet.
+                  </td>
+                </tr>
+                {% endfor %}
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Fusion TAB -->
+    <div class="tab-pane fade" id="fusion" role="tabpanel">
+      <div class="card tf-card shadow-sm">
+        <div class="card-header d-flex justify-content-between align-items-center">
+          <span class="fw-semibold">Fusion Windows (Latest 50 rows for {{ host_id }})</span>
+        </div>
+        <div class="card-body p-0">
+          <div class="table-responsive">
+            <table class="table table-sm table-striped mb-0">
+              <thead class="table-light">
+                <tr>
+                  <th>ID</th>
+                  <th>Label</th>
+                  <th>Start</th>
+                  <th>End</th>
+                  <th>Confidence</th>
+                </tr>
+              </thead>
+              <tbody>
+                {% for w in windows %}
+                <tr>
+                  <td>{{ w.window_id }}</td>
+                  <td>{{ w.confidence_label or "—" }}</td>
+                  <td>{{ "%.2f"|format(w.ci_low_ms/1000) if w.ci_low_ms else "—" }}</td>
+                  <td>{{ "%.2f"|format(w.ci_high_ms/1000) if w.ci_high_ms else "—" }}</td>
+                  <td>{{ "%.2f"|format(w.confidence) if w.confidence is not none else "—" }}</td>
+                </tr>
+                {% else %}
+                <tr>
+                  <td colspan="5" class="text-center text-muted">
+                    No fusion windows stored for this host yet.
+                  </td>
+                </tr>
+                {% endfor %}
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Analytics & Reports TAB -->
+    <div class="tab-pane fade" id="analytics" role="tabpanel">
+      <div class="row g-3">
+        <div class="col-lg-6">
+          <div class="card tf-card shadow-sm h-100">
+            <div class="card-header fw-semibold">
+              Analytics
+            </div>
+            <div class="card-body small">
+              <p class="mb-2">Open the interactive probable timeline visualization for the current host.</p>
+              <button class="btn btn-outline-dark btn-sm" type="button" onclick="openHtmlReport()">Open Timeline Report</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-lg-6">
+          <div class="card tf-card shadow-sm h-100">
+            <div class="card-header fw-semibold">
+              Reporting
+            </div>
+            <div class="card-body small">
+              <div class="mb-2">
+                <label class="form-label">Case name</label>
+                <input id="case_name" type="text" class="form-control form-control-sm" placeholder="Case name" value="{{ host_id }}" />
+              </div>
+              <div class="mb-2">
+                <label class="form-label">Case ID</label>
+                <input id="case_id" type="text" class="form-control form-control-sm" placeholder="Case ID (e.g., TF-HOST-20251129)" required />
+              </div>
+              <div class="mb-2">
+                <label class="form-label">Examiner (optional)</label>
+                <input id="examiner" type="text" class="form-control form-control-sm" placeholder="Examiner name" />
+              </div>
+              <div class="d-flex gap-2 mb-2">
+                <button class="btn btn-primary btn-sm" type="button" onclick="generateJsonReport()">Preview JSON Report</button>
+                <button class="btn btn-outline-secondary btn-sm" type="button" onclick="downloadReport('pdf')">Download PDF</button>
+                <button class="btn btn-outline-secondary btn-sm" type="button" onclick="downloadReport('csv')">Download CSV</button>
+              </div>
+              <div class="border rounded p-2" style="max-height:300px; overflow:auto;">
+                <pre id="json_report_output" class="mb-0"></pre>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+  </div> <!-- tab-content -->
+
+  <div class="mt-3 text-muted small"></div>
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<script>
+async function generateJsonReport(){
+  const host = "{{ host_id }}";
+  const caseName = document.getElementById('case_name').value || host;
+  const caseId = document.getElementById('case_id').value || '';
+  if (!caseId.trim()) { alert('Please enter a Case ID.'); return; }
+  const examiner = document.getElementById('examiner').value || '';
+  const qs = new URLSearchParams({ host_id: host, case_name: caseName, case_id: caseId, examiner: examiner, include_raw_events: 'false', include_raw_anomalies: 'true', include_raw_windows: 'true' });
+  const out = document.getElementById('json_report_output');
+  out.textContent = 'Generating…';
+  try {
+    const res = await fetch('/reports/generate-json?' + qs.toString(), { method: 'POST' });
+    const text = await res.text();
+    let content;
+    try { content = JSON.parse(text); }
+    catch { content = { status: res.status, body: text }; }
+    out.textContent = typeof content === 'string' ? content : JSON.stringify(content, null, 2);
+  } catch (e) {
+    out.textContent = 'Error: ' + (e && e.message ? e.message : String(e));
+  }
+}
+async function downloadReport(format){
+  const host = "{{ host_id }}";
+  const caseName = document.getElementById('case_name').value || host;
+  const caseId = document.getElementById('case_id').value || '';
+  if (!caseId.trim()) { alert('Please enter a Case ID.'); return; }
+  const examiner = document.getElementById('examiner').value || '';
+  const url = format==='pdf' ? '/reports/generate-pdf' : '/reports/generate-csv';
+  const qs = new URLSearchParams({ host_id: host, case_name: caseName, case_id: caseId, examiner: examiner });
+  const res = await fetch(url + '?' + qs.toString(), { method: 'POST' });
+  if (!res.ok) {
+    const msg = await res.text();
+    alert('Download failed: ' + res.status + '\n' + msg);
+    return;
+  }
+  const blob = await res.blob();
+  const a = document.createElement('a');
+  a.href = URL.createObjectURL(blob);
+  a.download = format==='pdf' ? 'report.pdf' : 'report.csv';
+  document.body.appendChild(a);
+  a.click();
+  a.remove();
+  setTimeout(()=>URL.revokeObjectURL(a.href), 2000);
+}
+
+function openHtmlReport(){
+  const host = "{{ host_id }}";
+  const caseName = document.getElementById('case_name').value || host;
+  const caseId = document.getElementById('case_id').value || '';
+  if (!caseId.trim()) { alert('Please enter a Case ID.'); return; }
+  const examiner = document.getElementById('examiner').value || '';
+  const qs = new URLSearchParams({ host_id: host, case_name: caseName, case_id: caseId, examiner: examiner });
+  const url = '/reports/generate-html?' + qs.toString();
+  window.open(url, '_blank');
+}
+</script>
+</body>
+</html>
